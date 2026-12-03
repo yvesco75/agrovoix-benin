@@ -1,0 +1,34 @@
+# Données (jamais publiées)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.opus
+# Données personnelles et enquêtes
+enquetes/
+consentements/
+*.sav
+*.dta
+# Secrets
+.env
+*.key
+*.pem
+credentials*
+secrets*
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+# Modèles lourds
+models/
+*.safetensors
+*.bin
+*.pt
+# Divers
+.DS_Store

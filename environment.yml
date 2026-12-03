@@ -1,0 +1,20 @@
+name: agrovoix
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - statsmodels
+  - scikit-learn
+  - lightgbm
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - pytest
+  - pip
+  - pip:
+      - linearmodels
+      - arch
+      - shap
