@@ -19,3 +19,14 @@
 
 
 | 2026-12-04 | Produits de départ : maïs, riz, gari, haricots (igname en comparaison) | Couverture observée > 94 % en 2020-2025 ; un produit importé (riz) et des produits locaux (maïs, gari, haricots) | Les 17 autres produits, à reconsidérer plus tard | Porteur |
+
+
+
+| 2026-12-04 | Échantillon « observé » : 50 marchés (N'Dali exclu, 0 % observé), 2020-01 à 2026-10 ; un mois sans observation début 2022 à traiter explicitement | Rapport d'exploration : 50/51 marchés ≥ 80 % observés ; trou de 2022 visible sur les 4 produits | Garder N'Dali en série imputée | Porteur + assistant |
+
+
+| 2026-12-04 | Échantillon principal : février 2020 à octobre 2026, 50 marchés ; mars 2022 sans aucune observation, traité par deux variantes (mois interpolé, ou échantillon coupé en deux) | Janvier 2020 n'a que 32 marchés ; mars 2022 : 0 observation | Garder janvier 2020 ; combler mars 2022 par c_ | Porteur + assistant |
+| 2026-12-04 | Observations avec rapport observé/c_ hors de [0,5 ; 2] : signalées, mises à vide dans l'échantillon principal, conservées dans une variante de sensibilité | Erreurs de saisie probables (ex. Ouègbo août 2020, Tanguiéta 2026) | Suppression définitive ; conserver telles quelles | Porteur + assistant |
+
+
+| 2026-12-04 | Seuil de détection : rapport observé/estimé hors [0,5 ; 2] mis à vide (10 valeurs sur 15 842) dans l'échantillon principal ; variantes : seuil [0,67 ; 1,5] (52 valeurs) et aucun filtre | 91,7 % des rapports valent exactement 1 ; toutes les valeurs hors seuil sont isolées ; le choix du seuil touche moins de 0,4 % des données | Seuil unique sans test de robustesse | Porteur + assistant |

@@ -1,0 +1,17 @@
+Période : 2020-01 -> 2026-10 (82 mois), 51 marchés
+
+[Maïs] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 202 FCFA/kg
+  5 marchés les moins observés : N'Dali (0%), Sehoue (90%), Sinendé (91%), Klouékanmè (91%), Azovè (95%)
+  |complet - observé| : max 387.51, part > 1 FCFA : 8.0%
+
+[Riz (importé)] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 532 FCFA/kg
+  5 marchés les moins observés : N'Dali (0%), Sehoue (90%), Sinendé (91%), Klouékanmè (91%), Tatonnoukon (93%)
+  |complet - observé| : max 1077.13, part > 1 FCFA : 6.8%
+
+[Gari] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 357 FCFA/kg
+  5 marchés les moins observés : N'Dali (0%), Sehoue (88%), Sinendé (91%), Klouékanmè (91%), Tchaourou (94%)
+  |complet - observé| : max 574.05, part > 1 FCFA : 7.9%
+
+[Haricots] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 611 FCFA/kg
+  5 marchés les moins observés : N'Dali (0%), Sehoue (90%), Sinendé (91%), Klouékanmè (91%), Azovè (95%)
+  |complet - observé| : max 608.65, part > 1 FCFA : 9.3%

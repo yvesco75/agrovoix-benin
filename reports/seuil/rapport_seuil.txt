@@ -1,0 +1,37 @@
+Observations comparables : 15842
+Part de rapports exactement égaux à 1 : 91.7%
+Quantiles du rapport (0,1 % ; 1 % ; 5 % ; 50 % ; 95 % ; 99 % ; 99,9 %) :
+  0.605 | 0.797 | 1.0 | 1.0 | 1.0 | 1.175 | 1.559
+
+             seuil  n_hors  part_%  trop_haut_%  isolees_%  repetees_%
+serré [0,67 ; 1,5]      52    0.33         38.5      100.0        36.5
+   moyen [0,5 ; 2]      10    0.06         50.0      100.0        30.0
+  large [0,33 ; 3]       5    0.03         40.0      100.0        60.0
+
+Seuil moyen : nombre hors intervalle par produit
+produit
+Gari        2
+Haricots    2
+Maïs        5
+Riz         1
+
+Seuil moyen : nombre hors intervalle par année
+price_date
+2020    5
+2021    1
+2022    2
+2023    0
+2024    1
+2025    0
+2026    1
+
+Seuil moyen : 10 marchés les plus touchés
+mkt_name
+Sinendé        3
+Azovè          1
+Dangbo         1
+Bembèrèkè      1
+Ouesse         1
+Ouègbo         1
+Sèdjè-Dénou    1
+Tchaourou      1
