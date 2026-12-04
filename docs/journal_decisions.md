@@ -6,3 +6,13 @@
 | 2026-12-03 | Inclure l'essai de terrain (WP4) dans le projet | Objectif : travail durable et publiable, au-delà du mémoire | Version sans terrain | Porteur |
 | 2026-12-03 | Recherche de l'encadrant reportée | Solution à trouver plus tard | Contact immédiat | Porteur |
 | 2026-12-03 | Dépôt GitHub privé au départ | Contenu en cours de construction | Public d'emblée | Porteur |
+
+
+
+| 2026-12-04 | Base principale : RTFP Bénin v2026-11-17 (Banque mondiale), 51 marchés + ligne « Market Average » exclue des analyses par marché | Données ouvertes, structure vérifiée par audit | Autres sources (FEWS NET, PAM) à garder en complément | Porteur |
+| 2026-12-04 | Colonnes sans préfixe (maize, rice...) traitées comme prix observés, à titre provisoire | Parts non vides cohérentes à 1,5 point près avec les couvertures officielles ; aucune définition publiée | Considérer toutes les valeurs comme estimées. À confirmer auprès du Data Help Desk | Porteur + assistant |
+| 2026-12-04 | Toute analyse est faite sur deux échantillons : observés seuls et séries complètes | Le modèle d'imputation peut créer de la corrélation entre marchés | Séries complètes seules | Porteur + assistant |
+| 2026-12-04 | Les 648 valeurs suspectes sont examinées avant usage ; seuil trust_ à fixer après lecture de sa distribution | 0,8 % d'écarts observé/estimé hors de [0,5 ; 2] ; 47 % des trust_ < 6 | Suppression automatique | Porteur + assistant |
+
+
+| 2026-12-04 | Période principale d'analyse sur données observées : 2020-2026 ; 2007-2019 traitée comme période imputée, à interpréter avec prudence | Carte de chaleur du maïs : observations denses seulement depuis 2020, absentes en 2017-2018 | Utiliser 2007-2026 sans distinction | Porteur + assistant |
