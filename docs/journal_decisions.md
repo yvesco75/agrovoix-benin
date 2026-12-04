@@ -16,3 +16,6 @@
 
 
 | 2026-12-04 | Période principale d'analyse sur données observées : 2020-2026 ; 2007-2019 traitée comme période imputée, à interpréter avec prudence | Carte de chaleur du maïs : observations denses seulement depuis 2020, absentes en 2017-2018 | Utiliser 2007-2026 sans distinction | Porteur + assistant |
+
+
+| 2026-12-04 | Produits de départ : maïs, riz, gari, haricots (igname en comparaison) | Couverture observée > 94 % en 2020-2025 ; un produit importé (riz) et des produits locaux (maïs, gari, haricots) | Les 17 autres produits, à reconsidérer plus tard | Porteur |
