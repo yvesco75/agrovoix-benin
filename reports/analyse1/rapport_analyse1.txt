@@ -1,0 +1,18 @@
+Panel : 50 marchés, 81 mois, 2020-02 -> 2026-10
+
+== 1. DISPERSION entre marchés (écart-type du log-prix) ==
+ produit  mesure  moy_2020-21  moy_2025-26  pente_par_an  pente_obs_seuls   max mois_du_max
+    Gari   brute       0.2701       0.3213        0.0082           0.0080 0.381     2026-07
+    Gari centree       0.2000       0.1674       -0.0054          -0.0055 0.307     2021-04
+Haricots   brute       0.2195       0.2170        0.0008           0.0005 0.288     2023-02
+Haricots centree       0.1337       0.1444        0.0032           0.0026 0.197     2023-02
+    Maïs   brute       0.1995       0.2530        0.0116           0.0117 0.331     2025-10
+    Maïs centree       0.1591       0.1667        0.0021           0.0018 0.267     2020-09
+     Riz   brute       0.1450       0.1529        0.0022           0.0020 0.178     2026-05
+     Riz centree       0.1134       0.1196        0.0013           0.0008 0.145     2020-07
+
+== 2. SAISONNALITÉ (écart en % à la moyenne mobile 12 mois, prix médian national) ==
+Gari: plus haut en Juil (+6.6 %), plus bas en Mar (-3.8 %) ; amplitude 10.4 pts ; écart-type typique entre années 3.8 pts ; 5-6 années par mois
+Haricots: plus haut en Août (+7.4 %), plus bas en Déc (-10.1 %) ; amplitude 17.5 pts ; écart-type typique entre années 4.5 pts ; 5-6 années par mois
+Maïs: plus haut en Mai (+10.8 %), plus bas en Nov (-13.8 %) ; amplitude 24.6 pts ; écart-type typique entre années 5.7 pts ; 5-6 années par mois
+Riz: plus haut en Mai (+1.5 %), plus bas en Déc (-1.7 %) ; amplitude 3.3 pts ; écart-type typique entre années 1.7 pts ; 5-6 années par mois

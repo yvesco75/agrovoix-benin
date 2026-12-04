@@ -30,3 +30,13 @@
 
 
 | 2026-12-04 | Seuil de détection : rapport observé/estimé hors [0,5 ; 2] mis à vide (10 valeurs sur 15 842) dans l'échantillon principal ; variantes : seuil [0,67 ; 1,5] (52 valeurs) et aucun filtre | 91,7 % des rapports valent exactement 1 ; toutes les valeurs hors seuil sont isolées ; le choix du seuil touche moins de 0,4 % des données | Seuil unique sans test de robustesse | Porteur + assistant |
+
+
+
+| 2026-12-04 | Alerte qualité : séries figées (prix identiques sur plusieurs mois) observées sur les graphiques (ex. Dogbo, Djougou, Karimama, Bembèrèkè). Mesure en cours avant tout test de cointégration ; question à poser au Data Help Desk (les valeurs des colonnes sans préfixe incluent-elles des valeurs reportées d'un mois à l'autre ?) | Graphique des 9 couples atypiques | Ignorer et lancer la cointégration | Porteur + assistant |
+| 2026-12-04 | Règle des valeurs hors seuil à revoir : le point observé de Bembèrèkè (fin 2022) semble correct, c'est c_ qui était en retard | Bembèrèkè, maïs | Garder la règle [0,5 ; 2] telle quelle | Porteur + assistant |
+
+
+
+| 2026-12-04 | Prix figés mesurés (séquences ≥ 6 mois identiques) : riz 23-53 % des prix observés selon l'année, gari 3-20 %, maïs 1-12 %, haricots 3-10 %. Hypothèse « ils expliquent la hausse de dispersion de 2026 » testée et rejetée | rapport_figes.txt | — | Porteur + assistant |
+| 2026-12-04 | Riz : tout test d'intégration des marchés est à interpréter avec prudence (biais vers l'intégration). Question posée au Data Help Desk sur les valeurs reportées d'un mois à l'autre | Dispersion du riz plus élevée sans les prix figés (0,141 → 0,185 en 2020) | Retirer le riz du projet | Porteur + assistant |
