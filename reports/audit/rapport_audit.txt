@@ -1,0 +1,50 @@
+== 1. STRUCTURE ==
+Lignes : 12428 | colonnes : 172
+Marchés (hors 'Market Average') : 51
+Dates : 2007-01-01 -> 2026-11-01 (239 mois)
+Doublons (marché, date) : 0
+geo_id uniques (hors moyenne) : 51
+Lignes sans coordonnées : 239
+
+== 2. PART OBSERVÉE PAR PRODUIT (hors Market Average) ==
+                  observe_pct  officiel_pct  ecart_pts
+beans                   40.46         41.41      -0.95
+cassava_meal            41.06         39.57       1.49
+coconut                 28.48         28.95      -0.47
+fish_silvi              33.06         32.54       0.52
+groundnuts              33.34         33.22       0.12
+leafy_vegetables        28.18         27.77       0.41
+lemons                  31.87         31.98      -0.11
+maize                   40.35         40.71      -0.36
+millet                  29.31         29.90      -0.59
+oil                     34.97         34.82       0.15
+okra                    32.41         32.57      -0.16
+onions                  35.21         34.66       0.55
+oranges                 32.55         32.42       0.13
+peppers                 33.60         32.87       0.73
+potatoes                21.98         21.60       0.38
+rice                    41.43         42.00      -0.57
+sorghum                 34.43         34.02       0.41
+soybeans                34.91         34.74       0.17
+tomatoes                34.34         34.25       0.09
+wheat_flour             30.44         29.70       0.74
+yam                     23.36         24.85      -1.49
+
+== 3. COUVERTURE ==
+Couples marché-produit jamais observés : 21 sur 1071
+
+== 4. VALEURS SUSPECTES (observé / clôture estimée > 2 ou < 0,5) ==
+648 sur 84806 observations comparables
+count    84806.000
+mean         1.003
+std          0.142
+min          0.045
+25%          1.000
+50%          1.000
+75%          1.000
+max         10.735
+
+== 5. QUALITÉ ==
+spatially_interpolated (part des lignes) : 0.0 %
+trust_* (moyenne tous produits) : 6.77 | part < 6 : 47.2 %
+index_confidence_score : [0.89]
