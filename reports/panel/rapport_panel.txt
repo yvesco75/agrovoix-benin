@@ -1,0 +1,15 @@
+Marchés : 50 (sur 51 hors Market Average) ; exclus : ['Market Average', "N'Dali"]
+Mois : 81 (2020-02-01 -> 2026-10-01)
+Lignes : 16200 | attendu 50 x 81 x 4 = 16200
+Doublons (produit, marché, date) : 0
+prix_c manquants : 0
+Part observée : 97.8%
+Part observée par produit :
+produit
+Gari        97.8
+Haricots    97.9
+Maïs        97.9
+Riz         97.7
+hors_moyen : 10 | hors_serre : 52
+Mois sans observation : Gari 2022-03, Haricots 2022-03, Maïs 2022-03, Riz 2022-03
+Cellules à remplir par c_ dans la variante PRINCIPALE (part) : 2.3%
