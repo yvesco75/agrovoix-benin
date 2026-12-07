@@ -40,3 +40,8 @@
 
 | 2026-12-04 | Prix figés mesurés (séquences ≥ 6 mois identiques) : riz 23-53 % des prix observés selon l'année, gari 3-20 %, maïs 1-12 %, haricots 3-10 %. Hypothèse « ils expliquent la hausse de dispersion de 2026 » testée et rejetée | rapport_figes.txt | — | Porteur + assistant |
 | 2026-12-04 | Riz : tout test d'intégration des marchés est à interpréter avec prudence (biais vers l'intégration). Question posée au Data Help Desk sur les valeurs reportées d'un mois à l'autre | Dispersion du riz plus élevée sans les prix figés (0,141 → 0,185 en 2020) | Retirer le riz du projet | Porteur + assistant |
+
+
+
+| 2026-12-07 | Panel v2 : ajout de seq_len, fige3, fige6, des voisins et de aberrant_moyen/aberrant_serre ; hors_moyen et hors_serre conservés | Prix figés massifs (riz 23-53 %) ; Bembèrèkè montre que la règle v1 écarte un vrai changement de niveau | Garder la règle v1 seule | Porteur + assistant |
+| 2026-12-07 | Règle v2 : valeur aberrante = hors seuil par rapport à c_ ET à chaque voisin observé du même marché (≤ 3 mois) | Distingue pic isolé et changement de niveau | Suppression automatique ; seuil seul | Porteur + assistant |

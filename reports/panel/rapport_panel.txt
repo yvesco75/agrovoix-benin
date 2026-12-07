@@ -1,15 +1,92 @@
-Marchés : 50 (sur 51 hors Market Average) ; exclus : ['Market Average', "N'Dali"]
-Mois : 81 (2020-02-01 -> 2026-10-01)
-Lignes : 16200 | attendu 50 x 81 x 4 = 16200
-Doublons (produit, marché, date) : 0
+RAPPORT DU PANEL (v2)
+============================================================
+Lignes : 16200  (attendu 16200)
+Marchés : 50   Produits : 4   Mois : 81  (2020-02 à 2026-10)
+Doublons produit-marché-date : 0
 prix_c manquants : 0
-Part observée : 97.8%
-Part observée par produit :
+Marchés exclus présents par erreur : 0
+
+PART OBSERVEE par produit (%) :
 produit
 Gari        97.8
 Haricots    97.9
 Maïs        97.9
 Riz         97.7
-hors_moyen : 10 | hors_serre : 52
-Mois sans observation : Gari 2022-03, Haricots 2022-03, Maïs 2022-03, Riz 2022-03
-Cellules à remplir par c_ dans la variante PRINCIPALE (part) : 2.3%
+
+MOIS SANS AUCUNE OBSERVATION :
+  Gari : 2022-03
+  Haricots : 2022-03
+  Maïs : 2022-03
+  Riz : 2022-03
+
+REGLE V1 (rapport observé / c_) vs REGLE V2 (avec voisins) :
+          hors_moyen  aberrant_moyen  hors_serre  aberrant_serre
+produit                                                         
+Gari               2               0          12               6
+Haricots           2               0          20               1
+Maïs               5               1          16               1
+Riz                1               1           7               4
+TOTAL             10               2          55              12
+
+PRIX FIGES (observations dans une séquence identique), % des prix observés :
+          fige3  fige6  seq_max
+produit                        
+Gari       28.3   12.4       37
+Haricots   18.0    5.8       16
+Maïs       18.8    6.5       13
+Riz        53.0   38.1       32
+
+PRIX FIGES PAR ANNEE (>= 6 mois, % des prix observés) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020      4.7       7.9   3.4  49.2
+2021      5.2       3.0   7.0  53.0
+2022     16.7       2.8   4.0  40.7
+2023     20.4       7.0   8.0  40.5
+2024     14.2       3.5   0.8  33.0
+2025     10.4       9.7  12.0  23.1
+2026     15.6       6.7   9.9  26.8
+
+OBSERVATIONS hors seuil moyen CONFIRMEES par un voisin (non aberrantes en v2) : 8
+ produit      marche    date  prix_obs  prix_c  ratio_prec  ratio_suiv
+    Gari       Azovè 2021-03   1079.65  505.60         NaN        1.00
+    Gari Sèdjè-Dénou 2026-08    482.00  233.04        1.93        2.08
+Haricots      Ouesse 2024-09   1206.50  597.85        1.36        1.55
+Haricots   Tchaourou 2022-12    192.93  404.13        0.53        0.95
+    Maïs   Bembèrèkè 2022-09    132.50  333.88        0.30        1.12
+    Maïs     Sinendé 2020-02     25.64  118.94        0.20        0.91
+    Maïs     Sinendé 2020-03     28.21  119.06        1.10        0.79
+    Maïs     Sinendé 2020-06     35.90  123.13        1.27         NaN
+
+OBSERVATIONS aberrantes v2 (seuil moyen) : 2 dont sans aucun voisin : 0
+produit marche    date  prix_obs  prix_c  ratio_prec  ratio_suiv
+   Maïs Dangbo 2020-03    575.76  188.25        3.17        3.17
+    Riz Ouègbo 2020-08   1555.85  478.72        3.25        3.25
+
+Paires consécutives hors seuil moyen dans le même marché (risque de validation mutuelle) :
+  2 observation(s) concernée(s)
+produit  marche    date  prix_obs  prix_c
+   Maïs Sinendé 2020-02     25.64  118.94
+   Maïs Sinendé 2020-03     28.21  119.06
+
+Paires consécutives hors seuil serré dans le même marché (risque de validation mutuelle) :
+  18 observation(s) concernée(s)
+ produit    marche    date  prix_obs  prix_c
+    Gari     Azovè 2021-03   1079.65  505.60
+    Gari     Azovè 2021-04   1084.07  570.89
+    Gari     Azovè 2021-05   1106.19  687.09
+    Gari     Azovè 2021-06    276.55  547.17
+Haricots Banikoara 2021-10    224.72  369.24
+Haricots Banikoara 2021-11    651.69  430.18
+Haricots Tchaourou 2022-11    361.74  569.02
+Haricots Tchaourou 2022-12    192.93  404.13
+Haricots Tchaourou 2023-01    203.64  316.60
+    Maïs Bembèrèkè 2022-09    132.50  333.88
+    Maïs Bembèrèkè 2022-10    118.55  225.74
+    Maïs Bembèrèkè 2022-11    104.60  160.70
+    Maïs  Kpedekpo 2022-08    170.45  261.84
+    Maïs  Kpedekpo 2022-09    164.14  250.30
+    Maïs   Sinendé 2020-02     25.64  118.94
+    Maïs   Sinendé 2020-03     28.21  119.06
+     Riz Tanguiéta 2026-05    300.00  562.05
+     Riz Tanguiéta 2026-06    300.00  552.63
