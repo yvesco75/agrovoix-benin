@@ -45,3 +45,8 @@
 
 | 2026-12-07 | Panel v2 : ajout de seq_len, fige3, fige6, des voisins et de aberrant_moyen/aberrant_serre ; hors_moyen et hors_serre conservés | Prix figés massifs (riz 23-53 %) ; Bembèrèkè montre que la règle v1 écarte un vrai changement de niveau | Garder la règle v1 seule | Porteur + assistant |
 | 2026-12-07 | Règle v2 : valeur aberrante = hors seuil par rapport à c_ ET à chaque voisin observé du même marché (≤ 3 mois) | Distingue pic isolé et changement de niveau | Suppression automatique ; seuil seul | Porteur + assistant |
+
+
+
+
+| 2026-12-14 | Écart 55 contre 52 valeurs hors seuil serré expliqué : borne basse 0,67 dans construire_panel.py contre 1/1,5 = 0,6667 dans choix_seuil.py ; 3 valeurs concernées (Gari Bassila 2024-02, Haricots Azovè 2022-12, Haricots Zinvié 2020-04, ratios 0,667 à 0,670). On garde 0,67 : la revue manuelle porte sur les 55 valeurs du panel | Résultat de revue_manuelle.py sur les données réelles ; 3 valeurs à la limite, la revue les couvre de toute façon | Aligner le panel sur 1/1,5 (52 valeurs) | Porteur + assistant |

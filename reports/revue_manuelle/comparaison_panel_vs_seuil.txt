@@ -1,0 +1,15 @@
+== ÉTAPE 1 : panel contre reports/seuil ==
+Valeurs hors_serre == 1 dans le panel : 55
+Valeurs dans reports/seuil/observations_hors_seuil_serre.csv : 52
+
+Dans le panel mais pas dans la liste du seuil : 3
+ produit  marche       date  ratio_panel
+    Gari Bassila 2024-02-01     0.668396
+Haricots   Azovè 2022-12-01     0.667035
+Haricots  Zinvié 2020-04-01     0.669658
+
+Hypothèse testée : l'écart vient de la borne basse (0.67 dans construire_panel.py, 1/1,5 = 0.6667 dans choix_seuil.py).
+Valeurs en écart dont le ratio est dans [0.6667 ; 0.67[ : 3 sur 3
+
+Dans la liste du seuil mais pas dans le panel : 0
+
