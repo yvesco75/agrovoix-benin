@@ -1,56 +1,56 @@
 ﻿produit,marche,date,decision,motif
-Maïs,Sinendé,2020-02-01,,
-Maïs,Sinendé,2020-03-01,,
-Maïs,Sinendé,2020-06-01,,
-Gari,Azovè,2021-03-01,,
-Gari,Azovè,2021-04-01,,
-Gari,Azovè,2021-05-01,,
-Gari,Azovè,2021-06-01,,
-Gari,Sèdjè-Dénou,2026-08-01,,
-Maïs,Bembèrèkè,2022-09-01,,
-Maïs,Bembèrèkè,2022-10-01,,
-Maïs,Bembèrèkè,2022-11-01,,
-Gari,Affamè,2026-06-01,,
-Gari,Bassila,2024-02-01,,
-Gari,Dogbo,2021-04-01,,
-Gari,Glazoué,2020-12-01,,
-Gari,Klouékanmè,2021-08-01,,
-Gari,Tanguiéta,2025-01-01,,
-Gari,Yoko,2025-11-01,,
-Haricots,Azovè,2022-12-01,,
-Haricots,Azovè,2024-11-01,,
-Haricots,Banikoara,2021-10-01,,
-Haricots,Banikoara,2021-11-01,,
-Haricots,Banikoara,2022-10-01,,
-Haricots,Bassila,2024-09-01,,
-Haricots,Comé,2022-12-01,,
-Haricots,Dogbo,2024-12-01,,
-Haricots,Klouékanmè,2021-11-01,,
-Haricots,Kérou,2022-11-01,,
-Haricots,Natitingou,2021-11-01,,
-Haricots,Ouesse,2024-09-01,,
-Haricots,Péhunco,2021-11-01,,
-Haricots,Sehoue,2021-12-01,,
-Haricots,Tanguiéta,2025-01-01,,
-Haricots,Tchaourou,2022-11-01,,
-Haricots,Tchaourou,2022-12-01,,
-Haricots,Tchaourou,2023-01-01,,
-Haricots,Zinvié,2020-04-01,,
-Haricots,Zogbodomey,2021-11-01,,
-Maïs,Azovè,2026-09-01,,
-Maïs,Dangbo,2020-03-01,,
-Maïs,Dogbo,2022-08-01,,
-Maïs,Dogbo,2024-08-01,,
-Maïs,Kalalé,2020-10-01,,
-Maïs,Kpedekpo,2022-08-01,,
-Maïs,Kpedekpo,2022-09-01,,
-Maïs,Kétou,2024-08-01,,
-Maïs,Ouesse,2020-08-01,,
-Maïs,Yoko,2021-03-01,,
-Riz,Bembèrèkè,2022-05-01,,
-Riz,Ouègbo,2020-08-01,,
-Riz,Tanguiéta,2026-05-01,,
-Riz,Tanguiéta,2026-06-01,,
-Riz,Tatonnoukon,2021-09-01,,
-Riz,Zinvié,2023-07-01,,
-Riz,Zogbodomey,2021-08-01,,
+Maïs,Sinendé,2020-02-01,mettre_a_vide,26 et 28 FCFA/kg contre 119 estimés ; ne se confirment que l'un l'autre
+Maïs,Sinendé,2020-03-01,mettre_a_vide,26 et 28 FCFA/kg contre 119 estimés ; ne se confirment que l'un l'autre
+Maïs,Sinendé,2020-06-01,mettre_a_vide,36 FCFA/kg contre 123 estimés ; même série que 2020-02 et 03
+Gari,Azovè,2021-03-01,mettre_a_vide,"1080 à 1106 FCFA/kg trois mois de suite, contre environ 265 avant et 360 à 420 pour la médiane des autres marchés"
+Gari,Azovè,2021-04-01,mettre_a_vide,"1080 à 1106 FCFA/kg trois mois de suite, contre environ 265 avant et 360 à 420 pour la médiane des autres marchés"
+Gari,Azovè,2021-05-01,mettre_a_vide,"1080 à 1106 FCFA/kg trois mois de suite, contre environ 265 avant et 360 à 420 pour la médiane des autres marchés"
+Gari,Azovè,2021-06-01,garder,"277 FCFA/kg, dans la continuité du niveau d'avant (265) et d'après (345)"
+Gari,Sèdjè-Dénou,2026-08-01,mettre_a_vide,"482 FCFA/kg isolé, double des mois voisins (250 et 232)"
+Maïs,Bembèrèkè,2022-09-01,garder,"132, 119, 105 : vrai changement de niveau, les mois suivants restent à ce niveau ; c_ en retard"
+Maïs,Bembèrèkè,2022-10-01,garder,"132, 119, 105 : vrai changement de niveau, les mois suivants restent à ce niveau ; c_ en retard"
+Maïs,Bembèrèkè,2022-11-01,garder,"132, 119, 105 : vrai changement de niveau, les mois suivants restent à ce niveau ; c_ en retard"
+Gari,Affamè,2026-06-01,mettre_a_vide,399 FCFA/kg contre 218 avant et 178 après ; isolé
+Gari,Bassila,2024-02-01,garder,"250 FCFA/kg dans la tendance (275 puis 325) ; ratio 0,668 à la limite du seuil"
+Gari,Dogbo,2021-04-01,mettre_a_vide,"506 FCFA/kg isolé, contre 233 avant et 310 après"
+Gari,Glazoué,2020-12-01,incertain,308 FCFA/kg contre environ 200 autour ; écart net mais moins extrême
+Gari,Klouékanmè,2021-08-01,incertain,"765 FCFA/kg contre 522 avant et 458 après ; période de pic saisonnier, voisins dispersés"
+Gari,Tanguiéta,2025-01-01,mettre_a_vide,"643 FCFA/kg isolé, contre 391 avant et 429 après"
+Gari,Yoko,2025-11-01,mettre_a_vide,"271 FCFA/kg isolé, contre 174 avant et 177 après"
+Haricots,Azovè,2022-12-01,garder,"465, puis 454 en janvier : baisse cohérente après le pic d'octobre ; c_ en retard"
+Haricots,Azovè,2024-11-01,garder,"535, puis 568 en décembre : baisse après le pic d'octobre ; c_ en retard"
+Haricots,Banikoara,2021-10-01,garder,"225, dans la continuité de septembre (234) ; saut de niveau non tranché (voir journal)"
+Haricots,Banikoara,2021-11-01,garder,"652, puis 575 et 549 ; suite cohérente ; saut de niveau non tranché (voir journal)"
+Haricots,Banikoara,2022-10-01,garder,"300, puis environ 300 pendant plusieurs mois ; valeur recopiée ; saut de niveau non tranché (voir journal)"
+Haricots,Bassila,2024-09-01,garder,1145 puis 1183 : pic aussi vu à Azovè et Ouesse le même mois
+Haricots,Comé,2022-12-01,garder,"455, proche des 465 d'Azovè le même mois, après le même pic d'octobre"
+Haricots,Dogbo,2024-12-01,garder,"367, puis 347 en janvier : baisse régulière après le pic d'octobre"
+Haricots,Klouékanmè,2021-11-01,garder,"299, puis 339 et 363 : baisse après le pic d'août ; c_ en retard"
+Haricots,Kérou,2022-11-01,incertain,"667 entre 844 et 950 ; rebond rapide, rien ne la confirme"
+Haricots,Natitingou,2021-11-01,garder,"427, puis 551 en décembre ; même creux que 3 autres marchés en nov. 2021"
+Haricots,Ouesse,2024-09-01,garder,"1206 : pic saisonnier (886 en août, 777 en octobre) aussi vu à Azovè et Bassila ; c_ reste plat"
+Haricots,Péhunco,2021-11-01,garder,394 : creux commun de nov. 2021 ; confiance moyenne (voisins à 570)
+Haricots,Sehoue,2021-12-01,incertain,"435, au niveau des autres marchés en déc. 2021 mais rebond isolé à 652 en janvier"
+Haricots,Tanguiéta,2025-01-01,mettre_a_vide,"1141 isolé en pleine saison basse : 644 avant, 761 après"
+Haricots,Tchaourou,2022-11-01,incertain,"362, 193, 204 contre environ 575 pour les autres marchés ; saut de niveau non tranché (voir journal)"
+Haricots,Tchaourou,2022-12-01,incertain,"362, 193, 204 contre environ 575 pour les autres marchés ; saut de niveau non tranché (voir journal)"
+Haricots,Tchaourou,2023-01-01,incertain,"362, 193, 204 contre environ 575 pour les autres marchés ; saut de niveau non tranché (voir journal)"
+Haricots,Zinvié,2020-04-01,garder,"394, ratio 0,67 à la limite ; la série oscille entre 400 et 650"
+Haricots,Zogbodomey,2021-11-01,garder,"353, puis 440 et 448 : creux commun de nov. 2021"
+Maïs,Azovè,2026-09-01,garder,"67, après 148 puis 89 ; Bembèrèkè à 89 le même mois"
+Maïs,Dangbo,2020-03-01,mettre_a_vide,"576 FCFA/kg isolé, contre 182 en février et en avril"
+Maïs,Dogbo,2022-08-01,garder,"124, puis 140 en septembre : creux de récolte confirmé ; Bembèrèkè et Kpedekpo baissent aussi"
+Maïs,Dogbo,2024-08-01,garder,"150, confirmé par 154 en septembre, après 251 en juillet"
+Maïs,Kalalé,2020-10-01,garder,"128, puis 158 et 149 : niveau d'après. Septembre 2020 (297) à examiner séparément"
+Maïs,Kpedekpo,2022-08-01,garder,"170 et 164 : même creux de récolte que Dogbo et Bembèrèkè ; rebond brusque à 234 en octobre, confiance moyenne"
+Maïs,Kpedekpo,2022-09-01,garder,"170 et 164 : même creux de récolte que Dogbo et Bembèrèkè ; rebond brusque à 234 en octobre, confiance moyenne"
+Maïs,Kétou,2024-08-01,garder,"155, confirmé par 152 en septembre ; même chute que Dogbo"
+Maïs,Ouesse,2020-08-01,incertain,"263 contre 189 en juillet et 164 en septembre ; ratio 1,52 à peine au-dessus du seuil"
+Maïs,Yoko,2021-03-01,incertain,"299 contre 197 avant et 216 après ; ratio 1,50 à la limite"
+Riz,Bembèrèkè,2022-05-01,mettre_a_vide,"293 isolé, alors que le prix est à 532 avant et après"
+Riz,Ouègbo,2020-08-01,mettre_a_vide,"1556 contre 480 avant et après (rapport 3,25)"
+Riz,Tanguiéta,2026-05-01,mettre_a_vide,"300 deux mois de suite puis retour à 600 : moitié du niveau, erreur probable ; se confirment seulement entre elles"
+Riz,Tanguiéta,2026-06-01,mettre_a_vide,"300 deux mois de suite puis retour à 600 : moitié du niveau, erreur probable ; se confirment seulement entre elles"
+Riz,Tatonnoukon,2021-09-01,mettre_a_vide,215 contre 426 avant et après (environ la moitié)
+Riz,Zinvié,2023-07-01,mettre_a_vide,798 contre 425 en juin ; confiance moyenne (août à 559)
+Riz,Zogbodomey,2021-08-01,mettre_a_vide,691 contre 426 avant et 436 après
