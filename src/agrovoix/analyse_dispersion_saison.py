@@ -1,11 +1,15 @@
 """Analyse 1 : dispersion des prix entre marchés et saisonnalité.
 
-Usage : python src/agrovoix/analyse_dispersion_saison.py
-Entrée : data/processed/panel_prix_4produits.csv
-Sorties : reports/analyse1/
+Usage (depuis la racine du projet) :
+    python src/agrovoix/analyse_dispersion_saison.py --regle principale
+    python src/agrovoix/analyse_dispersion_saison.py --regle stricte
+    python src/agrovoix/analyse_dispersion_saison.py --regle sans_filtre
+Entrée  : data/processed/panel_prix_4produits.csv (panel v3)
+Sorties : reports/analyse1_<regle>/
 
-Variante PRINCIPALE : prix = prix_obs si observé et hors_moyen==0, sinon prix_c.
-Variante OBSERVÉS SEULS : prix_obs si observé et hors_moyen==0, sinon vide.
+Règles de filtrage : voir regles.py et le journal du 2026-12-23.
+Deux séries : « complet » (observé retenu, sinon c_) et « observé » (observés
+retenus seuls, le reste vide).
 
 1) Dispersion = écart-type, entre marchés, du logarithme du prix, mois par mois
    (en gros : écart relatif entre marchés ; 0,10 ~ 10 %).
@@ -16,6 +20,7 @@ Variante OBSERVÉS SEULS : prix_obs si observé et hors_moyen==0, sinon vide.
    sur 12 mois (2x12), moyenné par mois du calendrier. Résultat en % (log x 100).
 Descriptif seulement : aucune inférence ici.
 """
+import argparse
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -23,10 +28,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-RACINE = Path(__file__).resolve().parents[2]
-PANEL = RACINE / "data" / "processed" / "panel_prix_4produits.csv"
-SORTIE = RACINE / "reports" / "analyse1"
-SORTIE.mkdir(parents=True, exist_ok=True)
+import regles
+
 MOIS = ["Jan", "Fév", "Mar", "Avr", "Mai", "Juin", "Juil", "Août", "Sep", "Oct", "Nov", "Déc"]
 
 
@@ -36,13 +39,15 @@ def pente_par_an(serie):
     return np.polyfit(t, s.values, 1)[0]
 
 
-def main():
-    P = pd.read_csv(PANEL, parse_dates=["date"])
-    bon = (P["observe"] == 1) & (P["hors_moyen"] == 0)
-    P["prix"] = np.where(bon, P["prix_obs"], P["prix_c"])
-    P["prix_oo"] = np.where(bon, P["prix_obs"], np.nan)
+def main(racine=None, regle="principale"):
+    racine = Path(racine) if racine else Path(__file__).resolve().parents[2]
+    panel = racine / "data" / "processed" / "panel_prix_4produits.csv"
+    SORTIE = regles.dossier_sortie(racine, "analyse1", regle)
+
+    P = regles.charger(panel, regle)
     produits = list(P["produit"].unique())
-    rap = [f"Panel : {P['marche'].nunique()} marchés, {P['date'].nunique()} mois, "
+    rap = [regles.decrire(P, regle),
+           f"Panel : {P['marche'].nunique()} marchés, {P['date'].nunique()} mois, "
            f"{P['date'].min():%Y-%m} -> {P['date'].max():%Y-%m}"]
 
     # ---------- 1. Dispersion ----------
@@ -82,10 +87,11 @@ def main():
             ax.plot(c.rolling(12, min_periods=6).mean(), lw=2, label="moyenne 12 mois")
             ax.plot(D[(nom, "observe", mes)].rolling(12, min_periods=6).mean(),
                     lw=1.2, ls="--", label="12 mois, observés seuls")
-            ax.set_title(f"{nom} : dispersion {titre}", fontsize=10)
+            ax.set_title(f"{nom} : dispersion {titre} [{regle}]", fontsize=10)
             ax.legend(fontsize=7)
         fig.tight_layout()
         fig.savefig(SORTIE / f"dispersion_{mes}.png", dpi=150)
+        plt.close(fig)
 
     # ---------- 2. Saisonnalité ----------
     rap.append("\n== 2. SAISONNALITÉ (écart en % à la moyenne mobile 12 mois, prix médian national) ==")
@@ -103,7 +109,7 @@ def main():
                yerr=sd.reindex(range(1, 13)).values, capsize=2)
         ax.set_xticks(range(1, 13)); ax.set_xticklabels(MOIS, fontsize=8)
         ax.axhline(0, color="k", lw=.5)
-        ax.set_title(f"{nom} : indice saisonnier (barres = écart-type entre années)", fontsize=10)
+        ax.set_title(f"{nom} : indice saisonnier [{regle}] (barres = écart-type entre années)", fontsize=10)
         top, bas = m.idxmax(), m.idxmin()
         rap.append(f"{nom}: plus haut en {MOIS[top-1]} ({m[top]:+.1f} %), "
                    f"plus bas en {MOIS[bas-1]} ({m[bas]:+.1f} %) ; "
@@ -112,12 +118,18 @@ def main():
     pd.concat(saison, axis=1).to_csv(SORTIE / "saisonnalite.csv")
     fig.tight_layout()
     fig.savefig(SORTIE / "saisonnalite.png", dpi=150)
+    plt.close(fig)
 
     txt = "\n".join(rap)
     (SORTIE / "rapport_analyse1.txt").write_text(txt, encoding="utf-8")
     print(txt)
     print(f"\nFichiers écrits dans : {SORTIE}")
+    return txt
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--regle", default="principale", choices=regles.REGLES)
+    ap.add_argument("--racine", default=None, help="racine du projet (par défaut : auto)")
+    a = ap.parse_args()
+    main(a.racine, a.regle)

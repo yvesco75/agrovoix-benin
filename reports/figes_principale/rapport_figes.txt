@@ -1,0 +1,57 @@
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+
+== PART DES PRIX OBSERVÉS FIGÉS (séquence >= K mois identiques) ==
+
+K = 3 (en %) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020     24.8      27.2  16.5  61.8
+2021     18.9      13.5  19.7  65.0
+2022     36.7      15.4  24.4  54.2
+2023     40.6      19.9  17.9  58.7
+2024     28.3      13.0   6.4  52.9
+2025     24.5      16.9  21.7  37.1
+2026     24.1      21.8  27.1  40.6
+
+K = 6 (en %) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020      4.7       7.9   3.4  49.3
+2021      5.2       3.0   7.0  53.2
+2022     16.7       2.8   4.0  40.8
+2023     20.4       7.0   8.0  40.6
+2024     14.2       3.5   0.8  33.0
+2025     10.4       9.7  12.0  23.1
+2026     15.6       6.7   9.9  26.9
+
+Séquence la plus longue par produit (mois) : Gari 37, Haricots 16, Maïs 13, Riz 32
+
+15 couples les plus figés en 2025-2026 (% des mois, K = 6) :
+produit   marche                
+Gari      Bembèrèkè                 100.0
+Riz       Dantokpa                  100.0
+          Kétou                     100.0
+          Karimama                  100.0
+Gari      Zè                         95.0
+Riz       Tanguiéta                  88.0
+Maïs      Djougou                    82.0
+Riz       Ouando                     77.0
+Maïs      Dantokpa                   73.0
+Riz       Natitingou                 73.0
+Gari      Kétou                      73.0
+Haricots  Dantokpa                   73.0
+          Ahidahomè (Porto-Novo)     68.0
+Riz       Malanville (CBM)           68.0
+          Ahidahomè (Porto-Novo)     64.0
+
+== TEST : dispersion centrée, tous prix observés vs sans prix figés (K=6) ==
+produit           Gari                 Haricots                     Maïs                      Riz           
+variante tous_observes sans_figes tous_observes sans_figes tous_observes sans_figes tous_observes sans_figes
+date                                                                                                        
+2020             0.197      0.195         0.128      0.131         0.157      0.152         0.135      0.179
+2021             0.184      0.183         0.141      0.140         0.163      0.156         0.091      0.107
+2022             0.171      0.176         0.136      0.135         0.159      0.159         0.079      0.095
+2023             0.145      0.141         0.142      0.144         0.151      0.159         0.075      0.095
+2024             0.154      0.149         0.137      0.135         0.135      0.140         0.099      0.097
+2025             0.128      0.132         0.138      0.139         0.144      0.144         0.113      0.113
+2026             0.211      0.207         0.148      0.151         0.193      0.196         0.123      0.122
