@@ -33,3 +33,7 @@
 
 
 | 2026-12-23 | Panel v3 : lecture de corrections_manuelles.csv, ajout de exclu_manuel (mettre_a_vide) et incertain_manuel (incertain). Revue manuelle des 55 valeurs hors seuil serré : 26 garder, 20 mettre_a_vide, 9 incertain. Aucune valeur supprimée, les filtres s'appliquent à l'analyse | Revue visuelle des 44 groupes ; le traitement des incertain (retirés ou gardés) sera décidé à l'analyse, en robustesse | Supprimer directement les valeurs ; trancher les incertain maintenant | Porteur + assistant |
+
+
+
+| 2026-12-23 | Règle finale de filtrage, fixée avant de relancer les analyses. Principale : mettre à vide les 20 valeurs exclu_manuel = 1 (remplacées par c_ en série complète, vides en observés seuls), les 9 incertain_manuel sont gardées. Stricte : retirer aussi les 9 incertain. Sans filtre : rien retiré. Ces règles remplacent le filtre hors_moyen [0,5 ; 2] et les variantes de seuil de la ligne du 2026-12-04 | Règle choisie avant de voir les résultats ; la principale ne retire que ce qui est clairement faux, les incertain sont testés à part | Retirer aussi les incertain en principal ; garder le filtre hors_moyen | Porteur + assistant |
