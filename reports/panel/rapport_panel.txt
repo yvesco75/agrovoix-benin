@@ -1,10 +1,16 @@
-RAPPORT DU PANEL (v2)
+RAPPORT DU PANEL (v3)
 ============================================================
 Lignes : 16200  (attendu 16200)
 Marchés : 50   Produits : 4   Mois : 81  (2020-02 à 2026-10)
 Doublons produit-marché-date : 0
 prix_c manquants : 0
 Marchés exclus présents par erreur : 0
+
+REVUE MANUELLE (reports/revue_manuelle/corrections_manuelles.csv) :
+  lignes lues : 55 | garder : 26 | mettre_a_vide : 20 | incertain : 9
+  dans le panel : exclu_manuel = 1 sur 20 ligne(s), incertain_manuel = 1 sur 9 ligne(s)
+  parmi elles, lignes qui ne sont plus hors_serre : 0
+  exclu_manuel par produit : Gari 8, Haricots 1, Maïs 4, Riz 7
 
 PART OBSERVEE par produit (%) :
 produit

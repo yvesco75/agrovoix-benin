@@ -1,9 +1,10 @@
 """
-construire_panel.py  (version 2)
+construire_panel.py  (version 3)
 ================================
 Projet AgroVoix Bénin - construit le panel propre de prix.
 
 ENTREE  : data/raw/BEN_RTFP_mkt_2007_2026-11-17.csv   (Banque mondiale, RTFP)
+          reports/revue_manuelle/corrections_manuelles.csv   (revue manuelle, v3)
 SORTIE  : data/processed/panel_prix_4produits.csv
           reports/panel/rapport_panel.txt
 
@@ -31,6 +32,13 @@ COLONNES AJOUTEES EN v2
               marché et produit (distance <= 3 mois), vide sinon
   ratio_prec, ratio_suiv   : prix_obs / voisin (vide si pas de voisin)
   aberrant_moyen, aberrant_serre : règle v2, voir ci-dessous.
+COLONNES AJOUTEES EN v3 (revue manuelle des valeurs hors seuil serré)
+  exclu_manuel     : 1 si la décision manuelle est « mettre_a_vide »
+  incertain_manuel : 1 si la décision manuelle est « incertain »
+  (« garder » et les lignes non revues valent 0 dans les deux colonnes.)
+  Le script s'arrête avec un message clair si le fichier de corrections est
+  absent, s'il contient une décision vide ou invalide, un doublon, ou une
+  ligne qui n'existe pas dans le panel.
 
 REGLE v2 DES VALEURS ABERRANTES
   Une observation est d'abord signalée par la règle v1 (rapport
@@ -43,14 +51,15 @@ REGLE v2 DES VALEURS ABERRANTES
     - aucun voisin disponible -> on ne peut pas trancher : aberrant = 1
       (prudence, signalé à part dans le rapport)
   Limite connue : deux erreurs consécutives identiques se valident
-  mutuellement (ex. Tanguiéta, riz, 300 deux mois de suite). Ces cas sont
-  listés dans le rapport pour examen manuel.
+  mutuellement (ex. Tanguiéta, riz, 300 deux mois de suite). La revue
+  manuelle (v3) tranche ces cas.
 """
 import os
 import numpy as np
 import pandas as pd
 
 RAW = "data/raw/BEN_RTFP_mkt_2007_2026-11-17.csv"
+CORRECTIONS = "reports/revue_manuelle/corrections_manuelles.csv"
 OUT = "data/processed/panel_prix_4produits.csv"
 RAPPORT = "reports/panel/rapport_panel.txt"
 
@@ -60,6 +69,35 @@ MARCHE_EXCLU = ["Market Average", "N'Dali"]
 SEUIL_MOYEN = (0.5, 2.0)
 SEUIL_SERRE = (0.67, 1.5)
 DIST_VOISIN_MAX = 3  # mois
+DECISIONS = {"garder", "mettre_a_vide", "incertain"}
+
+
+def lire_corrections(chemin):
+    """Lit corrections_manuelles.csv et le vérifie. Arrêt si quelque chose cloche."""
+    if not os.path.exists(chemin):
+        raise SystemExit(f"Fichier de corrections introuvable : {chemin}")
+    c = pd.read_csv(chemin, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+    manque = {"produit", "marche", "date", "decision"} - set(c.columns)
+    if manque:
+        raise SystemExit(f"Colonnes absentes de {chemin} : {sorted(manque)}")
+    d = pd.to_datetime(c["date"], format="%Y-%m-%d", errors="coerce")
+    autre = d.isna()
+    if autre.any():  # dates réécrites par un tableur (ex. 01/05/2020) : jour en premier
+        d[autre] = pd.to_datetime(c.loc[autre, "date"], dayfirst=True,
+                                  format="mixed", errors="coerce")
+    if d.isna().any():
+        raise SystemExit(f"{int(d.isna().sum())} date(s) illisible(s) dans {chemin}")
+    c["date"] = d
+    c["decision"] = c["decision"].str.strip()
+    mauvaises = c[~c["decision"].isin(DECISIONS)]
+    if len(mauvaises):
+        raise SystemExit(f"{len(mauvaises)} ligne(s) sans décision valide dans {chemin} "
+                         f"(attendu : garder, mettre_a_vide, incertain). Exemple : "
+                         f"{mauvaises.iloc[0][['produit', 'marche']].tolist()}")
+    n_dup = int(c.duplicated(["produit", "marche", "date"]).sum())
+    if n_dup:
+        raise SystemExit(f"{n_dup} doublon(s) (produit, marche, date) dans {chemin}")
+    return c
 
 
 def longueurs_sequences(prix):
@@ -107,7 +145,7 @@ def hors(r, seuil):
     return (r < seuil[0]) | (r > seuil[1])
 
 
-def construire(df_raw):
+def construire(df_raw, corr):
     df = df_raw.copy()
     df["price_date"] = pd.to_datetime(df["price_date"])
     df = df[~df["mkt_name"].isin(["Market Average"])].copy()
@@ -162,10 +200,24 @@ def construire(df_raw):
     P["hors_moyen"] = P["hors_moyen"].astype(int)
     P["hors_serre"] = P["hors_serre"].astype(int)
 
+    # v3 : décisions de la revue manuelle (rien n'est supprimé, on ajoute deux indicateurs)
+    cles_panel = set(zip(P["produit"], P["marche"], P["date"]))
+    absentes = [k for k in zip(corr["produit"], corr["marche"], corr["date"])
+                if k not in cles_panel]
+    if absentes:
+        p, m, d = absentes[0]
+        raise SystemExit(f"{len(absentes)} ligne(s) du fichier de corrections absente(s) du panel. "
+                         f"Première : {p} / {m} / {d:%Y-%m-%d} (nom, accent ou date à vérifier).")
+    dec = (corr.set_index(["produit", "marche", "date"])["decision"]
+           .reindex(pd.MultiIndex.from_frame(P[["produit", "marche", "date"]])).to_numpy())
+    P["exclu_manuel"] = (dec == "mettre_a_vide").astype(int)
+    P["incertain_manuel"] = (dec == "incertain").astype(int)
+
     cols = ["produit", "marche", "date", "prix_c", "prix_obs", "observe", "ratio",
             "hors_moyen", "hors_serre", "mois_sans_obs", "trust",
             "seq_len", "fige3", "fige6", "voisin_prec", "voisin_suiv",
-            "ratio_prec", "ratio_suiv", "aberrant_moyen", "aberrant_serre"]
+            "ratio_prec", "ratio_suiv", "aberrant_moyen", "aberrant_serre",
+            "exclu_manuel", "incertain_manuel"]
     return P[cols].sort_values(["produit", "marche", "date"]).reset_index(drop=True)
 
 
@@ -178,10 +230,10 @@ def joli(d, cols):
     return t.to_string(index=False)
 
 
-def rapport(P):
+def rapport(P, corr):
     L = []
     ecr = L.append
-    ecr("RAPPORT DU PANEL (v2)")
+    ecr("RAPPORT DU PANEL (v3)")
     ecr("=" * 60)
     ecr(f"Lignes : {len(P)}  (attendu 16200)")
     ecr(f"Marchés : {P.marche.nunique()}   Produits : {P.produit.nunique()}   "
@@ -190,6 +242,17 @@ def rapport(P):
     ecr(f"prix_c manquants : {P.prix_c.isna().sum()}")
     ecr(f"Marchés exclus présents par erreur : "
         f"{P.marche.isin(MARCHE_EXCLU).sum()}")
+    ecr("")
+    ecr("REVUE MANUELLE (reports/revue_manuelle/corrections_manuelles.csv) :")
+    ecr(f"  lignes lues : {len(corr)} | garder : {(corr.decision == 'garder').sum()} | "
+        f"mettre_a_vide : {(corr.decision == 'mettre_a_vide').sum()} | "
+        f"incertain : {(corr.decision == 'incertain').sum()}")
+    ecr(f"  dans le panel : exclu_manuel = 1 sur {int(P.exclu_manuel.sum())} ligne(s), "
+        f"incertain_manuel = 1 sur {int(P.incertain_manuel.sum())} ligne(s)")
+    touchees = P[(P.exclu_manuel == 1) | (P.incertain_manuel == 1)]
+    ecr(f"  parmi elles, lignes qui ne sont plus hors_serre : {int((touchees.hors_serre == 0).sum())}")
+    ecr("  exclu_manuel par produit : "
+        + ", ".join(f"{k} {int(v)}" for k, v in P.groupby("produit").exclu_manuel.sum().items()))
     ecr("")
     ecr("PART OBSERVEE par produit (%) :")
     ecr((P.groupby("produit").observe.mean() * 100).round(1).to_string())
@@ -241,11 +304,12 @@ def rapport(P):
 
 def main():
     df = pd.read_csv(RAW)
-    P = construire(df)
+    corr = lire_corrections(CORRECTIONS)
+    P = construire(df, corr)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     os.makedirs(os.path.dirname(RAPPORT), exist_ok=True)
     P.to_csv(OUT, index=False)
-    txt = rapport(P)
+    txt = rapport(P, corr)
     with open(RAPPORT, "w", encoding="utf-8") as fh:
         fh.write(txt)
     print(txt)
