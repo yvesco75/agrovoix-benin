@@ -1,0 +1,46 @@
+Panel : 16200 lignes, trust renseigné sur 16200
+
+Résumé de trust (toutes lignes) :
+count    16200.00
+mean         9.87
+std          0.23
+min          4.60
+25%          9.80
+50%          9.80
+75%         10.00
+max         10.00
+
+Part des lignes sous chaque seuil (%) :
+  trust < 6 : 0.0 %
+  trust < 8 : 0.4 %
+  trust < 9 : 0.8 %
+  trust < 10 : 58.3 %
+  trust = 10 : 41.7 %
+
+trust moyen par année et produit :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020     9.75      9.70  9.83  9.86
+2021     9.86      9.95  9.82  9.82
+2022     9.97      9.99  9.97  9.97
+2023     9.87      9.94  9.84  9.84
+2024     9.85      9.93  9.80  9.80
+2025     9.87      9.94  9.81  9.81
+2026     9.87      9.93  9.82  9.82
+
+Part des lignes avec trust < 9, par année et produit (%) :
+produit  Gari  Haricots  Maïs  Riz
+annee                             
+2020      7.3       8.5   4.4  3.8
+2021      0.0       0.0   0.0  0.0
+2022      0.0       0.0   0.0  0.0
+2023      0.0       0.0   0.0  0.0
+2024      0.0       0.0   0.0  0.0
+2025      0.0       0.0   0.0  0.0
+2026      0.0       0.0   0.0  0.0
+
+Selon que le prix du mois est observé (1) ou non (0) :
+         count  mean  part_<8_%
+observe                        
+0          358  9.84        3.4
+1        15842  9.87        0.3
