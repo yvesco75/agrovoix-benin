@@ -1,0 +1,32 @@
+Marchés avec coordonnées : 51 ; paires : 1275
+Marchés sans coordonnées : aucun
+
+Distances entre paires (km) :
+count    1275.0
+mean      225.9
+std       166.8
+min         1.1
+25%        70.8
+50%       197.9
+75%       369.2
+max       646.4
+
+Paires à moins de 5 km : 2
+10 paires les plus proches :
+              marche_1    marche_2   km
+                Dangbo       Hozin  1.1
+Ahidahomè (Porto-Novo)      Ouando  3.3
+                Ouègbo      Sehoue  8.0
+           Sèdjè-Dénou          Zè  8.0
+                Abomey     Bohicon  8.8
+                Zinvié          Zè  9.0
+                  Pobè Tatonnoukon 10.0
+             Azowlissè       Hozin 10.2
+               Ikpenlè Tatonnoukon 10.5
+               Ikpenlè        Pobè 10.9
+
+Paire la plus éloignée :
+marche_1 marche_2    km
+    Comé Karimama 646.4
+
+Marchés du panel sans coordonnées : aucun

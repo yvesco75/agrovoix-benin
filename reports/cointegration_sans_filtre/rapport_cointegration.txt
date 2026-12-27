@@ -1,0 +1,52 @@
+Règle de filtrage : sans_filtre ; valeurs observées écartées : 0 (remplacées par c_ en série complète, vides en observés seuls)
+Spécification : Johansen (trace, constante, 2 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 4054 (dont 1547 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         190          45.3    17.4
+Haricots     120          56.7    27.5
+Maïs         741          74.5    65.0
+Riz          496          20.0    11.7
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari        1035          51.6    19.7
+Haricots     903          76.4    49.7
+Maïs        1081          69.8    56.4
+Riz         1035          28.7    11.3
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    48.8      67.4  86.0  19.1
+100-250 km  46.6      42.0  51.2  15.7
+250-400 km  52.6      66.7  68.6  25.2
+>= 400 km    5.9       NaN  85.7  20.6
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   258  188
+100-250 km    73        50   160  108
+250-400 km    57        27   169  103
+>= 400 km     17         0   154   97
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    27.9      34.9  69.8  14.4
+100-250 km  16.4      14.0  51.9   9.3
+250-400 km  14.0      40.7  60.9   9.7
+>= 400 km    5.9       NaN  75.3  11.3
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   258  188
+100-250 km    73        50   160  108
+250-400 km    57        27   169  103
+>= 400 km     17         0   154   97
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 81 mois, le test rejette à tort dans 15.4 % des cas (Johansen) et 0.6 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
