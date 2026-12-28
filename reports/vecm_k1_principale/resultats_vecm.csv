@@ -1,0 +1,1619 @@
+produit,marche_1,marche_2,distance_km,principale,trace,cv95,johansen_rejette,eg_pmax,eg_rejette,retenue,rho,demi_vie,classe_km
+Gari,Abomey,Affamè,60.9,1,11.6872,15.4943,0,0.1346,0,False,,,< 100 km
+Gari,Abomey,Azowlissè,79.1,1,8.9791,15.4943,0,0.552,0,False,,,< 100 km
+Gari,Abomey,Banikoara,459.7,1,14.1534,15.4943,0,0.612,0,False,,,>= 400 km
+Gari,Abomey,Bassila,206.5,1,9.7328,15.4943,0,0.5846,0,False,,,100-250 km
+Gari,Abomey,Bohicon,8.8,1,16.6785,15.4943,1,0.0506,0,False,,,< 100 km
+Gari,Abomey,Dassa-Zoumè,70.6,1,21.359,15.4943,1,0.0408,1,True,0.6515,1.6178,< 100 km
+Gari,Abomey,Dasso,55.2,1,17.8859,15.4943,1,0.3815,0,False,,,< 100 km
+Gari,Abomey,Glazoué,92.1,1,18.3276,15.4943,1,0.5012,0,False,,,< 100 km
+Gari,Abomey,Kalalé,378.0,1,11.6292,15.4943,0,0.0715,0,False,,,250-400 km
+Gari,Abomey,Kassoua-Allah,285.1,1,18.3329,15.4943,1,0.6726,0,False,,,250-400 km
+Gari,Abomey,Klouékanmè,17.2,1,11.5605,15.4943,0,0.5795,0,False,,,< 100 km
+Gari,Abomey,Kpedekpo,56.5,1,18.2455,15.4943,1,0.0138,1,True,0.6199,1.4497,< 100 km
+Gari,Abomey,Kérou,406.1,1,15.6643,15.4943,1,0.5175,0,False,,,>= 400 km
+Gari,Abomey,Natitingou,353.3,1,17.4848,15.4943,1,0.3767,0,False,,,250-400 km
+Gari,Abomey,Nikki,334.9,1,19.1177,15.4943,1,0.0525,0,False,,,250-400 km
+Gari,Abomey,Ouesse,153.2,1,13.202,15.4943,0,0.0908,0,False,,,100-250 km
+Gari,Abomey,Péhunco,339.1,1,16.7214,15.4943,1,0.8109,0,False,,,250-400 km
+Gari,Abomey,Sinendé,354.0,1,19.3998,15.4943,1,0.5931,0,False,,,250-400 km
+Gari,Abomey,Tchaourou,201.7,1,15.8589,15.4943,1,0.7758,0,False,,,100-250 km
+Gari,Affamè,Azowlissè,26.8,1,18.9732,15.4943,1,0.0001,1,True,0.4608,0.8946,< 100 km
+Gari,Affamè,Banikoara,487.0,1,9.69,15.4943,0,0.9169,0,False,,,>= 400 km
+Gari,Affamè,Bassila,249.6,1,5.48,15.4943,0,0.4093,0,False,,,100-250 km
+Gari,Affamè,Bohicon,53.4,1,28.2692,15.4943,1,0.0103,1,True,0.5872,1.3021,< 100 km
+Gari,Affamè,Dassa-Zoumè,101.2,1,6.807,15.4943,0,0.6213,0,False,,,100-250 km
+Gari,Affamè,Dasso,11.2,1,32.6786,15.4943,1,0.0,1,True,0.1462,0.3604,< 100 km
+Gari,Affamè,Glazoué,120.6,1,9.4717,15.4943,0,0.7748,0,False,,,100-250 km
+Gari,Affamè,Kalalé,388.9,1,8.6011,15.4943,0,0.3658,0,False,,,250-400 km
+Gari,Affamè,Kassoua-Allah,329.9,1,24.6914,15.4943,1,0.9709,0,False,,,250-400 km
+Gari,Affamè,Klouékanmè,67.5,1,16.7356,15.4943,1,0.5417,0,False,,,< 100 km
+Gari,Affamè,Kpedekpo,35.7,1,25.158,15.4943,1,0.7096,0,False,,,< 100 km
+Gari,Affamè,Kérou,437.7,1,10.3795,15.4943,0,0.7761,0,False,,,>= 400 km
+Gari,Affamè,Natitingou,395.5,1,9.5725,15.4943,0,0.7678,0,False,,,250-400 km
+Gari,Affamè,Nikki,346.6,1,15.677,15.4943,1,0.6418,0,False,,,250-400 km
+Gari,Affamè,Ouesse,175.8,1,20.9614,15.4943,1,0.003,1,True,0.6715,1.7405,100-250 km
+Gari,Affamè,Péhunco,372.8,1,14.5649,15.4943,0,0.7799,0,False,,,250-400 km
+Gari,Affamè,Sinendé,381.5,1,15.8198,15.4943,1,0.667,0,False,,,250-400 km
+Gari,Affamè,Tchaourou,220.6,1,19.2559,15.4943,1,0.782,0,False,,,100-250 km
+Gari,Azowlissè,Banikoara,513.8,1,11.1653,15.4943,0,0.8793,0,False,,,>= 400 km
+Gari,Azowlissè,Bassila,275.4,1,2.979,15.4943,0,0.8342,0,False,,,250-400 km
+Gari,Azowlissè,Bohicon,73.2,1,16.8717,15.4943,1,0.1006,0,False,,,< 100 km
+Gari,Azowlissè,Dassa-Zoumè,127.5,1,4.438,15.4943,0,0.8056,0,False,,,100-250 km
+Gari,Azowlissè,Dasso,38.0,1,27.2558,15.4943,1,0.0,1,True,0.2985,0.5733,< 100 km
+Gari,Azowlissè,Glazoué,147.2,1,8.4425,15.4943,0,0.9004,0,False,,,100-250 km
+Gari,Azowlissè,Kalalé,414.3,1,6.0871,15.4943,0,0.5334,0,False,,,>= 400 km
+Gari,Azowlissè,Kassoua-Allah,355.6,1,24.9671,15.4943,1,0.7155,0,False,,,250-400 km
+Gari,Azowlissè,Klouékanmè,80.7,1,18.723,15.4943,1,0.739,0,False,,,< 100 km
+Gari,Azowlissè,Kpedekpo,62.3,1,16.5394,15.4943,1,0.3271,0,False,,,< 100 km
+Gari,Azowlissè,Kérou,464.5,1,9.7034,15.4943,0,0.903,0,False,,,>= 400 km
+Gari,Azowlissè,Natitingou,421.7,1,11.3911,15.4943,0,0.9037,0,False,,,>= 400 km
+Gari,Azowlissè,Nikki,372.1,1,14.2545,15.4943,0,0.6002,0,False,,,250-400 km
+Gari,Azowlissè,Ouesse,202.5,1,15.4897,15.4943,0,0.2143,0,False,,,100-250 km
+Gari,Azowlissè,Péhunco,399.5,1,16.685,15.4943,1,0.9043,0,False,,,250-400 km
+Gari,Azowlissè,Sinendé,408.3,1,12.5025,15.4943,0,0.8718,0,False,,,>= 400 km
+Gari,Azowlissè,Tchaourou,247.2,1,16.6548,15.4943,1,0.9025,0,False,,,100-250 km
+Gari,Banikoara,Bassila,267.2,1,9.9159,15.4943,0,0.7234,0,False,,,250-400 km
+Gari,Banikoara,Bohicon,458.8,1,12.0348,15.4943,0,0.4247,0,False,,,>= 400 km
+Gari,Banikoara,Dassa-Zoumè,391.2,1,11.9606,15.4943,0,0.9253,0,False,,,250-400 km
+Gari,Banikoara,Dasso,475.9,1,13.2536,15.4943,0,0.8421,0,False,,,>= 400 km
+Gari,Banikoara,Glazoué,369.8,1,21.5011,15.4943,1,0.0093,1,True,0.6342,1.5221,250-400 km
+Gari,Banikoara,Kalalé,151.3,1,8.9394,15.4943,0,0.8378,0,False,,,100-250 km
+Gari,Banikoara,Kassoua-Allah,214.8,1,24.4629,15.4943,1,0.0752,0,False,,,100-250 km
+Gari,Banikoara,Klouékanmè,473.3,1,17.8306,15.4943,1,0.0149,1,True,0.6746,1.7607,>= 400 km
+Gari,Banikoara,Kpedekpo,451.5,1,13.7756,15.4943,0,0.2966,0,False,,,>= 400 km
+Gari,Banikoara,Kérou,62.6,1,13.4761,15.4943,0,0.0924,0,False,,,< 100 km
+Gari,Banikoara,Natitingou,159.8,1,15.2615,15.4943,0,0.6128,0,False,,,100-250 km
+Gari,Banikoara,Nikki,172.1,1,20.2629,15.4943,1,0.1942,0,False,,,100-250 km
+Gari,Banikoara,Ouesse,311.4,1,15.2006,15.4943,0,0.2623,0,False,,,250-400 km
+Gari,Banikoara,Péhunco,127.3,1,19.8806,15.4943,1,0.0456,1,True,0.7165,2.0793,100-250 km
+Gari,Banikoara,Sinendé,105.8,1,22.599,15.4943,1,0.0098,1,True,0.5747,1.2513,100-250 km
+Gari,Banikoara,Tchaourou,267.4,1,22.9856,15.4943,1,0.0378,1,True,0.6586,1.6597,250-400 km
+Gari,Bassila,Bohicon,208.2,1,8.0719,15.4943,0,0.4043,0,False,,,100-250 km
+Gari,Bassila,Dassa-Zoumè,148.7,1,8.924,15.4943,0,0.5542,0,False,,,100-250 km
+Gari,Bassila,Dasso,238.8,1,7.9928,15.4943,0,0.6733,0,False,,,100-250 km
+Gari,Bassila,Glazoué,131.5,1,11.1749,15.4943,0,0.719,0,False,,,100-250 km
+Gari,Bassila,Kalalé,235.4,1,11.8449,15.4943,0,0.2051,0,False,,,100-250 km
+Gari,Bassila,Kassoua-Allah,80.4,1,15.4105,15.4943,0,0.8518,0,False,,,< 100 km
+Gari,Bassila,Klouékanmè,217.0,1,7.8118,15.4943,0,0.9103,0,False,,,100-250 km
+Gari,Bassila,Kpedekpo,218.0,1,9.5717,15.4943,0,0.6852,0,False,,,100-250 km
+Gari,Bassila,Kérou,208.0,1,13.0203,15.4943,0,0.5258,0,False,,,100-250 km
+Gari,Bassila,Natitingou,146.9,1,8.0362,15.4943,0,0.3586,0,False,,,100-250 km
+Gari,Bassila,Nikki,198.0,1,18.5005,15.4943,1,0.2179,0,False,,,100-250 km
+Gari,Bassila,Ouesse,100.7,1,10.8209,15.4943,0,0.3175,0,False,,,100-250 km
+Gari,Bassila,Péhunco,140.4,1,10.4923,15.4943,0,0.8602,0,False,,,100-250 km
+Gari,Bassila,Sinendé,167.1,1,13.4914,15.4943,0,0.4658,0,False,,,100-250 km
+Gari,Bassila,Tchaourou,103.0,1,13.1945,15.4943,0,0.8308,0,False,,,100-250 km
+Gari,Bohicon,Dassa-Zoumè,68.2,1,14.2935,15.4943,0,0.3486,0,False,,,< 100 km
+Gari,Bohicon,Dasso,47.0,1,26.2407,15.4943,1,0.0686,0,False,,,< 100 km
+Gari,Bohicon,Glazoué,89.8,1,15.2758,15.4943,0,0.7188,0,False,,,< 100 km
+Gari,Bohicon,Kalalé,374.6,1,11.6558,15.4943,0,0.0645,0,False,,,250-400 km
+Gari,Bohicon,Kassoua-Allah,287.4,1,24.7461,15.4943,1,0.12,0,False,,,250-400 km
+Gari,Bohicon,Klouékanmè,24.3,1,12.6717,15.4943,0,0.2739,0,False,,,< 100 km
+Gari,Bohicon,Kpedekpo,47.8,1,30.0788,15.4943,1,0.0003,1,True,0.4362,0.8355,< 100 km
+Gari,Bohicon,Kérou,405.9,1,11.638,15.4943,0,0.6938,0,False,,,>= 400 km
+Gari,Bohicon,Natitingou,355.1,1,16.4946,15.4943,1,0.5901,0,False,,,250-400 km
+Gari,Bohicon,Nikki,331.5,1,23.3833,15.4943,1,0.0094,1,True,0.5713,1.2383,250-400 km
+Gari,Bohicon,Ouesse,150.7,1,22.2362,15.4943,1,0.0044,1,True,0.5329,1.1014,100-250 km
+Gari,Bohicon,Péhunco,339.2,1,16.9449,15.4943,1,0.544,0,False,,,250-400 km
+Gari,Bohicon,Sinendé,353.0,1,19.5489,15.4943,1,0.5155,0,False,,,250-400 km
+Gari,Bohicon,Tchaourou,198.9,1,15.3749,15.4943,0,0.758,0,False,,,100-250 km
+Gari,Dassa-Zoumè,Dasso,90.3,1,9.9398,15.4943,0,0.9388,0,False,,,< 100 km
+Gari,Dassa-Zoumè,Glazoué,21.6,1,13.7295,15.4943,0,0.8971,0,False,,,< 100 km
+Gari,Dassa-Zoumè,Kalalé,307.7,1,11.0917,15.4943,0,0.7826,0,False,,,250-400 km
+Gari,Dassa-Zoumè,Kassoua-Allah,229.1,1,20.8718,15.4943,1,0.9072,0,False,,,100-250 km
+Gari,Dassa-Zoumè,Klouékanmè,86.5,1,12.2999,15.4943,0,0.9617,0,False,,,< 100 km
+Gari,Dassa-Zoumè,Kpedekpo,69.5,1,17.0039,15.4943,1,0.834,0,False,,,< 100 km
+Gari,Dassa-Zoumè,Kérou,339.3,1,17.623,15.4943,1,0.9267,0,False,,,250-400 km
+Gari,Dassa-Zoumè,Natitingou,294.3,1,15.5648,15.4943,1,0.8339,0,False,,,250-400 km
+Gari,Dassa-Zoumè,Nikki,264.6,1,24.8947,15.4943,1,0.9312,0,False,,,250-400 km
+Gari,Dassa-Zoumè,Ouesse,82.6,1,17.2312,15.4943,1,0.8701,0,False,,,< 100 km
+Gari,Dassa-Zoumè,Péhunco,273.3,1,21.4268,15.4943,1,0.9464,0,False,,,250-400 km
+Gari,Dassa-Zoumè,Sinendé,285.3,1,19.028,15.4943,1,0.9154,0,False,,,250-400 km
+Gari,Dassa-Zoumè,Tchaourou,131.0,1,22.1367,15.4943,1,0.9443,0,False,,,100-250 km
+Gari,Dasso,Glazoué,109.5,1,11.7159,15.4943,0,0.8774,0,False,,,100-250 km
+Gari,Dasso,Kalalé,378.5,1,14.9226,15.4943,0,0.1983,0,False,,,250-400 km
+Gari,Dasso,Kassoua-Allah,319.2,1,30.2664,15.4943,1,0.6076,0,False,,,250-400 km
+Gari,Dasso,Klouékanmè,64.4,1,21.1274,15.4943,1,0.5703,0,False,,,< 100 km
+Gari,Dasso,Kpedekpo,24.9,1,25.7292,15.4943,1,0.0,1,True,0.3863,0.7288,< 100 km
+Gari,Dasso,Kérou,426.5,1,10.9507,15.4943,0,0.8574,0,False,,,>= 400 km
+Gari,Dasso,Natitingou,384.6,1,10.7117,15.4943,0,0.8543,0,False,,,250-400 km
+Gari,Dasso,Nikki,336.1,1,19.394,15.4943,1,0.5284,0,False,,,250-400 km
+Gari,Dasso,Ouesse,164.6,1,28.5857,15.4943,1,0.0577,0,False,,,100-250 km
+Gari,Dasso,Péhunco,361.6,1,15.9396,15.4943,1,0.8539,0,False,,,250-400 km
+Gari,Dasso,Sinendé,370.4,1,14.3769,15.4943,0,0.7799,0,False,,,250-400 km
+Gari,Dasso,Tchaourou,209.6,1,16.5599,15.4943,1,0.8742,0,False,,,100-250 km
+Gari,Glazoué,Kalalé,286.7,1,11.6945,15.4943,0,0.536,0,False,,,250-400 km
+Gari,Glazoué,Kassoua-Allah,211.8,1,22.3703,15.4943,1,0.1471,0,False,,,100-250 km
+Gari,Glazoué,Klouékanmè,107.7,1,15.7308,15.4943,1,0.1113,0,False,,,100-250 km
+Gari,Glazoué,Kpedekpo,87.1,1,13.4695,15.4943,0,0.2189,0,False,,,< 100 km
+Gari,Glazoué,Kérou,318.3,1,20.8967,15.4943,1,0.0267,1,True,0.6995,1.9395,250-400 km
+Gari,Glazoué,Natitingou,275.7,1,21.9009,15.4943,1,0.6025,0,False,,,250-400 km
+Gari,Glazoué,Nikki,243.6,1,21.3998,15.4943,1,0.1455,0,False,,,100-250 km
+Gari,Glazoué,Ouesse,61.1,1,16.252,15.4943,1,0.4034,0,False,,,< 100 km
+Gari,Glazoué,Péhunco,252.7,1,22.18,15.4943,1,0.1345,0,False,,,250-400 km
+Gari,Glazoué,Sinendé,264.0,1,19.8501,15.4943,1,0.0482,1,True,0.6928,1.8886,250-400 km
+Gari,Glazoué,Tchaourou,109.7,1,22.7985,15.4943,1,0.0849,0,False,,,100-250 km
+Gari,Kalalé,Kassoua-Allah,230.7,1,18.3664,15.4943,1,0.1966,0,False,,,100-250 km
+Gari,Kalalé,Klouékanmè,394.2,1,10.5725,15.4943,0,0.757,0,False,,,250-400 km
+Gari,Kalalé,Kpedekpo,353.7,1,12.4109,15.4943,0,0.3889,0,False,,,250-400 km
+Gari,Kalalé,Kérou,151.3,1,12.5002,15.4943,0,0.4334,0,False,,,100-250 km
+Gari,Kalalé,Natitingou,218.8,1,6.9908,15.4943,0,0.3093,0,False,,,100-250 km
+Gari,Kalalé,Nikki,43.1,1,24.9846,15.4943,1,0.0037,1,True,0.4886,0.9678,< 100 km
+Gari,Kalalé,Ouesse,226.2,1,19.1243,15.4943,1,0.0309,1,True,0.64,1.5533,100-250 km
+Gari,Kalalé,Péhunco,151.1,1,11.9261,15.4943,0,0.2459,0,False,,,100-250 km
+Gari,Kalalé,Sinendé,109.5,1,16.4988,15.4943,1,0.2936,0,False,,,100-250 km
+Gari,Kalalé,Tchaourou,177.6,1,14.7504,15.4943,0,0.8769,0,False,,,100-250 km
+Gari,Kassoua-Allah,Klouékanmè,294.5,1,28.0187,15.4943,1,0.0024,1,True,0.5658,1.2169,250-400 km
+Gari,Kassoua-Allah,Kpedekpo,298.4,1,28.7101,15.4943,1,0.7312,0,False,,,250-400 km
+Gari,Kassoua-Allah,Kérou,152.3,1,23.3283,15.4943,1,0.2574,0,False,,,100-250 km
+Gari,Kassoua-Allah,Natitingou,70.1,1,22.5456,15.4943,1,0.536,0,False,,,< 100 km
+Gari,Kassoua-Allah,Nikki,203.8,1,21.9296,15.4943,1,0.0383,1,True,0.7762,2.7363,100-250 km
+Gari,Kassoua-Allah,Ouesse,174.7,1,23.6544,15.4943,1,0.3783,0,False,,,100-250 km
+Gari,Kassoua-Allah,Péhunco,92.9,1,33.1299,15.4943,1,0.3862,0,False,,,< 100 km
+Gari,Kassoua-Allah,Sinendé,133.4,1,28.3959,15.4943,1,0.0383,1,True,0.6503,1.6106,100-250 km
+Gari,Kassoua-Allah,Tchaourou,160.4,1,28.4067,15.4943,1,0.0717,0,False,,,100-250 km
+Gari,Klouékanmè,Kpedekpo,70.7,1,19.8658,15.4943,1,0.1263,0,False,,,< 100 km
+Gari,Klouékanmè,Kérou,418.9,1,16.1652,15.4943,1,0.3056,0,False,,,>= 400 km
+Gari,Klouékanmè,Natitingou,363.3,1,10.8001,15.4943,0,0.6185,0,False,,,250-400 km
+Gari,Klouékanmè,Nikki,351.0,1,18.1108,15.4943,1,0.5128,0,False,,,250-400 km
+Gari,Klouékanmè,Ouesse,168.7,1,20.7091,15.4943,1,0.1318,0,False,,,100-250 km
+Gari,Klouékanmè,Péhunco,351.6,1,15.7794,15.4943,1,0.0725,0,False,,,250-400 km
+Gari,Klouékanmè,Sinendé,367.7,1,17.8723,15.4943,1,0.0384,1,True,0.714,2.0579,250-400 km
+Gari,Klouékanmè,Tchaourou,217.4,1,20.6433,15.4943,1,0.6657,0,False,,,100-250 km
+Gari,Kpedekpo,Kérou,402.6,1,16.0314,15.4943,1,0.6196,0,False,,,>= 400 km
+Gari,Kpedekpo,Natitingou,362.9,1,14.6851,15.4943,0,0.4573,0,False,,,250-400 km
+Gari,Kpedekpo,Nikki,311.3,1,24.7318,15.4943,1,0.0157,1,True,0.6082,1.3941,250-400 km
+Gari,Kpedekpo,Ouesse,140.4,1,28.5755,15.4943,1,0.0004,1,True,0.4752,0.9317,100-250 km
+Gari,Kpedekpo,Péhunco,338.1,1,20.4915,15.4943,1,0.2033,0,False,,,250-400 km
+Gari,Kpedekpo,Sinendé,346.1,1,20.6067,15.4943,1,0.1835,0,False,,,250-400 km
+Gari,Kpedekpo,Tchaourou,184.9,1,19.582,15.4943,1,0.2649,0,False,,,100-250 km
+Gari,Kérou,Natitingou,99.2,1,15.5904,15.4943,1,0.5533,0,False,,,< 100 km
+Gari,Kérou,Nikki,155.8,1,17.9791,15.4943,1,0.3972,0,False,,,100-250 km
+Gari,Kérou,Ouesse,262.4,1,15.9524,15.4943,1,0.3905,0,False,,,250-400 km
+Gari,Kérou,Péhunco,67.8,1,20.9441,15.4943,1,0.0886,0,False,,,< 100 km
+Gari,Kérou,Sinendé,62.0,1,28.5512,15.4943,1,0.0043,1,True,0.5338,1.1042,< 100 km
+Gari,Kérou,Tchaourou,222.3,1,23.6338,15.4943,1,0.1167,0,False,,,100-250 km
+Gari,Natitingou,Nikki,204.3,1,17.1973,15.4943,1,0.0903,0,False,,,100-250 km
+Gari,Natitingou,Ouesse,231.3,1,11.405,15.4943,0,0.5404,0,False,,,100-250 km
+Gari,Natitingou,Péhunco,68.3,1,18.0719,15.4943,1,0.1123,0,False,,,< 100 km
+Gari,Natitingou,Sinendé,109.5,1,16.2364,15.4943,1,0.3906,0,False,,,100-250 km
+Gari,Natitingou,Tchaourou,206.1,1,19.4458,15.4943,1,0.3408,0,False,,,100-250 km
+Gari,Nikki,Ouesse,183.1,1,23.2692,15.4943,1,0.0079,1,True,0.5358,1.1107,100-250 km
+Gari,Nikki,Péhunco,136.3,1,27.6176,15.4943,1,0.8357,0,False,,,100-250 km
+Gari,Nikki,Sinendé,101.2,1,30.6286,15.4943,1,0.0199,1,True,0.6831,1.8184,100-250 km
+Gari,Nikki,Tchaourou,134.6,1,21.1338,15.4943,1,0.3158,0,False,,,100-250 km
+Gari,Ouesse,Péhunco,198.9,1,18.9289,15.4943,1,0.2596,0,False,,,100-250 km
+Gari,Ouesse,Sinendé,205.8,1,17.1493,15.4943,1,0.1984,0,False,,,100-250 km
+Gari,Ouesse,Tchaourou,48.7,1,22.0221,15.4943,1,0.4878,0,False,,,< 100 km
+Gari,Péhunco,Sinendé,43.3,1,31.8166,15.4943,1,0.0006,1,True,0.4914,0.9755,< 100 km
+Gari,Péhunco,Tchaourou,162.9,1,30.3609,15.4943,1,0.0025,1,True,0.4735,0.9272,100-250 km
+Gari,Sinendé,Tchaourou,163.0,1,26.5759,15.4943,1,0.0371,1,True,0.6225,1.4622,100-250 km
+Haricots,Affamè,Bassila,249.6,1,24.5727,15.4943,1,0.3049,0,False,,,100-250 km
+Haricots,Affamè,Covè,37.3,1,33.9007,15.4943,1,0.0022,1,True,0.4048,0.7664,< 100 km
+Haricots,Affamè,Dassa-Zoumè,101.2,1,16.5274,15.4943,1,0.9219,0,False,,,100-250 km
+Haricots,Affamè,Dogbo,76.1,1,16.5389,15.4943,1,0.2296,0,False,,,< 100 km
+Haricots,Affamè,Glazoué,120.6,1,12.0292,15.4943,0,0.4546,0,False,,,100-250 km
+Haricots,Affamè,Ikpenlè,16.7,1,31.6809,15.4943,1,0.0007,1,True,0.4406,0.8457,< 100 km
+Haricots,Affamè,Kassoua-Allah,329.9,1,27.7139,15.4943,1,0.2093,0,False,,,250-400 km
+Haricots,Affamè,Kétou,52.1,1,26.5404,15.4943,1,0.0001,1,True,0.4631,0.9005,< 100 km
+Haricots,Affamè,Nikki,346.6,1,28.815,15.4943,1,0.002,1,True,0.4699,0.9178,250-400 km
+Haricots,Affamè,Ouesse,175.8,1,16.3935,15.4943,1,0.1094,0,False,,,100-250 km
+Haricots,Affamè,Parakou,271.8,1,12.136,15.4943,0,0.9245,0,False,,,250-400 km
+Haricots,Affamè,Savalou,126.1,1,17.4874,15.4943,1,0.054,0,False,,,100-250 km
+Haricots,Affamè,Sèdjè-Dénou,23.3,1,26.1962,15.4943,1,0.872,0,False,,,< 100 km
+Haricots,Affamè,Tatonnoukon,12.9,1,26.4219,15.4943,1,0.0001,1,True,0.4312,0.8241,< 100 km
+Haricots,Affamè,Zè,30.5,1,21.7286,15.4943,1,0.1624,0,False,,,< 100 km
+Haricots,Bassila,Covè,212.3,1,28.6154,15.4943,1,0.4627,0,False,,,100-250 km
+Haricots,Bassila,Dassa-Zoumè,148.7,1,25.3987,15.4943,1,0.791,0,False,,,100-250 km
+Haricots,Bassila,Dogbo,246.1,1,22.0299,15.4943,1,0.6149,0,False,,,100-250 km
+Haricots,Bassila,Glazoué,131.5,1,22.1665,15.4943,1,0.7783,0,False,,,100-250 km
+Haricots,Bassila,Ikpenlè,257.9,1,19.262,15.4943,1,0.2099,0,False,,,250-400 km
+Haricots,Bassila,Kassoua-Allah,80.4,1,29.0278,15.4943,1,0.2308,0,False,,,< 100 km
+Haricots,Bassila,Kétou,210.1,1,26.4501,15.4943,1,0.3538,0,False,,,100-250 km
+Haricots,Bassila,Nikki,198.0,1,27.928,15.4943,1,0.3321,0,False,,,100-250 km
+Haricots,Bassila,Ouesse,100.7,1,14.0732,15.4943,0,0.4527,0,False,,,100-250 km
+Haricots,Bassila,Parakou,109.9,1,25.5332,15.4943,1,0.5015,0,False,,,100-250 km
+Haricots,Bassila,Savalou,124.5,1,21.0581,15.4943,1,0.3801,0,False,,,100-250 km
+Haricots,Bassila,Sèdjè-Dénou,266.4,1,35.0685,15.4943,1,0.0519,0,False,,,250-400 km
+Haricots,Bassila,Tatonnoukon,247.5,1,24.3139,15.4943,1,0.2799,0,False,,,100-250 km
+Haricots,Bassila,Zè,268.8,1,34.89,15.4943,1,0.5607,0,False,,,250-400 km
+Haricots,Covè,Dassa-Zoumè,64.2,1,19.5567,15.4943,1,0.8305,0,False,,,< 100 km
+Haricots,Covè,Dogbo,76.6,1,24.3346,15.4943,1,0.0803,0,False,,,< 100 km
+Haricots,Covè,Glazoué,84.1,1,20.6595,15.4943,1,0.4704,0,False,,,< 100 km
+Haricots,Covè,Ikpenlè,48.0,1,40.1773,15.4943,1,0.0086,1,True,0.3602,0.6788,< 100 km
+Haricots,Covè,Kassoua-Allah,292.6,1,34.895,15.4943,1,0.0003,1,True,0.435,0.8327,250-400 km
+Haricots,Covè,Kétou,32.6,1,37.865,15.4943,1,0.0001,1,True,0.341,0.6442,< 100 km
+Haricots,Covè,Nikki,317.2,1,40.2812,15.4943,1,0.0001,1,True,0.3188,0.6064,250-400 km
+Haricots,Covè,Ouesse,141.5,1,24.2269,15.4943,1,0.4141,0,False,,,100-250 km
+Haricots,Covè,Parakou,238.7,1,25.207,15.4943,1,0.2614,0,False,,,100-250 km
+Haricots,Covè,Savalou,88.9,1,27.2489,15.4943,1,0.0511,0,False,,,< 100 km
+Haricots,Covè,Sèdjè-Dénou,55.8,1,34.9177,15.4943,1,0.3637,0,False,,,< 100 km
+Haricots,Covè,Tatonnoukon,37.6,1,41.1649,15.4943,1,0.0018,1,True,0.3773,0.7112,< 100 km
+Haricots,Covè,Zè,60.1,1,30.8147,15.4943,1,0.4516,0,False,,,< 100 km
+Haricots,Dassa-Zoumè,Dogbo,118.0,1,15.6529,15.4943,1,0.5679,0,False,,,100-250 km
+Haricots,Dassa-Zoumè,Glazoué,21.6,1,17.9463,15.4943,1,0.4603,0,False,,,< 100 km
+Haricots,Dassa-Zoumè,Ikpenlè,109.3,1,16.4944,15.4943,1,0.6434,0,False,,,100-250 km
+Haricots,Dassa-Zoumè,Kassoua-Allah,229.1,1,15.3915,15.4943,0,0.6546,0,False,,,100-250 km
+Haricots,Dassa-Zoumè,Kétou,64.2,1,15.6191,15.4943,1,0.9243,0,False,,,< 100 km
+Haricots,Dassa-Zoumè,Nikki,264.6,1,18.252,15.4943,1,0.8274,0,False,,,250-400 km
+Haricots,Dassa-Zoumè,Ouesse,82.6,1,17.3698,15.4943,1,0.0961,0,False,,,< 100 km
+Haricots,Dassa-Zoumè,Parakou,180.3,1,22.4434,15.4943,1,0.4203,0,False,,,100-250 km
+Haricots,Dassa-Zoumè,Savalou,30.3,1,17.918,15.4943,1,0.1398,0,False,,,< 100 km
+Haricots,Dassa-Zoumè,Sèdjè-Dénou,119.5,1,19.5333,15.4943,1,0.7576,0,False,,,100-250 km
+Haricots,Dassa-Zoumè,Tatonnoukon,98.9,1,15.1285,15.4943,0,0.6637,0,False,,,< 100 km
+Haricots,Dassa-Zoumè,Zè,123.0,1,13.2795,15.4943,0,0.8262,0,False,,,100-250 km
+Haricots,Dogbo,Glazoué,139.2,1,17.1572,15.4943,1,0.2433,0,False,,,100-250 km
+Haricots,Dogbo,Ikpenlè,92.2,1,21.178,15.4943,1,0.2454,0,False,,,< 100 km
+Haricots,Dogbo,Kassoua-Allah,322.5,1,21.3288,15.4943,1,0.3743,0,False,,,250-400 km
+Haricots,Dogbo,Kétou,108.9,1,16.3367,15.4943,1,0.1652,0,False,,,100-250 km
+Haricots,Dogbo,Nikki,382.5,1,23.3104,15.4943,1,0.3421,0,False,,,250-400 km
+Haricots,Dogbo,Ouesse,200.3,1,27.092,15.4943,1,0.0008,1,True,0.541,1.1281,100-250 km
+Haricots,Dogbo,Parakou,297.6,1,17.0543,15.4943,1,0.1719,0,False,,,250-400 km
+Haricots,Dogbo,Savalou,127.2,1,19.895,15.4943,1,0.0265,1,True,0.6993,1.9379,100-250 km
+Haricots,Dogbo,Sèdjè-Dénou,65.8,1,19.1967,15.4943,1,0.856,0,False,,,< 100 km
+Haricots,Dogbo,Tatonnoukon,88.2,1,21.288,15.4943,1,0.207,0,False,,,< 100 km
+Haricots,Dogbo,Zè,60.0,1,20.2635,15.4943,1,0.5601,0,False,,,< 100 km
+Haricots,Glazoué,Ikpenlè,127.2,1,9.4273,15.4943,0,0.4799,0,False,,,100-250 km
+Haricots,Glazoué,Kassoua-Allah,211.8,1,15.5607,15.4943,1,0.2592,0,False,,,100-250 km
+Haricots,Glazoué,Kétou,78.6,1,11.4191,15.4943,0,0.368,0,False,,,< 100 km
+Haricots,Glazoué,Nikki,243.6,1,18.4157,15.4943,1,0.1468,0,False,,,100-250 km
+Haricots,Glazoué,Ouesse,61.1,1,19.0074,15.4943,1,0.1161,0,False,,,< 100 km
+Haricots,Glazoué,Parakou,158.7,1,12.8369,15.4943,0,0.5502,0,False,,,100-250 km
+Haricots,Glazoué,Savalou,30.1,1,14.5816,15.4943,0,0.222,0,False,,,< 100 km
+Haricots,Glazoué,Sèdjè-Dénou,139.8,1,12.2281,15.4943,0,0.9046,0,False,,,100-250 km
+Haricots,Glazoué,Tatonnoukon,117.0,1,11.0081,15.4943,0,0.4222,0,False,,,100-250 km
+Haricots,Glazoué,Zè,143.7,1,18.7736,15.4943,1,0.4392,0,False,,,100-250 km
+Haricots,Ikpenlè,Kassoua-Allah,338.3,1,23.8506,15.4943,1,0.0032,1,True,0.5878,1.3044,250-400 km
+Haricots,Ikpenlè,Kétou,52.3,1,25.0578,15.4943,1,0.0055,1,True,0.5421,1.132,< 100 km
+Haricots,Ikpenlè,Nikki,345.3,1,35.3743,15.4943,1,0.0045,1,True,0.4093,0.7759,250-400 km
+Haricots,Ikpenlè,Ouesse,179.3,1,15.4764,15.4943,0,0.1672,0,False,,,100-250 km
+Haricots,Ikpenlè,Parakou,273.5,1,13.149,15.4943,0,0.2728,0,False,,,250-400 km
+Haricots,Ikpenlè,Savalou,136.1,1,17.5109,15.4943,1,0.0388,1,True,0.6709,1.7364,100-250 km
+Haricots,Ikpenlè,Sèdjè-Dénou,32.6,1,19.5074,15.4943,1,0.9111,0,False,,,< 100 km
+Haricots,Ikpenlè,Tatonnoukon,10.5,1,23.6894,15.4943,1,0.0004,1,True,0.483,0.9524,< 100 km
+Haricots,Ikpenlè,Zè,40.5,1,19.3109,15.4943,1,0.0165,1,True,0.5116,1.0342,< 100 km
+Haricots,Kassoua-Allah,Kétou,290.3,1,28.2226,15.4943,1,0.0,1,True,0.4028,0.7622,250-400 km
+Haricots,Kassoua-Allah,Nikki,203.8,1,32.5392,15.4943,1,0.0005,1,True,0.4843,0.9559,100-250 km
+Haricots,Kassoua-Allah,Ouesse,174.7,1,17.3839,15.4943,1,0.1022,0,False,,,100-250 km
+Haricots,Kassoua-Allah,Parakou,140.6,1,16.2863,15.4943,1,0.3122,0,False,,,100-250 km
+Haricots,Kassoua-Allah,Savalou,204.4,1,19.5389,15.4943,1,0.06,0,False,,,100-250 km
+Haricots,Kassoua-Allah,Sèdjè-Dénou,346.3,1,23.9377,15.4943,1,0.8901,0,False,,,250-400 km
+Haricots,Kassoua-Allah,Tatonnoukon,328.0,1,23.4357,15.4943,1,0.0011,1,True,0.5313,1.096,250-400 km
+Haricots,Kassoua-Allah,Zè,348.5,1,31.7024,15.4943,1,0.0,1,True,0.1934,0.4219,250-400 km
+Haricots,Kétou,Nikki,294.6,1,30.245,15.4943,1,0.0,1,True,0.4057,0.7684,250-400 km
+Haricots,Kétou,Ouesse,127.2,1,16.724,15.4943,1,0.1016,0,False,,,100-250 km
+Haricots,Kétou,Parakou,221.3,1,11.7366,15.4943,0,0.3032,0,False,,,100-250 km
+Haricots,Kétou,Savalou,94.0,1,16.4959,15.4943,1,0.048,1,True,0.6949,1.9046,< 100 km
+Haricots,Kétou,Sèdjè-Dénou,75.2,1,20.7116,15.4943,1,0.3389,0,False,,,< 100 km
+Haricots,Kétou,Tatonnoukon,43.5,1,28.1822,15.4943,1,0.0006,1,True,0.4006,0.7578,< 100 km
+Haricots,Kétou,Zè,81.7,1,29.5998,15.4943,1,0.0012,1,True,0.2369,0.4813,< 100 km
+Haricots,Nikki,Ouesse,183.1,1,23.6251,15.4943,1,0.0293,1,True,0.5825,1.2826,100-250 km
+Haricots,Nikki,Parakou,92.9,1,14.3511,15.4943,0,0.2992,0,False,,,< 100 km
+Haricots,Nikki,Savalou,261.7,1,25.7146,15.4943,1,0.005,1,True,0.5114,1.0338,250-400 km
+Haricots,Nikki,Sèdjè-Dénou,369.5,1,26.4483,15.4943,1,0.8551,0,False,,,250-400 km
+Haricots,Nikki,Tatonnoukon,337.7,1,28.2058,15.4943,1,0.008,1,True,0.4922,0.9778,250-400 km
+Haricots,Nikki,Zè,375.5,1,29.6985,15.4943,1,0.224,0,False,,,250-400 km
+Haricots,Ouesse,Parakou,97.9,1,17.5164,15.4943,1,0.2252,0,False,,,< 100 km
+Haricots,Ouesse,Savalou,79.6,1,31.6553,15.4943,1,0.0003,1,True,0.3724,0.7017,< 100 km
+Haricots,Ouesse,Sèdjè-Dénou,196.9,1,17.826,15.4943,1,0.8115,0,False,,,100-250 km
+Haricots,Ouesse,Tatonnoukon,169.8,1,18.6791,15.4943,1,0.0631,0,False,,,100-250 km
+Haricots,Ouesse,Zè,201.6,1,17.902,15.4943,1,0.1642,0,False,,,100-250 km
+Haricots,Parakou,Savalou,172.9,1,15.1338,15.4943,0,0.4272,0,False,,,100-250 km
+Haricots,Parakou,Sèdjè-Dénou,293.5,1,15.3599,15.4943,0,0.867,0,False,,,250-400 km
+Haricots,Parakou,Tatonnoukon,264.7,1,15.7152,15.4943,1,0.1597,0,False,,,250-400 km
+Haricots,Parakou,Zè,298.6,1,12.4623,15.4943,0,0.6451,0,False,,,250-400 km
+Haricots,Savalou,Sèdjè-Dénou,141.9,1,15.5853,15.4943,1,0.8487,0,False,,,100-250 km
+Haricots,Savalou,Tatonnoukon,125.6,1,20.3295,15.4943,1,0.0257,1,True,0.6247,1.4731,100-250 km
+Haricots,Savalou,Zè,144.3,1,21.1347,15.4943,1,0.0065,1,True,0.5625,1.2048,100-250 km
+Haricots,Sèdjè-Dénou,Tatonnoukon,34.8,1,19.2959,15.4943,1,0.9375,0,False,,,< 100 km
+Haricots,Sèdjè-Dénou,Zè,8.0,1,23.3644,15.4943,1,0.9004,0,False,,,< 100 km
+Haricots,Tatonnoukon,Zè,42.4,1,20.4215,15.4943,1,0.0211,1,True,0.5209,1.0627,< 100 km
+Maïs,Abomey,Affamè,60.9,1,26.8714,15.4943,1,0.0005,1,True,0.4172,0.7929,< 100 km
+Maïs,Abomey,Ahidahomè (Porto-Novo),102.7,1,31.6654,15.4943,1,0.0352,1,True,0.3745,0.7058,100-250 km
+Maïs,Abomey,Azovè,41.0,1,29.7356,15.4943,1,0.3645,0,False,,,< 100 km
+Maïs,Abomey,Azowlissè,79.1,1,21.9413,15.4943,1,0.0079,1,True,0.6431,1.57,< 100 km
+Maïs,Abomey,Banikoara,459.7,1,22.4948,15.4943,1,0.0014,1,True,0.6257,1.4783,>= 400 km
+Maïs,Abomey,Bassila,206.5,1,15.2219,15.4943,0,0.037,1,False,,,100-250 km
+Maïs,Abomey,Bohicon,8.8,1,25.8984,15.4943,1,0.0,1,True,0.4606,0.8941,< 100 km
+Maïs,Abomey,Cobly,386.7,1,18.2483,15.4943,1,0.0074,1,True,0.597,1.3436,250-400 km
+Maïs,Abomey,Covè,38.9,1,25.3058,15.4943,1,0.0128,1,True,0.3672,0.6918,< 100 km
+Maïs,Abomey,Dangbo,90.1,1,22.1769,15.4943,1,0.0005,1,True,0.5128,1.0377,< 100 km
+Maïs,Abomey,Dantokpa,102.3,1,21.7933,15.4943,1,0.0005,1,True,0.6081,1.3935,100-250 km
+Maïs,Abomey,Dassa-Zoumè,70.6,1,14.0951,15.4943,0,0.2332,0,False,,,< 100 km
+Maïs,Abomey,Dasso,55.2,1,34.0609,15.4943,1,0.0,1,True,0.2057,0.4383,< 100 km
+Maïs,Abomey,Djougou,283.5,1,23.5426,15.4943,1,0.0068,1,True,0.5758,1.2559,250-400 km
+Maïs,Abomey,Dogbo,47.7,1,26.9284,15.4943,1,0.002,1,True,0.4555,0.8815,< 100 km
+Maïs,Abomey,Glazoué,92.1,1,10.2392,15.4943,0,0.3609,0,False,,,< 100 km
+Maïs,Abomey,Hozin,89.3,1,18.683,15.4943,1,0.0055,1,True,0.6292,1.496,< 100 km
+Maïs,Abomey,Karimama,559.2,1,27.6032,15.4943,1,0.016,1,True,0.5145,1.043,>= 400 km
+Maïs,Abomey,Kassoua-Allah,285.1,1,21.4273,15.4943,1,0.0038,1,True,0.5801,1.2728,250-400 km
+Maïs,Abomey,Kérou,406.1,1,21.5147,15.4943,1,0.0006,1,True,0.5954,1.3368,>= 400 km
+Maïs,Abomey,Malanville (CBM),542.2,1,27.9552,15.4943,1,0.0002,1,True,0.4827,0.9517,>= 400 km
+Maïs,Abomey,Natitingou,353.3,1,22.4015,15.4943,1,0.0096,1,True,0.5359,1.1112,250-400 km
+Maïs,Abomey,Nikki,334.9,1,24.9078,15.4943,1,0.0259,1,True,0.5693,1.2304,250-400 km
+Maïs,Abomey,Ouando,100.5,1,27.0579,15.4943,1,0.0,1,True,0.4259,0.8121,100-250 km
+Maïs,Abomey,Ouesse,153.2,1,15.6301,15.4943,1,0.0251,1,True,0.7079,2.0063,100-250 km
+Maïs,Abomey,Ouègbo,46.7,1,27.8354,15.4943,1,0.002,1,True,0.4754,0.9321,< 100 km
+Maïs,Abomey,Parakou,250.8,1,12.7223,15.4943,0,0.4235,0,False,,,250-400 km
+Maïs,Abomey,Péhunco,339.1,1,31.8691,15.4943,1,0.0006,1,True,0.4454,0.857,250-400 km
+Maïs,Abomey,Savalou,83.4,1,14.5313,15.4943,0,0.5747,0,False,,,< 100 km
+Maïs,Abomey,Sehoue,40.1,1,25.8317,15.4943,1,0.0005,1,True,0.4333,0.8289,< 100 km
+Maïs,Abomey,Sinendé,354.0,1,15.91,15.4943,1,0.0542,0,False,,,250-400 km
+Maïs,Abomey,So-Ava,90.5,1,20.6254,15.4943,1,0.0208,1,True,0.4705,0.9194,< 100 km
+Maïs,Abomey,Sèdjè-Dénou,66.9,1,15.8429,15.4943,1,0.4598,0,False,,,< 100 km
+Maïs,Abomey,Sékou,66.2,1,31.8169,15.4943,1,0.1022,0,False,,,< 100 km
+Maïs,Abomey,Tanguiéta,390.6,1,20.8318,15.4943,1,0.0011,1,True,0.6384,1.5445,250-400 km
+Maïs,Abomey,Yoko,86.1,1,23.2297,15.4943,1,0.0004,1,True,0.4441,0.8541,< 100 km
+Maïs,Abomey,Zinvié,75.4,1,33.8505,15.4943,1,0.0002,1,True,0.3252,0.6171,< 100 km
+Maïs,Abomey,Zogbodomey,31.6,1,31.8686,15.4943,1,0.0,1,True,0.215,0.4509,< 100 km
+Maïs,Abomey,Zè,66.5,1,22.871,15.4943,1,0.0001,1,True,0.5494,1.1574,< 100 km
+Maïs,Affamè,Ahidahomè (Porto-Novo),48.5,1,24.9201,15.4943,1,0.0,1,True,0.3658,0.6892,< 100 km
+Maïs,Affamè,Azovè,85.1,1,25.2307,15.4943,1,0.0038,1,True,0.5228,1.0687,< 100 km
+Maïs,Affamè,Azowlissè,26.8,1,24.0105,15.4943,1,0.0297,1,True,0.4167,0.7919,< 100 km
+Maïs,Affamè,Banikoara,487.0,1,20.309,15.4943,1,0.0517,0,False,,,>= 400 km
+Maïs,Affamè,Bassila,249.6,1,20.4784,15.4943,1,0.0049,1,True,0.5864,1.2988,100-250 km
+Maïs,Affamè,Bohicon,53.4,1,23.4082,15.4943,1,0.0136,1,True,0.5678,1.2248,< 100 km
+Maïs,Affamè,Cobly,433.7,1,19.8507,15.4943,1,0.0137,1,True,0.5341,1.105,>= 400 km
+Maïs,Affamè,Covè,37.3,1,26.3066,15.4943,1,0.0057,1,True,0.3556,0.6704,< 100 km
+Maïs,Affamè,Dangbo,36.7,1,21.4039,15.4943,1,0.0406,1,True,0.534,1.1047,< 100 km
+Maïs,Affamè,Dantokpa,60.2,1,22.3949,15.4943,1,0.0147,1,True,0.5837,1.2874,< 100 km
+Maïs,Affamè,Dassa-Zoumè,101.2,1,25.6595,15.4943,1,0.0619,0,False,,,100-250 km
+Maïs,Affamè,Dasso,11.2,1,32.9549,15.4943,1,0.0,1,True,0.2709,0.5307,< 100 km
+Maïs,Affamè,Djougou,323.5,1,26.586,15.4943,1,0.0002,1,True,0.4583,0.8884,250-400 km
+Maïs,Affamè,Dogbo,76.1,1,23.1705,15.4943,1,0.0019,1,True,0.5327,1.1006,< 100 km
+Maïs,Affamè,Glazoué,120.6,1,14.2884,15.4943,0,0.0791,0,False,,,100-250 km
+Maïs,Affamè,Hozin,35.6,1,28.0959,15.4943,1,0.0001,1,True,0.3009,0.5772,< 100 km
+Maïs,Affamè,Karimama,579.0,1,30.8622,15.4943,1,0.0002,1,True,0.4161,0.7906,>= 400 km
+Maïs,Affamè,Kassoua-Allah,329.9,1,25.1335,15.4943,1,0.0009,1,True,0.4802,0.945,250-400 km
+Maïs,Affamè,Kérou,437.7,1,19.2127,15.4943,1,0.006,1,True,0.5619,1.2024,>= 400 km
+Maïs,Affamè,Malanville (CBM),559.4,1,26.9043,15.4943,1,0.0007,1,True,0.4724,0.9244,>= 400 km
+Maïs,Affamè,Natitingou,395.5,1,28.7366,15.4943,1,0.0,1,True,0.362,0.6822,250-400 km
+Maïs,Affamè,Nikki,346.6,1,24.8628,15.4943,1,0.0008,1,True,0.5103,1.0304,250-400 km
+Maïs,Affamè,Ouando,47.5,1,22.2964,15.4943,1,0.0014,1,True,0.4645,0.904,< 100 km
+Maïs,Affamè,Ouesse,175.8,1,16.4275,15.4943,1,0.0303,1,True,0.6854,1.8346,100-250 km
+Maïs,Affamè,Ouègbo,35.3,1,21.911,15.4943,1,0.0037,1,True,0.5857,1.2956,< 100 km
+Maïs,Affamè,Parakou,271.8,1,14.4064,15.4943,0,0.1477,0,False,,,250-400 km
+Maïs,Affamè,Péhunco,372.8,1,25.352,15.4943,1,0.0007,1,True,0.4947,0.985,250-400 km
+Maïs,Affamè,Savalou,126.1,1,18.8144,15.4943,1,0.0378,1,True,0.7135,2.053,100-250 km
+Maïs,Affamè,Sehoue,40.5,1,23.0214,15.4943,1,0.0,1,True,0.3893,0.7347,< 100 km
+Maïs,Affamè,Sinendé,381.5,1,18.2505,15.4943,1,0.0632,0,False,,,250-400 km
+Maïs,Affamè,So-Ava,49.7,1,24.8297,15.4943,1,0.0102,1,True,0.4265,0.8134,< 100 km
+Maïs,Affamè,Sèdjè-Dénou,23.3,1,18.4624,15.4943,1,0.0564,0,False,,,< 100 km
+Maïs,Affamè,Sékou,41.6,1,22.8992,15.4943,1,0.0004,1,True,0.573,1.2448,< 100 km
+Maïs,Affamè,Tanguiéta,433.1,1,18.5948,15.4943,1,0.0213,1,True,0.6486,1.6009,>= 400 km
+Maïs,Affamè,Yoko,27.1,1,25.6256,15.4943,1,0.0001,1,True,0.4801,0.9447,< 100 km
+Maïs,Affamè,Zinvié,35.5,1,27.996,15.4943,1,0.0,1,True,0.3472,0.6552,< 100 km
+Maïs,Affamè,Zogbodomey,29.5,1,21.0416,15.4943,1,0.0679,0,False,,,< 100 km
+Maïs,Affamè,Zè,30.5,1,24.0269,15.4943,1,0.0081,1,True,0.4278,0.8163,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Azovè,113.2,1,23.3101,15.4943,1,0.0566,0,False,,,100-250 km
+Maïs,Ahidahomè (Porto-Novo),Azowlissè,23.7,1,13.4741,15.4943,0,0.3968,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Banikoara,533.0,1,17.2342,15.4943,1,0.1328,0,False,,,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),Bassila,298.1,1,12.2869,15.4943,0,0.2654,0,False,,,250-400 km
+Maïs,Ahidahomè (Porto-Novo),Bohicon,97.0,1,30.3666,15.4943,1,0.0506,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Cobly,482.1,1,10.4529,15.4943,0,0.4423,0,False,,,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),Covè,85.8,1,26.5392,15.4943,1,0.277,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Dangbo,12.6,1,18.7101,15.4943,1,0.2861,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Dantokpa,25.5,1,16.9648,15.4943,1,0.0867,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Dassa-Zoumè,149.7,1,21.9628,15.4943,1,0.4916,0,False,,,100-250 km
+Maïs,Ahidahomè (Porto-Novo),Dasso,59.4,1,43.991,15.4943,1,0.0074,1,True,0.2419,0.4884,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Djougou,371.9,1,15.5012,15.4943,1,0.5486,0,False,,,250-400 km
+Maïs,Ahidahomè (Porto-Novo),Dogbo,97.6,1,36.3395,15.4943,1,0.0821,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Glazoué,168.7,1,8.0048,15.4943,0,0.4562,0,False,,,100-250 km
+Maïs,Ahidahomè (Porto-Novo),Hozin,13.5,1,13.8881,15.4943,0,0.9012,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Karimama,622.4,1,23.4506,15.4943,1,0.0039,1,True,0.5515,1.1648,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),Kassoua-Allah,378.4,1,15.076,15.4943,0,0.6024,0,False,,,250-400 km
+Maïs,Ahidahomè (Porto-Novo),Kérou,484.7,1,14.6503,15.4943,0,0.0232,1,False,,,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),Malanville (CBM),601.8,1,24.0086,15.4943,1,0.217,0,False,,,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),Natitingou,444.0,1,17.9708,15.4943,1,0.7901,0,False,,,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),Nikki,388.0,1,18.5446,15.4943,1,0.3108,0,False,,,250-400 km
+Maïs,Ahidahomè (Porto-Novo),Ouando,3.3,1,22.7977,15.4943,1,0.5258,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Ouesse,222.4,1,20.8057,15.4943,1,0.5639,0,False,,,100-250 km
+Maïs,Ahidahomè (Porto-Novo),Ouègbo,59.9,1,34.441,15.4943,1,0.1507,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Parakou,316.9,1,8.1381,15.4943,0,0.501,0,False,,,250-400 km
+Maïs,Ahidahomè (Porto-Novo),Péhunco,420.3,1,21.1868,15.4943,1,0.387,0,False,,,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),Savalou,174.4,1,13.4389,15.4943,0,0.2348,0,False,,,100-250 km
+Maïs,Ahidahomè (Porto-Novo),Sehoue,67.8,1,20.0929,15.4943,1,0.0015,1,True,0.5175,1.0523,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Sinendé,427.8,1,16.8985,15.4943,1,0.3724,0,False,,,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),So-Ava,25.6,1,18.1393,15.4943,1,0.3845,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Sèdjè-Dénou,36.1,1,15.1453,15.4943,0,0.275,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Sékou,46.5,1,26.2775,15.4943,1,0.5788,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Tanguiéta,481.6,1,15.31,15.4943,0,0.0514,0,False,,,>= 400 km
+Maïs,Ahidahomè (Porto-Novo),Yoko,23.4,1,26.257,15.4943,1,0.0319,1,True,0.499,0.997,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Zinvié,31.2,1,24.3803,15.4943,1,0.8066,0,False,,,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Zogbodomey,74.5,1,30.1716,15.4943,1,0.0081,1,True,0.4717,0.9225,< 100 km
+Maïs,Ahidahomè (Porto-Novo),Zè,38.7,1,21.3197,15.4943,1,0.0012,1,True,0.548,1.1525,< 100 km
+Maïs,Azovè,Azowlissè,92.6,1,25.1074,15.4943,1,0.3394,0,False,,,< 100 km
+Maïs,Azovè,Banikoara,489.4,1,22.0802,15.4943,1,0.0835,0,False,,,>= 400 km
+Maïs,Azovè,Bassila,229.1,1,26.4285,15.4943,1,0.0397,1,True,0.5519,1.1662,100-250 km
+Maïs,Azovè,Bohicon,48.2,1,31.743,15.4943,1,0.206,0,False,,,< 100 km
+Maïs,Azovè,Cobly,402.7,1,21.0495,15.4943,1,0.118,0,False,,,>= 400 km
+Maïs,Azovè,Covè,76.7,1,33.9779,15.4943,1,0.0002,1,True,0.3066,0.5864,< 100 km
+Maïs,Azovè,Dangbo,102.0,1,21.4444,15.4943,1,0.4808,0,False,,,100-250 km
+Maïs,Azovè,Dantokpa,103.2,1,23.2815,15.4943,1,0.0287,1,True,0.5503,1.1606,100-250 km
+Maïs,Azovè,Dassa-Zoumè,107.5,1,21.0687,15.4943,1,0.0475,1,True,0.6263,1.4815,100-250 km
+Maïs,Azovè,Dasso,84.1,1,31.0391,15.4943,1,0.0002,1,True,0.3529,0.6655,< 100 km
+Maïs,Azovè,Djougou,306.9,1,20.9425,15.4943,1,0.0958,0,False,,,250-400 km
+Maïs,Azovè,Dogbo,19.4,1,26.526,15.4943,1,0.6384,0,False,,,< 100 km
+Maïs,Azovè,Glazoué,128.1,1,17.8029,15.4943,1,0.4146,0,False,,,100-250 km
+Maïs,Azovè,Hozin,101.6,1,27.1696,15.4943,1,0.013,1,True,0.4516,0.872,100-250 km
+Maïs,Azovè,Karimama,592.0,1,23.7377,15.4943,1,0.0233,1,True,0.6454,1.5828,>= 400 km
+Maïs,Azovè,Kassoua-Allah,304.6,1,20.897,15.4943,1,0.0842,0,False,,,250-400 km
+Maïs,Azovè,Kérou,433.8,1,21.376,15.4943,1,0.1281,0,False,,,>= 400 km
+Maïs,Azovè,Malanville (CBM),576.2,1,30.5218,15.4943,1,0.0141,1,True,0.5267,1.0812,>= 400 km
+Maïs,Azovè,Natitingou,374.2,1,24.6767,15.4943,1,0.0174,1,True,0.5845,1.2907,250-400 km
+Maïs,Azovè,Nikki,371.6,1,26.3957,15.4943,1,0.0762,0,False,,,250-400 km
+Maïs,Azovè,Ouando,110.3,1,24.8405,15.4943,1,0.3099,0,False,,,100-250 km
+Maïs,Azovè,Ouesse,188.7,1,21.8482,15.4943,1,0.4196,0,False,,,100-250 km
+Maïs,Azovè,Ouègbo,54.5,1,30.3366,15.4943,1,0.0114,1,True,0.5382,1.1188,< 100 km
+Maïs,Azovè,Parakou,285.0,1,20.2701,15.4943,1,0.6027,0,False,,,250-400 km
+Maïs,Azovè,Péhunco,366.2,1,26.2931,15.4943,1,0.3406,0,False,,,250-400 km
+Maïs,Azovè,Savalou,113.0,1,23.0887,15.4943,1,0.2192,0,False,,,100-250 km
+Maïs,Azovè,Sehoue,46.9,1,25.9641,15.4943,1,0.0022,1,True,0.4802,0.9448,< 100 km
+Maïs,Azovè,Sinendé,384.3,1,18.8956,15.4943,1,0.2294,0,False,,,250-400 km
+Maïs,Azovè,So-Ava,93.0,1,21.9729,15.4943,1,0.0276,1,True,0.5421,1.1322,< 100 km
+Maïs,Azovè,Sèdjè-Dénou,79.3,1,25.2749,15.4943,1,0.0166,1,True,0.5607,1.1982,< 100 km
+Maïs,Azovè,Sékou,67.5,1,27.454,15.4943,1,0.1819,0,False,,,< 100 km
+Maïs,Azovè,Tanguiéta,410.8,1,21.173,15.4943,1,0.1788,0,False,,,>= 400 km
+Maïs,Azovè,Yoko,104.0,1,25.8068,15.4943,1,0.0917,0,False,,,100-250 km
+Maïs,Azovè,Zinvié,82.1,1,31.3748,15.4943,1,0.0862,0,False,,,< 100 km
+Maïs,Azovè,Zogbodomey,61.9,1,28.6965,15.4943,1,0.2705,0,False,,,< 100 km
+Maïs,Azovè,Zè,74.7,1,22.6893,15.4943,1,0.0499,1,True,0.5888,1.3085,< 100 km
+Maïs,Azowlissè,Banikoara,513.8,1,15.6008,15.4943,1,0.0814,0,False,,,>= 400 km
+Maïs,Azowlissè,Bassila,275.4,1,18.2482,15.4943,1,0.0136,1,True,0.6107,1.4058,250-400 km
+Maïs,Azowlissè,Bohicon,73.2,1,26.191,15.4943,1,0.2344,0,False,,,< 100 km
+Maïs,Azowlissè,Cobly,459.1,1,13.4527,15.4943,0,0.0803,0,False,,,>= 400 km
+Maïs,Azowlissè,Covè,63.4,1,21.7519,15.4943,1,0.0137,1,True,0.5891,1.31,< 100 km
+Maïs,Azowlissè,Dangbo,11.1,1,16.7155,15.4943,1,0.0615,0,False,,,< 100 km
+Maïs,Azowlissè,Dantokpa,34.0,1,23.1293,15.4943,1,0.0115,1,True,0.6052,1.3804,< 100 km
+Maïs,Azowlissè,Dassa-Zoumè,127.5,1,17.9339,15.4943,1,0.4258,0,False,,,100-250 km
+Maïs,Azowlissè,Dasso,38.0,1,29.7027,15.4943,1,0.0007,1,True,0.3947,0.7456,< 100 km
+Maïs,Azowlissè,Djougou,349.9,1,23.4824,15.4943,1,0.1017,0,False,,,250-400 km
+Maïs,Azowlissè,Dogbo,78.6,1,19.1695,15.4943,1,0.4473,0,False,,,< 100 km
+Maïs,Azowlissè,Glazoué,147.2,1,10.3924,15.4943,0,0.2175,0,False,,,100-250 km
+Maïs,Azowlissè,Hozin,10.2,1,20.8033,15.4943,1,0.0012,1,True,0.5399,1.1245,< 100 km
+Maïs,Azowlissè,Karimama,605.2,1,24.7332,15.4943,1,0.0273,1,True,0.5593,1.1927,>= 400 km
+Maïs,Azowlissè,Kassoua-Allah,355.6,1,19.7703,15.4943,1,0.2421,0,False,,,250-400 km
+Maïs,Azowlissè,Kérou,464.5,1,19.0366,15.4943,1,0.0743,0,False,,,>= 400 km
+Maïs,Azowlissè,Malanville (CBM),585.3,1,24.7639,15.4943,1,0.0092,1,True,0.5333,1.1026,>= 400 km
+Maïs,Azowlissè,Natitingou,421.7,1,24.5795,15.4943,1,0.0028,1,True,0.4746,0.9301,>= 400 km
+Maïs,Azowlissè,Nikki,372.1,1,21.4096,15.4943,1,0.1468,0,False,,,250-400 km
+Maïs,Azowlissè,Ouando,21.9,1,17.6603,15.4943,1,0.0409,1,True,0.6759,1.7694,< 100 km
+Maïs,Azowlissè,Ouesse,202.5,1,16.7833,15.4943,1,0.3503,0,False,,,100-250 km
+Maïs,Azowlissè,Ouègbo,38.2,1,23.6096,15.4943,1,0.5221,0,False,,,< 100 km
+Maïs,Azowlissè,Parakou,298.3,1,13.7195,15.4943,0,0.1554,0,False,,,250-400 km
+Maïs,Azowlissè,Péhunco,399.5,1,23.0437,15.4943,1,0.0121,1,True,0.5594,1.1934,250-400 km
+Maïs,Azowlissè,Savalou,151.4,1,16.2328,15.4943,1,0.4871,0,False,,,100-250 km
+Maïs,Azowlissè,Sehoue,46.0,1,27.902,15.4943,1,0.0001,1,True,0.3393,0.6412,< 100 km
+Maïs,Azowlissè,Sinendé,408.3,1,12.4306,15.4943,0,0.2678,0,False,,,>= 400 km
+Maïs,Azowlissè,So-Ava,24.8,1,17.0235,15.4943,1,0.1067,0,False,,,< 100 km
+Maïs,Azowlissè,Sèdjè-Dénou,13.4,1,18.8566,15.4943,1,0.0732,0,False,,,< 100 km
+Maïs,Azowlissè,Sékou,30.2,1,23.8202,15.4943,1,0.011,1,True,0.5744,1.2501,< 100 km
+Maïs,Azowlissè,Tanguiéta,459.2,1,16.5959,15.4943,1,0.0498,1,True,0.7274,2.1774,>= 400 km
+Maïs,Azowlissè,Yoko,14.0,1,17.34,15.4943,1,0.3226,0,False,,,< 100 km
+Maïs,Azowlissè,Zinvié,15.8,1,20.4088,15.4943,1,0.0024,1,True,0.5608,1.1983,< 100 km
+Maïs,Azowlissè,Zogbodomey,50.8,1,19.4602,15.4943,1,0.1253,0,False,,,< 100 km
+Maïs,Azowlissè,Zè,18.8,1,17.6924,15.4943,1,0.0447,1,True,0.6693,1.7264,< 100 km
+Maïs,Banikoara,Bassila,267.2,1,15.4394,15.4943,0,0.0928,0,False,,,250-400 km
+Maïs,Banikoara,Bohicon,458.8,1,29.1727,15.4943,1,0.0002,1,True,0.5681,1.2259,>= 400 km
+Maïs,Banikoara,Cobly,192.7,1,17.1179,15.4943,1,0.0142,1,True,0.6635,1.6896,100-250 km
+Maïs,Banikoara,Covè,452.7,1,20.95,15.4943,1,0.0059,1,True,0.6185,1.4428,>= 400 km
+Maïs,Banikoara,Dangbo,522.8,1,40.3312,15.4943,1,0.0014,1,True,0.2986,0.5735,>= 400 km
+Maïs,Banikoara,Dantokpa,547.1,1,21.4242,15.4943,1,0.0087,1,True,0.6512,1.6157,>= 400 km
+Maïs,Banikoara,Dassa-Zoumè,391.2,1,26.6785,15.4943,1,0.0015,1,True,0.5836,1.2872,250-400 km
+Maïs,Banikoara,Dasso,475.9,1,27.7942,15.4943,1,0.0546,0,False,,,>= 400 km
+Maïs,Banikoara,Djougou,194.8,1,19.931,15.4943,1,0.0191,1,True,0.6492,1.6046,100-250 km
+Maïs,Banikoara,Dogbo,504.3,1,26.2579,15.4943,1,0.011,1,True,0.5466,1.1474,>= 400 km
+Maïs,Banikoara,Glazoué,369.8,1,14.2238,15.4943,0,0.2438,0,False,,,250-400 km
+Maïs,Banikoara,Hozin,521.6,1,14.8467,15.4943,0,0.1034,0,False,,,>= 400 km
+Maïs,Banikoara,Karimama,118.4,1,23.4861,15.4943,1,0.0186,1,True,0.5775,1.2626,100-250 km
+Maïs,Banikoara,Kassoua-Allah,214.8,1,17.6827,15.4943,1,0.015,1,True,0.7104,2.0275,100-250 km
+Maïs,Banikoara,Kérou,62.6,1,30.2792,15.4943,1,0.0002,1,True,0.4597,0.8919,< 100 km
+Maïs,Banikoara,Malanville (CBM),120.4,1,32.5387,15.4943,1,0.0002,1,True,0.3521,0.664,100-250 km
+Maïs,Banikoara,Natitingou,159.8,1,20.6061,15.4943,1,0.0363,1,True,0.6122,1.4126,100-250 km
+Maïs,Banikoara,Nikki,172.1,1,25.8656,15.4943,1,0.0179,1,True,0.568,1.2254,100-250 km
+Maïs,Banikoara,Ouando,532.9,1,29.1457,15.4943,1,0.0001,1,True,0.5559,1.1805,>= 400 km
+Maïs,Banikoara,Ouesse,311.4,1,28.5075,15.4943,1,0.0002,1,True,0.4848,0.9573,250-400 km
+Maïs,Banikoara,Ouègbo,500.1,1,40.5309,15.4943,1,0.0,1,True,0.4654,0.9061,>= 400 km
+Maïs,Banikoara,Parakou,216.5,1,9.1758,15.4943,0,0.5282,0,False,,,100-250 km
+Maïs,Banikoara,Péhunco,127.3,1,30.0525,15.4943,1,0.0,1,True,0.3984,0.7532,100-250 km
+Maïs,Banikoara,Savalou,377.2,1,12.3049,15.4943,0,0.4338,0,False,,,250-400 km
+Maïs,Banikoara,Sehoue,496.1,1,20.8632,15.4943,1,0.0114,1,True,0.6464,1.5886,>= 400 km
+Maïs,Banikoara,Sinendé,105.8,1,16.5255,15.4943,1,0.0744,0,False,,,100-250 km
+Maïs,Banikoara,So-Ava,536.0,1,25.1733,15.4943,1,0.0013,1,True,0.5466,1.1477,>= 400 km
+Maïs,Banikoara,Sèdjè-Dénou,508.2,1,17.9461,15.4943,1,0.3035,0,False,,,>= 400 km
+Maïs,Banikoara,Sékou,518.7,1,33.4711,15.4943,1,0.001,1,True,0.4242,0.8082,>= 400 km
+Maïs,Banikoara,Tanguiéta,147.9,1,27.1897,15.4943,1,0.0003,1,True,0.5065,1.0191,100-250 km
+Maïs,Banikoara,Yoko,509.6,1,23.706,15.4943,1,0.0092,1,True,0.5033,1.0096,>= 400 km
+Maïs,Banikoara,Zinvié,520.5,1,24.768,15.4943,1,0.001,1,True,0.5531,1.1703,>= 400 km
+Maïs,Banikoara,Zogbodomey,470.8,1,27.3723,15.4943,1,0.0007,1,True,0.594,1.3307,>= 400 km
+Maïs,Banikoara,Zè,512.8,1,25.2721,15.4943,1,0.0032,1,True,0.562,1.2028,>= 400 km
+Maïs,Bassila,Bohicon,208.2,1,20.2374,15.4943,1,0.0281,1,True,0.6173,1.4368,100-250 km
+Maïs,Bassila,Cobly,185.0,1,16.4462,15.4943,1,0.0293,1,True,0.6351,1.5267,100-250 km
+Maïs,Bassila,Covè,212.3,1,19.005,15.4943,1,0.0474,1,True,0.6837,1.8232,100-250 km
+Maïs,Bassila,Dangbo,286.0,1,21.9283,15.4943,1,0.5958,0,False,,,250-400 km
+Maïs,Bassila,Dantokpa,305.3,1,13.1787,15.4943,0,0.22,0,False,,,250-400 km
+Maïs,Bassila,Dassa-Zoumè,148.7,1,29.1045,15.4943,1,0.0099,1,True,0.6229,1.4645,100-250 km
+Maïs,Bassila,Dasso,238.8,1,22.0422,15.4943,1,0.0046,1,True,0.5264,1.0801,100-250 km
+Maïs,Bassila,Djougou,77.8,1,20.1274,15.4943,1,0.0009,1,True,0.5525,1.1682,< 100 km
+Maïs,Bassila,Dogbo,246.1,1,17.7764,15.4943,1,0.0456,1,True,0.673,1.7505,100-250 km
+Maïs,Bassila,Glazoué,131.5,1,22.6896,15.4943,1,0.0011,1,True,0.4805,0.9456,100-250 km
+Maïs,Bassila,Hozin,285.0,1,17.5214,15.4943,1,0.0045,1,True,0.6087,1.3963,250-400 km
+Maïs,Bassila,Karimama,378.2,1,24.7717,15.4943,1,0.0136,1,True,0.559,1.1917,250-400 km
+Maïs,Bassila,Kassoua-Allah,80.4,1,22.7147,15.4943,1,0.0039,1,True,0.5694,1.2307,< 100 km
+Maïs,Bassila,Kérou,208.0,1,12.727,15.4943,0,0.0899,0,False,,,100-250 km
+Maïs,Bassila,Malanville (CBM),368.0,1,21.4783,15.4943,1,0.0014,1,True,0.5506,1.1616,250-400 km
+Maïs,Bassila,Natitingou,146.9,1,24.4882,15.4943,1,0.0006,1,True,0.473,0.926,100-250 km
+Maïs,Bassila,Nikki,198.0,1,25.3531,15.4943,1,0.0039,1,True,0.5499,1.1592,100-250 km
+Maïs,Bassila,Ouando,296.9,1,13.8668,15.4943,0,0.0427,1,False,,,250-400 km
+Maïs,Bassila,Ouesse,100.7,1,17.6972,15.4943,1,0.0188,1,True,0.7238,2.1442,100-250 km
+Maïs,Bassila,Ouègbo,251.8,1,17.7909,15.4943,1,0.0216,1,True,0.6613,1.6762,250-400 km
+Maïs,Bassila,Parakou,109.9,1,9.9498,15.4943,0,0.2682,0,False,,,100-250 km
+Maïs,Bassila,Péhunco,140.4,1,22.434,15.4943,1,0.0013,1,True,0.53,1.0916,100-250 km
+Maïs,Bassila,Savalou,124.5,1,12.3629,15.4943,0,0.1348,0,False,,,100-250 km
+Maïs,Bassila,Sehoue,246.1,1,16.498,15.4943,1,0.0055,1,True,0.6167,1.434,100-250 km
+Maïs,Bassila,Sinendé,167.1,1,13.0765,15.4943,0,0.1416,0,False,,,100-250 km
+Maïs,Bassila,So-Ava,293.4,1,16.5999,15.4943,1,0.1509,0,False,,,250-400 km
+Maïs,Bassila,Sèdjè-Dénou,266.4,1,13.8708,15.4943,0,0.1216,0,False,,,250-400 km
+Maïs,Bassila,Sékou,271.5,1,22.6225,15.4943,1,0.0005,1,True,0.5651,1.2143,250-400 km
+Maïs,Bassila,Tanguiéta,184.3,1,14.0498,15.4943,0,0.1035,0,False,,,100-250 km
+Maïs,Bassila,Yoko,275.9,1,16.946,15.4943,1,0.1602,0,False,,,250-400 km
+Maïs,Bassila,Zinvié,277.5,1,19.6987,15.4943,1,0.0064,1,True,0.6274,1.4868,250-400 km
+Maïs,Bassila,Zogbodomey,226.0,1,17.7505,15.4943,1,0.0403,1,True,0.6851,1.8329,100-250 km
+Maïs,Bassila,Zè,268.8,1,16.5816,15.4943,1,0.007,1,True,0.6657,1.7034,250-400 km
+Maïs,Bohicon,Cobly,389.5,1,26.9292,15.4943,1,0.001,1,True,0.4754,0.9321,250-400 km
+Maïs,Bohicon,Covè,30.1,1,20.8579,15.4943,1,0.0017,1,True,0.6007,1.36,< 100 km
+Maïs,Bohicon,Dangbo,84.3,1,24.4561,15.4943,1,0.0005,1,True,0.5236,1.0714,< 100 km
+Maïs,Bohicon,Dantokpa,98.4,1,32.7623,15.4943,1,0.0001,1,True,0.4718,0.9227,< 100 km
+Maïs,Bohicon,Dassa-Zoumè,68.2,1,22.3678,15.4943,1,0.0004,1,True,0.5719,1.2406,< 100 km
+Maïs,Bohicon,Dasso,47.0,1,24.4799,15.4943,1,0.0016,1,True,0.5034,1.0098,< 100 km
+Maïs,Bohicon,Djougou,284.7,1,33.6766,15.4943,1,0.0012,1,True,0.4593,0.8909,250-400 km
+Maïs,Bohicon,Dogbo,52.3,1,26.1036,15.4943,1,0.3102,0,False,,,< 100 km
+Maïs,Bohicon,Glazoué,89.8,1,13.3694,15.4943,0,0.2509,0,False,,,< 100 km
+Maïs,Bohicon,Hozin,83.5,1,26.7695,15.4943,1,0.0099,1,True,0.5512,1.1638,< 100 km
+Maïs,Bohicon,Karimama,557.2,1,33.0186,15.4943,1,0.0192,1,True,0.4092,0.7757,>= 400 km
+Maïs,Bohicon,Kassoua-Allah,287.4,1,27.4716,15.4943,1,0.0006,1,True,0.5227,1.0684,250-400 km
+Maïs,Bohicon,Kérou,405.9,1,32.0402,15.4943,1,0.0001,1,True,0.4809,0.9468,>= 400 km
+Maïs,Bohicon,Malanville (CBM),539.8,1,36.7143,15.4943,1,0.0001,1,True,0.38,0.7163,>= 400 km
+Maïs,Bohicon,Natitingou,355.1,1,31.0118,15.4943,1,0.0003,1,True,0.3931,0.7424,250-400 km
+Maïs,Bohicon,Nikki,331.5,1,29.582,15.4943,1,0.0029,1,True,0.518,1.0536,250-400 km
+Maïs,Bohicon,Ouando,94.9,1,30.7138,15.4943,1,0.0027,1,True,0.4951,0.986,< 100 km
+Maïs,Bohicon,Ouesse,150.7,1,18.6684,15.4943,1,0.0071,1,True,0.655,1.6384,100-250 km
+Maïs,Bohicon,Ouègbo,43.7,1,23.4138,15.4943,1,0.0034,1,True,0.5634,1.2081,< 100 km
+Maïs,Bohicon,Parakou,248.5,1,15.4119,15.4943,0,0.3181,0,False,,,100-250 km
+Maïs,Bohicon,Péhunco,339.2,1,38.3375,15.4943,1,0.0001,1,True,0.3685,0.6944,250-400 km
+Maïs,Bohicon,Savalou,84.1,1,18.1973,15.4943,1,0.6674,0,False,,,< 100 km
+Maïs,Bohicon,Sehoue,38.1,1,24.1298,15.4943,1,0.0085,1,True,0.5721,1.2413,< 100 km
+Maïs,Bohicon,Sinendé,353.0,1,22.6399,15.4943,1,0.0119,1,True,0.6234,1.467,250-400 km
+Maïs,Bohicon,So-Ava,86.5,1,31.4689,15.4943,1,0.0353,1,True,0.4582,0.8881,< 100 km
+Maïs,Bohicon,Sèdjè-Dénou,61.5,1,20.3038,15.4943,1,0.2352,0,False,,,< 100 km
+Maïs,Bohicon,Sékou,63.4,1,34.5552,15.4943,1,0.0002,1,True,0.2548,0.507,< 100 km
+Maïs,Bohicon,Tanguiéta,392.5,1,28.7502,15.4943,1,0.0003,1,True,0.5361,1.112,250-400 km
+Maïs,Bohicon,Yoko,79.3,1,23.0646,15.4943,1,0.0073,1,True,0.5411,1.1285,< 100 km
+Maïs,Bohicon,Zinvié,71.0,1,33.8034,15.4943,1,0.0003,1,True,0.3658,0.6893,< 100 km
+Maïs,Bohicon,Zogbodomey,23.9,1,30.2014,15.4943,1,0.0003,1,True,0.3925,0.7411,< 100 km
+Maïs,Bohicon,Zè,62.1,1,21.9308,15.4943,1,0.0166,1,True,0.5718,1.2399,< 100 km
+Maïs,Cobly,Covè,396.4,1,18.7825,15.4943,1,0.0155,1,True,0.577,1.2605,250-400 km
+Maïs,Cobly,Dangbo,469.9,1,29.1798,15.4943,1,0.0002,1,True,0.3905,0.7372,>= 400 km
+Maïs,Cobly,Dantokpa,487.8,1,19.644,15.4943,1,0.0125,1,True,0.5958,1.3383,>= 400 km
+Maïs,Cobly,Dassa-Zoumè,333.4,1,29.1225,15.4943,1,0.0007,1,True,0.4314,0.8244,250-400 km
+Maïs,Cobly,Dasso,423.1,1,18.9464,15.4943,1,0.0594,0,False,,,>= 400 km
+Maïs,Cobly,Djougou,121.7,1,20.937,15.4943,1,0.0217,1,True,0.522,1.0663,100-250 km
+Maïs,Cobly,Dogbo,421.2,1,23.4107,15.4943,1,0.0194,1,True,0.5037,1.0107,>= 400 km
+Maïs,Cobly,Glazoué,316.5,1,12.6849,15.4943,0,0.0602,0,False,,,250-400 km
+Maïs,Cobly,Hozin,468.9,1,17.5364,15.4943,1,0.0054,1,True,0.601,1.3614,>= 400 km
+Maïs,Cobly,Karimama,306.9,1,27.8726,15.4943,1,0.0025,1,True,0.3956,0.7475,250-400 km
+Maïs,Cobly,Kassoua-Allah,104.8,1,34.9204,15.4943,1,0.0843,0,False,,,100-250 km
+Maïs,Cobly,Kérou,139.9,1,27.1413,15.4943,1,0.0,1,True,0.4043,0.7654,100-250 km
+Maïs,Cobly,Malanville (CBM),312.9,1,28.2679,15.4943,1,0.0002,1,True,0.3322,0.629,250-400 km
+Maïs,Cobly,Natitingou,58.2,1,21.9823,15.4943,1,0.4836,0,False,,,< 100 km
+Maïs,Cobly,Nikki,262.0,1,29.8754,15.4943,1,0.001,1,True,0.406,0.7691,250-400 km
+Maïs,Cobly,Ouando,480.8,1,24.8637,15.4943,1,0.0011,1,True,0.5355,1.11,>= 400 km
+Maïs,Cobly,Ouesse,278.4,1,29.5766,15.4943,1,0.0195,1,True,0.3048,0.5834,250-400 km
+Maïs,Cobly,Ouègbo,433.1,1,32.2406,15.4943,1,0.0004,1,True,0.3967,0.7498,>= 400 km
+Maïs,Cobly,Parakou,227.4,1,6.8724,15.4943,0,0.8644,0,False,,,100-250 km
+Maïs,Cobly,Péhunco,125.6,1,35.2641,15.4943,1,0.0,1,True,0.1715,0.3931,100-250 km
+Maïs,Cobly,Savalou,307.8,1,10.1497,15.4943,0,0.7088,0,False,,,250-400 km
+Maïs,Cobly,Sehoue,426.7,1,14.7208,15.4943,0,0.0617,0,False,,,>= 400 km
+Maïs,Cobly,Sinendé,164.8,1,14.9675,15.4943,0,0.06,0,False,,,100-250 km
+Maïs,Cobly,So-Ava,475.8,1,18.7086,15.4943,1,0.0165,1,True,0.4811,0.9472,>= 400 km
+Maïs,Cobly,Sèdjè-Dénou,449.4,1,14.0944,15.4943,0,0.578,0,False,,,>= 400 km
+Maïs,Cobly,Sékou,452.7,1,30.1205,15.4943,1,0.0012,1,True,0.3212,0.6103,>= 400 km
+Maïs,Cobly,Tanguiéta,45.4,1,25.6822,15.4943,1,0.0,1,True,0.3882,0.7325,< 100 km
+Maïs,Cobly,Yoko,460.3,1,17.0547,15.4943,1,0.0042,1,True,0.5371,1.115,>= 400 km
+Maïs,Cobly,Zinvié,460.1,1,22.9809,15.4943,1,0.0018,1,True,0.4816,0.9486,>= 400 km
+Maïs,Cobly,Zogbodomey,409.0,1,26.3943,15.4943,1,0.0006,1,True,0.5038,1.0111,>= 400 km
+Maïs,Cobly,Zè,451.2,1,18.3105,15.4943,1,0.0062,1,True,0.5822,1.2815,>= 400 km
+Maïs,Covè,Dangbo,73.8,1,17.3461,15.4943,1,0.001,1,True,0.5926,1.3245,< 100 km
+Maïs,Covè,Dantokpa,95.0,1,24.8868,15.4943,1,0.0015,1,True,0.5358,1.1109,< 100 km
+Maïs,Covè,Dassa-Zoumè,64.2,1,15.8401,15.4943,1,0.3055,0,False,,,< 100 km
+Maïs,Covè,Dasso,26.8,1,31.2122,15.4943,1,0.0,1,True,0.1426,0.3559,< 100 km
+Maïs,Covè,Djougou,286.5,1,27.3232,15.4943,1,0.0011,1,True,0.5707,1.2358,250-400 km
+Maïs,Covè,Dogbo,76.6,1,23.4082,15.4943,1,0.0017,1,True,0.4957,0.9878,< 100 km
+Maïs,Covè,Glazoué,84.1,1,9.2604,15.4943,0,0.2646,0,False,,,< 100 km
+Maïs,Covè,Hozin,72.7,1,22.4281,15.4943,1,0.0001,1,True,0.4461,0.8587,< 100 km
+Maïs,Covè,Karimama,547.1,1,26.3428,15.4943,1,0.0071,1,True,0.5274,1.0835,>= 400 km
+Maïs,Covè,Kassoua-Allah,292.6,1,23.1861,15.4943,1,0.0193,1,True,0.5569,1.1839,250-400 km
+Maïs,Covè,Kérou,402.2,1,22.7894,15.4943,1,0.0017,1,True,0.6188,1.4443,>= 400 km
+Maïs,Covè,Malanville (CBM),528.4,1,29.4131,15.4943,1,0.0003,1,True,0.4623,0.8984,>= 400 km
+Maïs,Covè,Natitingou,358.4,1,24.8191,15.4943,1,0.0235,1,True,0.52,1.0601,250-400 km
+Maïs,Covè,Nikki,317.2,1,26.4107,15.4943,1,0.0194,1,True,0.5505,1.1611,250-400 km
+Maïs,Covè,Ouando,84.7,1,25.4165,15.4943,1,0.0,1,True,0.3866,0.7294,< 100 km
+Maïs,Covè,Ouesse,141.5,1,14.4945,15.4943,0,0.0168,1,False,,,100-250 km
+Maïs,Covè,Ouègbo,50.3,1,20.572,15.4943,1,0.1892,0,False,,,< 100 km
+Maïs,Covè,Parakou,238.7,1,12.4157,15.4943,0,0.3712,0,False,,,100-250 km
+Maïs,Covè,Péhunco,336.8,1,30.3407,15.4943,1,0.0279,1,True,0.4481,0.8634,250-400 km
+Maïs,Covè,Savalou,88.9,1,17.1118,15.4943,1,0.4945,0,False,,,< 100 km
+Maïs,Covè,Sehoue,49.3,1,24.7712,15.4943,1,0.0014,1,True,0.3838,0.7239,< 100 km
+Maïs,Covè,Sinendé,347.0,1,14.1707,15.4943,0,0.104,0,False,,,250-400 km
+Maïs,Covè,So-Ava,83.6,1,19.8949,15.4943,1,0.0282,1,True,0.4672,0.9109,< 100 km
+Maïs,Covè,Sèdjè-Dénou,55.8,1,15.3175,15.4943,0,0.6637,0,False,,,< 100 km
+Maïs,Covè,Sékou,66.9,1,25.6743,15.4943,1,0.3221,0,False,,,< 100 km
+Maïs,Covè,Tanguiéta,395.9,1,19.5184,15.4943,1,0.0038,1,True,0.6603,1.6698,250-400 km
+Maïs,Covè,Yoko,64.1,1,21.4077,15.4943,1,0.013,1,True,0.4569,0.8848,< 100 km
+Maïs,Covè,Zinvié,67.9,1,25.6711,15.4943,1,0.0001,1,True,0.441,0.8466,< 100 km
+Maïs,Covè,Zogbodomey,20.4,1,23.4012,15.4943,1,0.0,1,True,0.4579,0.8873,< 100 km
+Maïs,Covè,Zè,60.1,1,17.3457,15.4943,1,0.0098,1,True,0.6171,1.436,< 100 km
+Maïs,Dangbo,Dantokpa,27.8,1,28.9362,15.4943,1,0.0193,1,True,0.4889,0.9685,< 100 km
+Maïs,Dangbo,Dassa-Zoumè,137.8,1,21.1156,15.4943,1,0.001,1,True,0.5514,1.1645,100-250 km
+Maïs,Dangbo,Dasso,47.7,1,23.6546,15.4943,1,0.0031,1,True,0.4854,0.959,< 100 km
+Maïs,Dangbo,Djougou,360.2,1,37.5432,15.4943,1,0.0092,1,True,0.3753,0.7073,250-400 km
+Maïs,Dangbo,Dogbo,87.1,1,22.9725,15.4943,1,0.0104,1,True,0.5362,1.112,< 100 km
+Maïs,Dangbo,Glazoué,157.2,1,12.8799,15.4943,0,0.1098,0,False,,,100-250 km
+Maïs,Dangbo,Hozin,1.1,1,14.909,15.4943,0,0.4919,0,False,,,< 100 km
+Maïs,Dangbo,Karimama,613.3,1,39.2753,15.4943,1,0.1029,0,False,,,>= 400 km
+Maïs,Dangbo,Kassoua-Allah,366.3,1,28.3371,15.4943,1,0.0021,1,True,0.4485,0.8645,250-400 km
+Maïs,Dangbo,Kérou,473.9,1,43.8297,15.4943,1,0.0039,1,True,0.2516,0.5023,>= 400 km
+Maïs,Dangbo,Malanville (CBM),593.0,1,39.4605,15.4943,1,0.032,1,True,0.26,0.5146,>= 400 km
+Maïs,Dangbo,Natitingou,432.1,1,32.0058,15.4943,1,0.0006,1,True,0.3576,0.674,>= 400 km
+Maïs,Dangbo,Nikki,379.5,1,36.9138,15.4943,1,0.046,1,True,0.381,0.7183,250-400 km
+Maïs,Dangbo,Ouando,10.9,1,39.4973,15.4943,1,0.0,1,True,0.2696,0.5288,< 100 km
+Maïs,Dangbo,Ouesse,211.8,1,27.7884,15.4943,1,0.0,1,True,0.3942,0.7446,100-250 km
+Maïs,Dangbo,Ouègbo,48.0,1,27.3162,15.4943,1,0.0002,1,True,0.4312,0.8241,< 100 km
+Maïs,Dangbo,Parakou,307.0,1,13.9697,15.4943,0,0.6798,0,False,,,250-400 km
+Maïs,Dangbo,Péhunco,409.2,1,41.8625,15.4943,1,0.0,1,True,0.2181,0.4552,>= 400 km
+Maïs,Dangbo,Savalou,162.2,1,12.9329,15.4943,0,0.8165,0,False,,,100-250 km
+Maïs,Dangbo,Sehoue,56.0,1,20.4143,15.4943,1,0.0023,1,True,0.5274,1.0833,< 100 km
+Maïs,Dangbo,Sinendé,417.4,1,19.0931,15.4943,1,0.0411,1,True,0.5992,1.3532,>= 400 km
+Maïs,Dangbo,So-Ava,22.1,1,27.3252,15.4943,1,0.1522,0,False,,,< 100 km
+Maïs,Dangbo,Sèdjè-Dénou,23.7,1,15.4325,15.4943,0,0.6096,0,False,,,< 100 km
+Maïs,Dangbo,Sékou,36.7,1,33.5631,15.4943,1,0.0,1,True,0.2044,0.4365,< 100 km
+Maïs,Dangbo,Tanguiéta,469.7,1,37.8004,15.4943,1,0.0012,1,True,0.4075,0.7722,>= 400 km
+Maïs,Dangbo,Yoko,14.9,1,21.0752,15.4943,1,0.001,1,True,0.4651,0.9054,< 100 km
+Maïs,Dangbo,Zinvié,21.1,1,21.4066,15.4943,1,0.0002,1,True,0.5417,1.1305,< 100 km
+Maïs,Dangbo,Zogbodomey,61.9,1,22.6777,15.4943,1,0.001,1,True,0.5001,1.0003,< 100 km
+Maïs,Dangbo,Zè,27.3,1,30.277,15.4943,1,0.0008,1,True,0.3887,0.7336,< 100 km
+Maïs,Dantokpa,Dassa-Zoumè,158.8,1,21.8191,15.4943,1,0.0015,1,True,0.6694,1.7268,100-250 km
+Maïs,Dantokpa,Dasso,71.2,1,29.29,15.4943,1,0.0008,1,True,0.3861,0.7284,< 100 km
+Maïs,Dantokpa,Djougou,380.7,1,19.0412,15.4943,1,0.0068,1,True,0.592,1.3221,250-400 km
+Maïs,Dantokpa,Dogbo,85.3,1,20.9954,15.4943,1,0.0062,1,True,0.5634,1.2081,< 100 km
+Maïs,Dantokpa,Glazoué,179.1,1,15.0675,15.4943,0,0.5074,0,False,,,100-250 km
+Maïs,Dantokpa,Hozin,28.8,1,19.7339,15.4943,1,0.0102,1,True,0.6158,1.4298,< 100 km
+Maïs,Dantokpa,Karimama,639.1,1,21.6066,15.4943,1,0.0318,1,True,0.6071,1.3889,>= 400 km
+Maïs,Dantokpa,Kassoua-Allah,385.1,1,20.395,15.4943,1,0.0161,1,True,0.6379,1.5419,250-400 km
+Maïs,Dantokpa,Kérou,497.2,1,17.6981,15.4943,1,0.0123,1,True,0.6471,1.5926,>= 400 km
+Maïs,Dantokpa,Malanville (CBM),619.3,1,27.6905,15.4943,1,0.0009,1,True,0.4569,0.8849,>= 400 km
+Maïs,Dantokpa,Natitingou,452.0,1,22.3619,15.4943,1,0.0036,1,True,0.5195,1.0583,>= 400 km
+Maïs,Dantokpa,Nikki,406.1,1,22.2036,15.4943,1,0.0074,1,True,0.5756,1.255,>= 400 km
+Maïs,Dantokpa,Ouando,22.8,1,28.4022,15.4943,1,0.0003,1,True,0.5212,1.0638,< 100 km
+Maïs,Dantokpa,Ouesse,235.7,1,17.6249,15.4943,1,0.0092,1,True,0.7256,2.1611,100-250 km
+Maïs,Dantokpa,Ouègbo,55.8,1,34.3635,15.4943,1,0.0002,1,True,0.4294,0.8199,< 100 km
+Maïs,Dantokpa,Parakou,332.0,1,12.8693,15.4943,0,0.3507,0,False,,,250-400 km
+Maïs,Dantokpa,Péhunco,431.8,1,27.0688,15.4943,1,0.0002,1,True,0.4574,0.8862,>= 400 km
+Maïs,Dantokpa,Savalou,180.7,1,14.2353,15.4943,0,0.4502,0,False,,,100-250 km
+Maïs,Dantokpa,Sehoue,63.1,1,25.4223,15.4943,1,0.0004,1,True,0.4464,0.8594,< 100 km
+Maïs,Dantokpa,Sinendé,441.5,1,14.1843,15.4943,0,0.1115,0,False,,,>= 400 km
+Maïs,Dantokpa,So-Ava,12.0,1,18.6089,15.4943,1,0.0046,1,True,0.6651,1.6998,< 100 km
+Maïs,Dantokpa,Sèdjè-Dénou,39.3,1,14.2145,15.4943,0,0.5495,0,False,,,< 100 km
+Maïs,Dantokpa,Sékou,37.1,1,37.7881,15.4943,1,0.0534,0,False,,,< 100 km
+Maïs,Dantokpa,Tanguiéta,489.5,1,19.2487,15.4943,1,0.0166,1,True,0.6805,1.8009,>= 400 km
+Maïs,Dantokpa,Yoko,42.7,1,25.5962,15.4943,1,0.0044,1,True,0.5579,1.1879,< 100 km
+Maïs,Dantokpa,Zinvié,27.8,1,21.9388,15.4943,1,0.0044,1,True,0.563,1.2067,< 100 km
+Maïs,Dantokpa,Zogbodomey,79.3,1,27.3146,15.4943,1,0.0003,1,True,0.4902,0.9721,< 100 km
+Maïs,Dantokpa,Zè,36.5,1,21.6357,15.4943,1,0.0192,1,True,0.634,1.5212,< 100 km
+Maïs,Dassa-Zoumè,Dasso,90.3,1,20.7175,15.4943,1,0.8959,0,False,,,< 100 km
+Maïs,Dassa-Zoumè,Djougou,222.4,1,40.1716,15.4943,1,0.001,1,True,0.5198,1.0594,100-250 km
+Maïs,Dassa-Zoumè,Dogbo,118.0,1,19.6518,15.4943,1,0.0284,1,True,0.6357,1.5301,100-250 km
+Maïs,Dassa-Zoumè,Glazoué,21.6,1,16.0116,15.4943,1,0.1068,0,False,,,< 100 km
+Maïs,Dassa-Zoumè,Hozin,136.8,1,16.5509,15.4943,1,0.4551,0,False,,,100-250 km
+Maïs,Dassa-Zoumè,Karimama,488.9,1,31.5518,15.4943,1,0.0212,1,True,0.4996,0.9989,>= 400 km
+Maïs,Dassa-Zoumè,Kassoua-Allah,229.1,1,31.4388,15.4943,1,0.0009,1,True,0.4586,0.8892,100-250 km
+Maïs,Dassa-Zoumè,Kérou,339.3,1,27.4137,15.4943,1,0.0008,1,True,0.6403,1.5546,250-400 km
+Maïs,Dassa-Zoumè,Malanville (CBM),471.7,1,29.7165,15.4943,1,0.0009,1,True,0.54,1.1248,>= 400 km
+Maïs,Dassa-Zoumè,Natitingou,294.3,1,30.7543,15.4943,1,0.0016,1,True,0.5019,1.0055,250-400 km
+Maïs,Dassa-Zoumè,Nikki,264.6,1,40.3506,15.4943,1,0.0002,1,True,0.4037,0.7642,250-400 km
+Maïs,Dassa-Zoumè,Ouando,148.7,1,23.3585,15.4943,1,0.0024,1,True,0.5559,1.1806,100-250 km
+Maïs,Dassa-Zoumè,Ouesse,82.6,1,28.9914,15.4943,1,0.0,1,True,0.4059,0.7687,< 100 km
+Maïs,Dassa-Zoumè,Ouègbo,109.0,1,31.0794,15.4943,1,0.0,1,True,0.2855,0.5529,100-250 km
+Maïs,Dassa-Zoumè,Parakou,180.3,1,14.8616,15.4943,0,0.5752,0,False,,,100-250 km
+Maïs,Dassa-Zoumè,Péhunco,273.3,1,36.9394,15.4943,1,0.0001,1,True,0.4642,0.9032,250-400 km
+Maïs,Dassa-Zoumè,Savalou,30.3,1,16.533,15.4943,1,0.5888,0,False,,,< 100 km
+Maïs,Dassa-Zoumè,Sehoue,105.0,1,21.1642,15.4943,1,0.0042,1,True,0.5616,1.2012,100-250 km
+Maïs,Dassa-Zoumè,Sinendé,285.3,1,21.945,15.4943,1,0.0069,1,True,0.5798,1.2718,250-400 km
+Maïs,Dassa-Zoumè,So-Ava,147.2,1,18.0504,15.4943,1,0.0756,0,False,,,100-250 km
+Maïs,Dassa-Zoumè,Sèdjè-Dénou,119.5,1,14.9862,15.4943,0,0.5353,0,False,,,100-250 km
+Maïs,Dassa-Zoumè,Sékou,127.9,1,29.9914,15.4943,1,0.0319,1,True,0.2652,0.5222,100-250 km
+Maïs,Dassa-Zoumè,Tanguiéta,331.9,1,25.3217,15.4943,1,0.0005,1,True,0.6037,1.3734,250-400 km
+Maïs,Dassa-Zoumè,Yoko,127.3,1,22.0762,15.4943,1,0.0003,1,True,0.4547,0.8794,100-250 km
+Maïs,Dassa-Zoumè,Zinvié,131.3,1,21.9854,15.4943,1,0.0034,1,True,0.6665,1.7086,100-250 km
+Maïs,Dassa-Zoumè,Zogbodomey,80.3,1,18.2843,15.4943,1,0.0013,1,True,0.5773,1.2617,< 100 km
+Maïs,Dassa-Zoumè,Zè,123.0,1,19.0962,15.4943,1,0.0133,1,True,0.6556,1.6418,100-250 km
+Maïs,Dasso,Djougou,312.6,1,26.7709,15.4943,1,0.0121,1,True,0.5021,1.006,250-400 km
+Maïs,Dasso,Dogbo,77.6,1,22.1876,15.4943,1,0.0021,1,True,0.547,1.1491,< 100 km
+Maïs,Dasso,Glazoué,109.5,1,14.8324,15.4943,0,0.2126,0,False,,,100-250 km
+Maïs,Dasso,Hozin,46.7,1,23.1789,15.4943,1,0.0032,1,True,0.4656,0.9066,< 100 km
+Maïs,Dasso,Karimama,568.2,1,27.6624,15.4943,1,0.0067,1,True,0.519,1.0569,>= 400 km
+Maïs,Dasso,Kassoua-Allah,319.2,1,25.2385,15.4943,1,0.5919,0,False,,,250-400 km
+Maïs,Dasso,Kérou,426.5,1,24.914,15.4943,1,0.0029,1,True,0.4987,0.9963,>= 400 km
+Maïs,Dasso,Malanville (CBM),548.7,1,39.0973,15.4943,1,0.0,1,True,0.377,0.7105,>= 400 km
+Maïs,Dasso,Natitingou,384.6,1,27.064,15.4943,1,0.0042,1,True,0.4356,0.8342,250-400 km
+Maïs,Dasso,Nikki,336.1,1,29.8832,15.4943,1,0.5606,0,False,,,250-400 km
+Maïs,Dasso,Ouando,58.5,1,30.5096,15.4943,1,0.0001,1,True,0.2927,0.5641,< 100 km
+Maïs,Dasso,Ouesse,164.6,1,20.9463,15.4943,1,0.1349,0,False,,,100-250 km
+Maïs,Dasso,Ouègbo,39.6,1,30.3125,15.4943,1,0.9038,0,False,,,< 100 km
+Maïs,Dasso,Parakou,260.7,1,13.9473,15.4943,0,0.2243,0,False,,,250-400 km
+Maïs,Dasso,Péhunco,361.6,1,39.3838,15.4943,1,0.0113,1,True,0.3873,0.7308,250-400 km
+Maïs,Dasso,Savalou,115.7,1,17.6841,15.4943,1,0.1321,0,False,,,100-250 km
+Maïs,Dasso,Sehoue,43.0,1,32.2761,15.4943,1,0.0,1,True,0.2209,0.4591,< 100 km
+Maïs,Dasso,Sinendé,370.4,1,16.4985,15.4943,1,0.1404,0,False,,,250-400 km
+Maïs,Dasso,So-Ava,60.5,1,30.3056,15.4943,1,0.0,1,True,0.2911,0.5617,< 100 km
+Maïs,Dasso,Sèdjè-Dénou,33.4,1,20.8014,15.4943,1,0.0407,1,True,0.6179,1.4398,< 100 km
+Maïs,Dasso,Sékou,49.9,1,25.5185,15.4943,1,0.1056,0,False,,,< 100 km
+Maïs,Dasso,Tanguiéta,422.2,1,22.9454,15.4943,1,0.0096,1,True,0.568,1.2255,>= 400 km
+Maïs,Dasso,Yoko,37.2,1,23.0225,15.4943,1,0.0007,1,True,0.4989,0.9968,< 100 km
+Maïs,Dasso,Zinvié,45.8,1,36.7707,15.4943,1,0.0001,1,True,0.2462,0.4946,< 100 km
+Maïs,Dasso,Zogbodomey,23.8,1,26.9561,15.4943,1,0.9625,0,False,,,< 100 km
+Maïs,Dasso,Zè,39.8,1,26.298,15.4943,1,0.0021,1,True,0.4425,0.8502,< 100 km
+Maïs,Djougou,Dogbo,323.8,1,25.5012,15.4943,1,0.2623,0,False,,,250-400 km
+Maïs,Djougou,Glazoué,203.4,1,21.3036,15.4943,1,0.041,1,True,0.6074,1.3903,100-250 km
+Maïs,Djougou,Hozin,359.1,1,25.4255,15.4943,1,0.0006,1,True,0.4404,0.8452,250-400 km
+Maïs,Djougou,Karimama,309.9,1,38.7127,15.4943,1,0.0,1,True,0.0779,0.2715,250-400 km
+Maïs,Djougou,Kassoua-Allah,33.2,1,24.1647,15.4943,1,0.0,1,True,0.4153,0.7887,< 100 km
+Maïs,Djougou,Kérou,133.5,1,23.9236,15.4943,1,0.0,1,True,0.4254,0.811,100-250 km
+Maïs,Djougou,Malanville (CBM),303.4,1,28.6682,15.4943,1,0.0001,1,True,0.3615,0.6812,250-400 km
+Maïs,Djougou,Natitingou,72.9,1,33.5007,15.4943,1,0.0,1,True,0.1463,0.3606,< 100 km
+Maïs,Djougou,Nikki,170.7,1,29.1669,15.4943,1,0.0,1,True,0.3228,0.613,100-250 km
+Maïs,Djougou,Ouando,371.0,1,33.4867,15.4943,1,0.0003,1,True,0.3718,0.7006,250-400 km
+Maïs,Djougou,Ouesse,158.7,1,34.8658,15.4943,1,0.0591,0,False,,,100-250 km
+Maïs,Djougou,Ouègbo,328.2,1,32.9042,15.4943,1,0.0024,1,True,0.4358,0.8346,250-400 km
+Maïs,Djougou,Parakou,110.6,1,11.578,15.4943,0,0.4271,0,False,,,100-250 km
+Maïs,Djougou,Péhunco,68.2,1,37.9939,15.4943,1,0.0,1,True,0.0607,0.2473,< 100 km
+Maïs,Djougou,Savalou,200.7,1,11.7578,15.4943,0,0.7618,0,False,,,100-250 km
+Maïs,Djougou,Sehoue,322.8,1,20.0163,15.4943,1,0.0062,1,True,0.5653,1.2152,250-400 km
+Maïs,Djougou,Sinendé,104.6,1,17.1044,15.4943,1,0.0415,1,True,0.7052,1.9845,100-250 km
+Maïs,Djougou,So-Ava,368.9,1,24.9764,15.4943,1,0.0,1,True,0.5384,1.1195,250-400 km
+Maïs,Djougou,Sèdjè-Dénou,341.5,1,17.0156,15.4943,1,0.3061,0,False,,,250-400 km
+Maïs,Djougou,Sékou,347.8,1,43.9823,15.4943,1,0.0001,1,True,0.3954,0.747,250-400 km
+Maïs,Djougou,Tanguiéta,110.3,1,20.5813,15.4943,1,0.0103,1,True,0.6226,1.4629,100-250 km
+Maïs,Djougou,Yoko,349.3,1,22.4381,15.4943,1,0.0119,1,True,0.6309,1.5049,250-400 km
+Maïs,Djougou,Zinvié,353.0,1,26.688,15.4943,1,0.0001,1,True,0.4899,0.9713,250-400 km
+Maïs,Djougou,Zogbodomey,301.5,1,33.0419,15.4943,1,0.0011,1,True,0.4535,0.8765,250-400 km
+Maïs,Djougou,Zè,344.4,1,30.58,15.4943,1,0.0001,1,True,0.3973,0.7509,250-400 km
+Maïs,Dogbo,Glazoué,139.2,1,13.9717,15.4943,0,0.551,0,False,,,100-250 km
+Maïs,Dogbo,Hozin,86.8,1,17.391,15.4943,1,0.1008,0,False,,,< 100 km
+Maïs,Dogbo,Karimama,605.5,1,25.5786,15.4943,1,0.0202,1,True,0.5869,1.3008,>= 400 km
+Maïs,Dogbo,Kassoua-Allah,322.5,1,23.7621,15.4943,1,0.3047,0,False,,,250-400 km
+Maïs,Dogbo,Kérou,449.5,1,22.0182,15.4943,1,0.1876,0,False,,,>= 400 km
+Maïs,Dogbo,Malanville (CBM),589.1,1,36.7231,15.4943,1,0.0001,1,True,0.3977,0.7517,>= 400 km
+Maïs,Dogbo,Natitingou,391.8,1,23.055,15.4943,1,0.0164,1,True,0.5937,1.3293,250-400 km
+Maïs,Dogbo,Nikki,382.5,1,25.8551,15.4943,1,0.1853,0,False,,,250-400 km
+Maïs,Dogbo,Ouando,94.4,1,18.2465,15.4943,1,0.0158,1,True,0.5712,1.2377,< 100 km
+Maïs,Dogbo,Ouesse,200.3,1,22.1507,15.4943,1,0.7374,0,False,,,100-250 km
+Maïs,Dogbo,Ouègbo,42.0,1,30.4159,15.4943,1,0.0017,1,True,0.4876,0.9651,< 100 km
+Maïs,Dogbo,Parakou,297.6,1,13.2156,15.4943,0,0.6336,0,False,,,250-400 km
+Maïs,Dogbo,Péhunco,382.1,1,32.6893,15.4943,1,0.2365,0,False,,,250-400 km
+Maïs,Dogbo,Savalou,127.2,1,19.886,15.4943,1,0.2828,0,False,,,100-250 km
+Maïs,Dogbo,Sehoue,35.6,1,23.9298,15.4943,1,0.0062,1,True,0.5351,1.1086,< 100 km
+Maïs,Dogbo,Sinendé,398.9,1,22.2321,15.4943,1,0.0369,1,True,0.6165,1.4332,250-400 km
+Maïs,Dogbo,So-Ava,75.8,1,22.4534,15.4943,1,0.0032,1,True,0.4985,0.9956,< 100 km
+Maïs,Dogbo,Sèdjè-Dénou,65.8,1,19.6014,15.4943,1,0.1012,0,False,,,< 100 km
+Maïs,Dogbo,Sékou,51.1,1,25.6829,15.4943,1,0.1773,0,False,,,< 100 km
+Maïs,Dogbo,Tanguiéta,428.6,1,27.4665,15.4943,1,0.0141,1,True,0.4792,0.9423,>= 400 km
+Maïs,Dogbo,Yoko,91.1,1,28.5388,15.4943,1,0.0002,1,True,0.4448,0.8555,< 100 km
+Maïs,Dogbo,Zinvié,66.4,1,29.5615,15.4943,1,0.0019,1,True,0.4241,0.8081,< 100 km
+Maïs,Dogbo,Zogbodomey,58.4,1,24.2619,15.4943,1,0.0144,1,True,0.4917,0.9764,< 100 km
+Maïs,Dogbo,Zè,60.0,1,22.8163,15.4943,1,0.0269,1,True,0.5686,1.2276,< 100 km
+Maïs,Glazoué,Hozin,156.1,1,12.7275,15.4943,0,0.147,0,False,,,100-250 km
+Maïs,Glazoué,Karimama,467.4,1,21.8413,15.4943,1,0.0729,0,False,,,>= 400 km
+Maïs,Glazoué,Kassoua-Allah,211.8,1,19.1489,15.4943,1,0.1032,0,False,,,100-250 km
+Maïs,Glazoué,Kérou,318.3,1,12.9178,15.4943,0,0.1061,0,False,,,250-400 km
+Maïs,Glazoué,Malanville (CBM),450.2,1,19.9323,15.4943,1,0.0634,0,False,,,>= 400 km
+Maïs,Glazoué,Natitingou,275.7,1,21.7422,15.4943,1,0.0114,1,True,0.5236,1.0713,250-400 km
+Maïs,Glazoué,Nikki,243.6,1,24.1715,15.4943,1,0.0104,1,True,0.5254,1.0769,100-250 km
+Maïs,Glazoué,Ouando,168.0,1,12.6304,15.4943,0,0.2248,0,False,,,100-250 km
+Maïs,Glazoué,Ouesse,61.1,1,16.0307,15.4943,1,0.4407,0,False,,,< 100 km
+Maïs,Glazoué,Ouègbo,130.3,1,15.8864,15.4943,1,0.2769,0,False,,,100-250 km
+Maïs,Glazoué,Parakou,158.7,1,8.1442,15.4943,0,0.3982,0,False,,,100-250 km
+Maïs,Glazoué,Péhunco,252.7,1,21.4277,15.4943,1,0.0196,1,True,0.6065,1.3861,250-400 km
+Maïs,Glazoué,Savalou,30.1,1,11.3323,15.4943,0,0.6188,0,False,,,< 100 km
+Maïs,Glazoué,Sehoue,126.5,1,10.8399,15.4943,0,0.1666,0,False,,,100-250 km
+Maïs,Glazoué,Sinendé,264.0,1,11.2525,15.4943,0,0.434,0,False,,,250-400 km
+Maïs,Glazoué,So-Ava,167.6,1,9.2744,15.4943,0,0.3488,0,False,,,100-250 km
+Maïs,Glazoué,Sèdjè-Dénou,139.8,1,11.5754,15.4943,0,0.7537,0,False,,,100-250 km
+Maïs,Glazoué,Sékou,149.0,1,16.3865,15.4943,1,0.031,1,True,0.623,1.4647,100-250 km
+Maïs,Glazoué,Tanguiéta,313.3,1,12.77,15.4943,0,0.2733,0,False,,,250-400 km
+Maïs,Glazoué,Yoko,145.9,1,10.7541,15.4943,0,0.4049,0,False,,,100-250 km
+Maïs,Glazoué,Zinvié,151.8,1,12.7851,15.4943,0,0.1347,0,False,,,100-250 km
+Maïs,Glazoué,Zogbodomey,101.2,1,10.5147,15.4943,0,0.3632,0,False,,,100-250 km
+Maïs,Glazoué,Zè,143.7,1,11.1753,15.4943,0,0.3853,0,False,,,100-250 km
+Maïs,Hozin,Karimama,612.1,1,24.8185,15.4943,1,0.0156,1,True,0.4854,0.9589,>= 400 km
+Maïs,Hozin,Kassoua-Allah,365.2,1,25.5808,15.4943,1,0.0595,0,False,,,250-400 km
+Maïs,Hozin,Kérou,472.8,1,18.1785,15.4943,1,0.0075,1,True,0.6122,1.4123,>= 400 km
+Maïs,Hozin,Malanville (CBM),591.9,1,23.5114,15.4943,1,0.0099,1,True,0.5311,1.0952,>= 400 km
+Maïs,Hozin,Natitingou,431.1,1,31.6661,15.4943,1,0.09,0,False,,,>= 400 km
+Maïs,Hozin,Nikki,378.4,1,24.0805,15.4943,1,0.0067,1,True,0.5302,1.0924,250-400 km
+Maïs,Hozin,Ouando,12.0,1,18.2743,15.4943,1,0.0051,1,True,0.6227,1.4634,< 100 km
+Maïs,Hozin,Ouesse,210.6,1,17.3285,15.4943,1,0.6068,0,False,,,100-250 km
+Maïs,Hozin,Ouègbo,47.5,1,21.4655,15.4943,1,0.0411,1,True,0.6041,1.3752,< 100 km
+Maïs,Hozin,Parakou,305.9,1,10.4145,15.4943,0,0.6501,0,False,,,250-400 km
+Maïs,Hozin,Péhunco,408.1,1,26.8976,15.4943,1,0.0012,1,True,0.4481,0.8636,>= 400 km
+Maïs,Hozin,Savalou,161.1,1,13.6464,15.4943,0,0.7863,0,False,,,100-250 km
+Maïs,Hozin,Sehoue,55.4,1,19.2795,15.4943,1,0.0038,1,True,0.529,1.0886,< 100 km
+Maïs,Hozin,Sinendé,416.3,1,12.0364,15.4943,0,0.3489,0,False,,,>= 400 km
+Maïs,Hozin,So-Ava,22.8,1,17.8073,15.4943,1,0.0295,1,True,0.505,1.0145,< 100 km
+Maïs,Hozin,Sèdjè-Dénou,23.0,1,16.2286,15.4943,1,0.323,0,False,,,< 100 km
+Maïs,Hozin,Sékou,36.6,1,25.1027,15.4943,1,0.0011,1,True,0.4954,0.987,< 100 km
+Maïs,Hozin,Tanguiéta,468.6,1,17.2527,15.4943,1,0.0491,1,True,0.6916,1.88,>= 400 km
+Maïs,Hozin,Yoko,13.9,1,16.6178,15.4943,1,0.0403,1,True,0.6357,1.5298,< 100 km
+Maïs,Hozin,Zinvié,21.0,1,30.7716,15.4943,1,0.0724,0,False,,,< 100 km
+Maïs,Hozin,Zogbodomey,60.9,1,18.0071,15.4943,1,0.0107,1,True,0.643,1.5694,< 100 km
+Maïs,Hozin,Zè,26.9,1,18.5481,15.4943,1,0.0144,1,True,0.5698,1.2325,< 100 km
+Maïs,Karimama,Kassoua-Allah,332.1,1,22.6051,15.4943,1,0.0889,0,False,,,250-400 km
+Maïs,Karimama,Kérou,180.6,1,27.0207,15.4943,1,0.0,1,True,0.3293,0.624,100-250 km
+Maïs,Karimama,Malanville (CBM),31.9,1,32.9483,15.4943,1,0.0002,1,True,0.377,0.7106,< 100 km
+Maïs,Karimama,Natitingou,278.0,1,31.3981,15.4943,1,0.0,1,True,0.3491,0.6587,250-400 km
+Maïs,Karimama,Nikki,236.9,1,32.9735,15.4943,1,0.0003,1,True,0.3443,0.6501,100-250 km
+Maïs,Karimama,Ouando,622.7,1,31.5066,15.4943,1,0.0089,1,True,0.4294,0.8199,>= 400 km
+Maïs,Karimama,Ouesse,406.7,1,30.6476,15.4943,1,0.0015,1,True,0.5008,1.0022,>= 400 km
+Maïs,Karimama,Ouègbo,596.4,1,35.7707,15.4943,1,0.0011,1,True,0.4029,0.7625,>= 400 km
+Maïs,Karimama,Parakou,308.8,1,22.3006,15.4943,1,0.3629,0,False,,,250-400 km
+Maïs,Karimama,Péhunco,241.7,1,28.7517,15.4943,1,0.0009,1,True,0.4754,0.9322,100-250 km
+Maïs,Karimama,Savalou,479.0,1,19.0188,15.4943,1,0.2842,0,False,,,>= 400 km
+Maïs,Karimama,Sehoue,593.3,1,27.2978,15.4943,1,0.0251,1,True,0.5228,1.0689,>= 400 km
+Maïs,Karimama,Sinendé,211.2,1,21.7828,15.4943,1,0.0139,1,True,0.6249,1.4744,100-250 km
+Maïs,Karimama,So-Ava,628.7,1,29.1507,15.4943,1,0.0323,1,True,0.4085,0.7742,>= 400 km
+Maïs,Karimama,Sèdjè-Dénou,601.3,1,21.5001,15.4943,1,0.1328,0,False,,,>= 400 km
+Maïs,Karimama,Sékou,614.0,1,34.3806,15.4943,1,0.0002,1,True,0.4109,0.7794,>= 400 km
+Maïs,Karimama,Tanguiéta,263.4,1,29.9056,15.4943,1,0.0002,1,True,0.3788,0.714,250-400 km
+Maïs,Karimama,Yoko,599.3,1,24.017,15.4943,1,0.0014,1,True,0.5649,1.2138,>= 400 km
+Maïs,Karimama,Zinvié,613.8,1,34.9111,15.4943,1,0.0008,1,True,0.3471,0.655,>= 400 km
+Maïs,Karimama,Zogbodomey,566.3,1,27.9761,15.4943,1,0.02,1,True,0.5039,1.0115,>= 400 km
+Maïs,Karimama,Zè,606.7,1,30.1355,15.4943,1,0.0051,1,True,0.4491,0.8658,>= 400 km
+Maïs,Kassoua-Allah,Kérou,152.3,1,16.072,15.4943,1,0.0007,1,True,0.6272,1.4857,100-250 km
+Maïs,Kassoua-Allah,Malanville (CBM),327.9,1,25.5019,15.4943,1,0.0136,1,True,0.4925,0.9788,250-400 km
+Maïs,Kassoua-Allah,Natitingou,70.1,1,22.573,15.4943,1,0.2274,0,False,,,< 100 km
+Maïs,Kassoua-Allah,Nikki,203.8,1,26.3923,15.4943,1,0.0001,1,True,0.4339,0.8301,100-250 km
+Maïs,Kassoua-Allah,Ouando,377.2,1,27.8327,15.4943,1,0.0308,1,True,0.4759,0.9334,250-400 km
+Maïs,Kassoua-Allah,Ouesse,174.7,1,26.4333,15.4943,1,0.3851,0,False,,,100-250 km
+Maïs,Kassoua-Allah,Ouègbo,331.0,1,29.9967,15.4943,1,0.0002,1,True,0.4942,0.9835,250-400 km
+Maïs,Kassoua-Allah,Parakou,140.6,1,11.0574,15.4943,0,0.886,0,False,,,100-250 km
+Maïs,Kassoua-Allah,Péhunco,92.9,1,22.7727,15.4943,1,0.0181,1,True,0.4978,0.9936,< 100 km
+Maïs,Kassoua-Allah,Savalou,204.4,1,12.8125,15.4943,0,0.9209,0,False,,,100-250 km
+Maïs,Kassoua-Allah,Sehoue,325.0,1,20.1835,15.4943,1,0.0129,1,True,0.5647,1.213,250-400 km
+Maïs,Kassoua-Allah,Sinendé,133.4,1,16.6473,15.4943,1,0.0352,1,True,0.6986,1.9328,100-250 km
+Maïs,Kassoua-Allah,So-Ava,373.1,1,19.4019,15.4943,1,0.1232,0,False,,,250-400 km
+Maïs,Kassoua-Allah,Sèdjè-Dénou,346.3,1,17.8594,15.4943,1,0.3824,0,False,,,250-400 km
+Maïs,Kassoua-Allah,Sékou,350.7,1,25.2737,15.4943,1,0.0022,1,True,0.5,1.0001,250-400 km
+Maïs,Kassoua-Allah,Tanguiéta,106.2,1,20.885,15.4943,1,0.0032,1,True,0.6029,1.3698,100-250 km
+Maïs,Kassoua-Allah,Yoko,356.3,1,18.5795,15.4943,1,0.0109,1,True,0.6458,1.5853,250-400 km
+Maïs,Kassoua-Allah,Zinvié,357.3,1,27.1625,15.4943,1,0.301,0,False,,,250-400 km
+Maïs,Kassoua-Allah,Zogbodomey,305.9,1,24.5976,15.4943,1,0.0011,1,True,0.5214,1.0645,250-400 km
+Maïs,Kassoua-Allah,Zè,348.5,1,21.1171,15.4943,1,0.0031,1,True,0.5739,1.2481,250-400 km
+Maïs,Kérou,Malanville (CBM),179.7,1,34.3921,15.4943,1,0.0,1,True,0.2305,0.4724,100-250 km
+Maïs,Kérou,Natitingou,99.2,1,22.6836,15.4943,1,0.0003,1,True,0.4447,0.8554,< 100 km
+Maïs,Kérou,Nikki,155.8,1,24.9251,15.4943,1,0.0025,1,True,0.4986,0.9958,100-250 km
+Maïs,Kérou,Ouando,484.4,1,29.5454,15.4943,1,0.0001,1,True,0.491,0.9746,>= 400 km
+Maïs,Kérou,Ouesse,262.4,1,26.8454,15.4943,1,0.0013,1,True,0.5963,1.3406,250-400 km
+Maïs,Kérou,Ouègbo,448.2,1,28.2911,15.4943,1,0.0003,1,True,0.4705,0.9194,>= 400 km
+Maïs,Kérou,Parakou,173.4,1,9.7816,15.4943,0,0.3819,0,False,,,100-250 km
+Maïs,Kérou,Péhunco,67.8,1,38.1063,15.4943,1,0.0,1,True,0.0582,0.2437,< 100 km
+Maïs,Kérou,Savalou,322.8,1,11.0326,15.4943,0,0.6343,0,False,,,250-400 km
+Maïs,Kérou,Sehoue,443.7,1,18.5786,15.4943,1,0.0116,1,True,0.571,1.2368,>= 400 km
+Maïs,Kérou,Sinendé,62.0,1,15.5161,15.4943,1,0.1246,0,False,,,< 100 km
+Maïs,Kérou,So-Ava,485.8,1,24.5219,15.4943,1,0.0,1,True,0.4469,0.8607,>= 400 km
+Maïs,Kérou,Sèdjè-Dénou,458.0,1,15.741,15.4943,1,0.5037,0,False,,,>= 400 km
+Maïs,Kérou,Sékou,467.2,1,35.0002,15.4943,1,0.0005,1,True,0.391,0.7382,>= 400 km
+Maïs,Kérou,Tanguiéta,94.7,1,25.4975,15.4943,1,0.0,1,True,0.435,0.8328,< 100 km
+Maïs,Kérou,Yoko,461.4,1,19.2402,15.4943,1,0.0066,1,True,0.5675,1.2235,>= 400 km
+Maïs,Kérou,Zinvié,470.0,1,26.9842,15.4943,1,0.0005,1,True,0.4534,0.8763,>= 400 km
+Maïs,Kérou,Zogbodomey,419.5,1,25.4888,15.4943,1,0.0002,1,True,0.5293,1.0894,>= 400 km
+Maïs,Kérou,Zè,462.0,1,20.2109,15.4943,1,0.0027,1,True,0.5499,1.1592,>= 400 km
+Maïs,Malanville (CBM),Natitingou,278.8,1,25.5439,15.4943,1,0.0003,1,True,0.4683,0.9136,250-400 km
+Maïs,Malanville (CBM),Nikki,214.3,1,28.7042,15.4943,1,0.0001,1,True,0.4842,0.9558,100-250 km
+Maïs,Malanville (CBM),Ouando,602.3,1,38.4077,15.4943,1,0.0,1,True,0.2791,0.5432,>= 400 km
+Maïs,Malanville (CBM),Ouesse,389.2,1,28.3799,15.4943,1,0.0,1,True,0.5391,1.1217,250-400 km
+Maïs,Malanville (CBM),Ouègbo,578.1,1,34.1186,15.4943,1,0.0,1,True,0.4204,0.7998,>= 400 km
+Maïs,Malanville (CBM),Parakou,291.5,1,16.6666,15.4943,1,0.481,0,False,,,250-400 km
+Maïs,Malanville (CBM),Péhunco,235.7,1,34.9462,15.4943,1,0.0,1,True,0.3053,0.5842,100-250 km
+Maïs,Malanville (CBM),Savalou,463.5,1,14.4173,15.4943,0,0.7091,0,False,,,>= 400 km
+Maïs,Malanville (CBM),Sehoue,575.3,1,34.2501,15.4943,1,0.0008,1,True,0.4544,0.8787,>= 400 km
+Maïs,Malanville (CBM),Sinendé,201.2,1,20.0138,15.4943,1,0.0202,1,True,0.5957,1.338,100-250 km
+Maïs,Malanville (CBM),So-Ava,609.1,1,33.6839,15.4943,1,0.2026,0,False,,,>= 400 km
+Maïs,Malanville (CBM),Sèdjè-Dénou,582.0,1,18.017,15.4943,1,0.1803,0,False,,,>= 400 km
+Maïs,Malanville (CBM),Sékou,595.3,1,35.2943,15.4943,1,0.0001,1,True,0.3934,0.7429,>= 400 km
+Maïs,Malanville (CBM),Tanguiéta,268.3,1,32.6649,15.4943,1,0.0002,1,True,0.2999,0.5756,250-400 km
+Maïs,Malanville (CBM),Yoko,578.9,1,27.1391,15.4943,1,0.0016,1,True,0.4837,0.9544,>= 400 km
+Maïs,Malanville (CBM),Zinvié,594.4,1,35.1467,15.4943,1,0.0002,1,True,0.3298,0.6248,>= 400 km
+Maïs,Malanville (CBM),Zogbodomey,547.9,1,41.6781,15.4943,1,0.0001,1,True,0.3393,0.6413,>= 400 km
+Maïs,Malanville (CBM),Zè,587.6,1,29.2932,15.4943,1,0.0008,1,True,0.4113,0.7803,>= 400 km
+Maïs,Natitingou,Nikki,204.3,1,35.3124,15.4943,1,0.0,1,True,0.2389,0.4841,100-250 km
+Maïs,Natitingou,Ouando,443.0,1,33.2144,15.4943,1,0.0011,1,True,0.3493,0.659,>= 400 km
+Maïs,Natitingou,Ouesse,231.3,1,20.2468,15.4943,1,0.0005,1,True,0.6367,1.5356,100-250 km
+Maïs,Natitingou,Ouègbo,398.8,1,31.0091,15.4943,1,0.0018,1,True,0.4533,0.8761,250-400 km
+Maïs,Natitingou,Parakou,171.2,1,19.5881,15.4943,1,0.6383,0,False,,,100-250 km
+Maïs,Natitingou,Péhunco,68.3,1,23.5488,15.4943,1,0.0001,1,True,0.4778,0.9385,< 100 km
+Maïs,Natitingou,Savalou,271.4,1,15.4262,15.4943,0,0.0752,0,False,,,250-400 km
+Maïs,Natitingou,Sehoue,393.0,1,23.6615,15.4943,1,0.0028,1,True,0.4889,0.9686,250-400 km
+Maïs,Natitingou,Sinendé,109.5,1,16.8278,15.4943,1,0.0863,0,False,,,100-250 km
+Maïs,Natitingou,So-Ava,440.1,1,26.1663,15.4943,1,0.0086,1,True,0.446,0.8584,>= 400 km
+Maïs,Natitingou,Sèdjè-Dénou,413.0,1,18.474,15.4943,1,0.0801,0,False,,,>= 400 km
+Maïs,Natitingou,Sékou,418.4,1,33.6675,15.4943,1,0.0004,1,True,0.3635,0.685,>= 400 km
+Maïs,Natitingou,Tanguiéta,37.6,1,19.5995,15.4943,1,0.0065,1,True,0.5867,1.2999,< 100 km
+Maïs,Natitingou,Yoko,421.5,1,19.0643,15.4943,1,0.067,0,False,,,>= 400 km
+Maïs,Natitingou,Zinvié,424.2,1,29.649,15.4943,1,0.0001,1,True,0.366,0.6896,>= 400 km
+Maïs,Natitingou,Zogbodomey,372.7,1,25.9683,15.4943,1,0.0208,1,True,0.4631,0.9003,250-400 km
+Maïs,Natitingou,Zè,415.6,1,24.083,15.4943,1,0.0008,1,True,0.5096,1.0282,>= 400 km
+Maïs,Nikki,Ouando,388.5,1,29.2709,15.4943,1,0.001,1,True,0.4938,0.9822,250-400 km
+Maïs,Nikki,Ouesse,183.1,1,38.8873,15.4943,1,0.0002,1,True,0.4319,0.8257,100-250 km
+Maïs,Nikki,Ouègbo,367.4,1,31.7737,15.4943,1,0.0003,1,True,0.4537,0.877,250-400 km
+Maïs,Nikki,Parakou,92.9,1,16.8138,15.4943,1,0.9456,0,False,,,< 100 km
+Maïs,Nikki,Péhunco,136.3,1,28.2403,15.4943,1,0.0001,1,True,0.4809,0.9467,100-250 km
+Maïs,Nikki,Savalou,261.7,1,14.7526,15.4943,0,0.7185,0,False,,,250-400 km
+Maïs,Nikki,Sehoue,365.3,1,23.3826,15.4943,1,0.0047,1,True,0.5366,1.1135,250-400 km
+Maïs,Nikki,Sinendé,101.2,1,26.4524,15.4943,1,0.0029,1,True,0.5363,1.1124,100-250 km
+Maïs,Nikki,So-Ava,396.3,1,25.0487,15.4943,1,0.0227,1,True,0.4883,0.967,250-400 km
+Maïs,Nikki,Sèdjè-Dénou,369.5,1,16.0243,15.4943,1,0.3374,0,False,,,250-400 km
+Maïs,Nikki,Sékou,383.8,1,31.1077,15.4943,1,0.0002,1,True,0.4925,0.9786,250-400 km
+Maïs,Nikki,Tanguiéta,225.3,1,25.0221,15.4943,1,0.0026,1,True,0.5033,1.0097,100-250 km
+Maïs,Nikki,Yoko,365.2,1,29.0402,15.4943,1,0.0075,1,True,0.5233,1.0703,250-400 km
+Maïs,Nikki,Zinvié,381.9,1,30.1722,15.4943,1,0.0015,1,True,0.4549,0.8801,250-400 km
+Maïs,Nikki,Zogbodomey,337.2,1,29.8667,15.4943,1,0.0016,1,True,0.5165,1.0492,250-400 km
+Maïs,Nikki,Zè,375.5,1,24.2382,15.4943,1,0.0008,1,True,0.5044,1.0127,250-400 km
+Maïs,Ouando,Ouesse,222.1,1,26.3517,15.4943,1,0.4668,0,False,,,100-250 km
+Maïs,Ouando,Ouègbo,57.1,1,31.8889,15.4943,1,0.0031,1,True,0.4278,0.8163,< 100 km
+Maïs,Ouando,Parakou,316.9,1,11.1787,15.4943,0,0.4406,0,False,,,250-400 km
+Maïs,Ouando,Péhunco,419.8,1,40.5429,15.4943,1,0.0,1,True,0.2413,0.4876,>= 400 km
+Maïs,Ouando,Savalou,173.1,1,12.5239,15.4943,0,0.7497,0,False,,,100-250 km
+Maïs,Ouando,Sehoue,65.1,1,25.4267,15.4943,1,0.0001,1,True,0.3988,0.7539,< 100 km
+Maïs,Ouando,Sinendé,427.6,1,17.7726,15.4943,1,0.0415,1,True,0.6913,1.8778,>= 400 km
+Maïs,Ouando,So-Ava,22.3,1,34.0129,15.4943,1,0.0,1,True,0.1403,0.3529,< 100 km
+Maïs,Ouando,Sèdjè-Dénou,33.7,1,14.1041,15.4943,0,0.4268,0,False,,,< 100 km
+Maïs,Ouando,Sékou,43.4,1,31.5192,15.4943,1,0.0,1,True,0.3276,0.6212,< 100 km
+Maïs,Ouando,Tanguiéta,480.6,1,27.0521,15.4943,1,0.0003,1,True,0.5459,1.145,>= 400 km
+Maïs,Ouando,Yoko,23.5,1,30.0447,15.4943,1,0.001,1,True,0.41,0.7774,< 100 km
+Maïs,Ouando,Zinvié,28.2,1,32.1966,15.4943,1,0.0,1,True,0.2841,0.5508,< 100 km
+Maïs,Ouando,Zogbodomey,72.7,1,28.4544,15.4943,1,0.0008,1,True,0.5024,1.007,< 100 km
+Maïs,Ouando,Zè,35.9,1,23.9457,15.4943,1,0.0084,1,True,0.4944,0.9841,< 100 km
+Maïs,Ouesse,Ouègbo,189.9,1,22.5467,15.4943,1,0.0009,1,True,0.5274,1.0834,100-250 km
+Maïs,Ouesse,Parakou,97.9,1,15.6088,15.4943,1,0.4508,0,False,,,< 100 km
+Maïs,Ouesse,Péhunco,198.9,1,29.9577,15.4943,1,0.0,1,True,0.5555,1.179,100-250 km
+Maïs,Ouesse,Savalou,79.6,1,14.6295,15.4943,0,0.7891,0,False,,,< 100 km
+Maïs,Ouesse,Sehoue,186.6,1,18.422,15.4943,1,0.0092,1,True,0.5853,1.2943,100-250 km
+Maïs,Ouesse,Sinendé,205.8,1,24.5678,15.4943,1,0.0037,1,True,0.4905,0.9731,100-250 km
+Maïs,Ouesse,So-Ava,224.6,1,22.3576,15.4943,1,0.0309,1,True,0.5531,1.1706,100-250 km
+Maïs,Ouesse,Sèdjè-Dénou,196.9,1,14.4278,15.4943,0,0.567,0,False,,,100-250 km
+Maïs,Ouesse,Sékou,208.0,1,26.8159,15.4943,1,0.0003,1,True,0.422,0.8034,100-250 km
+Maïs,Ouesse,Tanguiéta,268.3,1,28.8891,15.4943,1,0.0001,1,True,0.4814,0.9481,250-400 km
+Maïs,Ouesse,Yoko,199.0,1,24.5475,15.4943,1,0.0019,1,True,0.4598,0.8922,100-250 km
+Maïs,Ouesse,Zinvié,209.2,1,18.0108,15.4943,1,0.3098,0,False,,,100-250 km
+Maïs,Ouesse,Zogbodomey,160.1,1,18.9456,15.4943,1,0.0066,1,True,0.6033,1.3717,100-250 km
+Maïs,Ouesse,Zè,201.6,1,19.467,15.4943,1,0.0771,0,False,,,100-250 km
+Maïs,Ouègbo,Parakou,287.7,1,14.5696,15.4943,0,0.3509,0,False,,,250-400 km
+Maïs,Ouègbo,Péhunco,381.9,1,41.1517,15.4943,1,0.1858,0,False,,,250-400 km
+Maïs,Ouègbo,Savalou,127.6,1,18.9073,15.4943,1,0.3885,0,False,,,100-250 km
+Maïs,Ouègbo,Sehoue,8.0,1,22.8168,15.4943,1,0.6698,0,False,,,< 100 km
+Maïs,Ouègbo,Sinendé,394.3,1,30.4688,15.4943,1,0.0006,1,True,0.4973,0.9922,250-400 km
+Maïs,Ouègbo,So-Ava,44.0,1,32.4745,15.4943,1,0.0001,1,True,0.3825,0.7213,< 100 km
+Maïs,Ouègbo,Sèdjè-Dénou,24.8,1,16.4361,15.4943,1,0.4483,0,False,,,< 100 km
+Maïs,Ouègbo,Sékou,19.7,1,30.6988,15.4943,1,0.0003,1,True,0.3712,0.6995,< 100 km
+Maïs,Ouègbo,Tanguiéta,436.1,1,31.9045,15.4943,1,0.0,1,True,0.4651,0.9054,>= 400 km
+Maïs,Ouègbo,Yoko,49.6,1,32.2922,15.4943,1,0.0001,1,True,0.3084,0.5893,< 100 km
+Maïs,Ouègbo,Zinvié,29.8,1,31.1131,15.4943,1,0.0005,1,True,0.4372,0.8378,< 100 km
+Maïs,Ouègbo,Zogbodomey,30.2,1,31.189,15.4943,1,0.0,1,True,0.3413,0.6448,< 100 km
+Maïs,Ouègbo,Zè,21.3,1,27.6319,15.4943,1,0.006,1,True,0.5044,1.0129,< 100 km
+Maïs,Parakou,Péhunco,118.5,1,15.727,15.4943,1,0.6442,0,False,,,100-250 km
+Maïs,Parakou,Savalou,172.9,1,10.8447,15.4943,0,0.4242,0,False,,,100-250 km
+Maïs,Parakou,Sehoue,284.5,1,14.8243,15.4943,0,0.0584,0,False,,,250-400 km
+Maïs,Parakou,Sinendé,112.9,1,9.2141,15.4943,0,0.6268,0,False,,,100-250 km
+Maïs,Parakou,So-Ava,321.2,1,11.478,15.4943,0,0.5291,0,False,,,250-400 km
+Maïs,Parakou,Sèdjè-Dénou,293.5,1,12.7639,15.4943,0,0.441,0,False,,,250-400 km
+Maïs,Parakou,Sékou,305.5,1,14.6578,15.4943,0,0.1991,0,False,,,250-400 km
+Maïs,Parakou,Tanguiéta,203.7,1,10.8842,15.4943,0,0.5103,0,False,,,100-250 km
+Maïs,Parakou,Yoko,293.6,1,14.3962,15.4943,0,0.698,0,False,,,250-400 km
+Maïs,Parakou,Zinvié,305.9,1,15.4159,15.4943,0,0.2499,0,False,,,250-400 km
+Maïs,Parakou,Zogbodomey,257.7,1,11.0633,15.4943,0,0.8344,0,False,,,250-400 km
+Maïs,Parakou,Zè,298.6,1,13.864,15.4943,0,0.3706,0,False,,,250-400 km
+Maïs,Péhunco,Savalou,255.8,1,14.3356,15.4943,0,0.8655,0,False,,,250-400 km
+Maïs,Péhunco,Sehoue,377.1,1,32.8505,15.4943,1,0.0243,1,True,0.4681,0.913,250-400 km
+Maïs,Péhunco,Sinendé,43.3,1,19.1311,15.4943,1,0.4363,0,False,,,< 100 km
+Maïs,Péhunco,So-Ava,420.3,1,33.3801,15.4943,1,0.2007,0,False,,,>= 400 km
+Maïs,Péhunco,Sèdjè-Dénou,392.5,1,17.8535,15.4943,1,0.6531,0,False,,,250-400 km
+Maïs,Péhunco,Sékou,401.0,1,41.8947,15.4943,1,0.0,1,True,0.2866,0.5547,>= 400 km
+Maïs,Péhunco,Tanguiéta,90.9,1,33.357,15.4943,1,0.0,1,True,0.2501,0.5001,< 100 km
+Maïs,Péhunco,Yoko,397.1,1,26.5319,15.4943,1,0.002,1,True,0.4991,0.9974,250-400 km
+Maïs,Péhunco,Zinvié,404.5,1,31.9667,15.4943,1,0.0565,0,False,,,>= 400 km
+Maïs,Péhunco,Zogbodomey,353.6,1,35.9949,15.4943,1,0.0003,1,True,0.382,0.7203,250-400 km
+Maïs,Péhunco,Zè,396.3,1,27.4049,15.4943,1,0.0007,1,True,0.4308,0.8231,250-400 km
+Maïs,Savalou,Sehoue,122.2,1,14.9857,15.4943,0,0.0797,0,False,,,100-250 km
+Maïs,Savalou,Sinendé,271.7,1,12.8894,15.4943,0,0.3822,0,False,,,250-400 km
+Maïs,Savalou,So-Ava,168.8,1,15.7,15.4943,1,0.7279,0,False,,,100-250 km
+Maïs,Savalou,Sèdjè-Dénou,141.9,1,21.5518,15.4943,1,0.0244,1,True,0.6127,1.4149,100-250 km
+Maïs,Savalou,Sékou,147.2,1,16.718,15.4943,1,0.6551,0,False,,,100-250 km
+Maïs,Savalou,Tanguiéta,308.8,1,12.5088,15.4943,0,0.8063,0,False,,,250-400 km
+Maïs,Savalou,Yoko,152.9,1,20.5046,15.4943,1,0.4953,0,False,,,100-250 km
+Maïs,Savalou,Zinvié,153.0,1,13.8451,15.4943,0,0.6899,0,False,,,100-250 km
+Maïs,Savalou,Zogbodomey,101.5,1,15.4174,15.4943,0,0.7979,0,False,,,100-250 km
+Maïs,Savalou,Zè,144.3,1,19.7946,15.4943,1,0.2059,0,False,,,100-250 km
+Maïs,Sehoue,Sinendé,390.3,1,14.277,15.4943,0,0.5559,0,False,,,250-400 km
+Maïs,Sehoue,So-Ava,51.5,1,22.1202,15.4943,1,0.0002,1,True,0.4603,0.8933,< 100 km
+Maïs,Sehoue,Sèdjè-Dénou,32.7,1,16.8414,15.4943,1,0.0396,1,True,0.6544,1.6344,< 100 km
+Maïs,Sehoue,Sékou,26.3,1,26.8338,15.4943,1,0.0001,1,True,0.4406,0.8457,< 100 km
+Maïs,Sehoue,Tanguiéta,430.3,1,18.3663,15.4943,1,0.028,1,True,0.6457,1.5846,>= 400 km
+Maïs,Sehoue,Yoko,57.1,1,25.2955,15.4943,1,0.0311,1,True,0.5752,1.2535,< 100 km
+Maïs,Sehoue,Zinvié,37.6,1,25.0305,15.4943,1,0.0007,1,True,0.4481,0.8634,< 100 km
+Maïs,Sehoue,Zogbodomey,28.9,1,25.2757,15.4943,1,0.003,1,True,0.4816,0.9486,< 100 km
+Maïs,Sehoue,Zè,29.2,1,19.7877,15.4943,1,0.0074,1,True,0.5664,1.2192,< 100 km
+Maïs,Sinendé,So-Ava,430.3,1,15.1446,15.4943,0,0.6383,0,False,,,>= 400 km
+Maïs,Sinendé,Sèdjè-Dénou,402.5,1,18.1881,15.4943,1,0.3836,0,False,,,>= 400 km
+Maïs,Sinendé,Sékou,412.9,1,18.8558,15.4943,1,0.0159,1,True,0.6114,1.4088,>= 400 km
+Maïs,Sinendé,Tanguiéta,125.3,1,21.7102,15.4943,1,0.0253,1,True,0.6012,1.3624,100-250 km
+Maïs,Sinendé,Yoko,404.4,1,19.8265,15.4943,1,0.0139,1,True,0.5503,1.1604,>= 400 km
+Maïs,Sinendé,Zinvié,414.8,1,17.4156,15.4943,1,0.034,1,True,0.6593,1.6642,>= 400 km
+Maïs,Sinendé,Zogbodomey,365.0,1,15.6637,15.4943,1,0.4446,0,False,,,250-400 km
+Maïs,Sinendé,Zè,407.0,1,22.1365,15.4943,1,0.0417,1,True,0.6451,1.5815,>= 400 km
+Maïs,So-Ava,Sèdjè-Dénou,27.8,1,14.4522,15.4943,0,0.6487,0,False,,,< 100 km
+Maïs,So-Ava,Sékou,25.9,1,38.4497,15.4943,1,0.0,1,True,0.278,0.5415,< 100 km
+Maïs,So-Ava,Tanguiéta,477.6,1,21.1862,15.4943,1,0.0034,1,True,0.5956,1.3375,>= 400 km
+Maïs,So-Ava,Yoko,36.1,1,18.2009,15.4943,1,0.0446,1,True,0.4969,0.9911,< 100 km
+Maïs,So-Ava,Zinvié,15.9,1,26.595,15.4943,1,0.0033,1,True,0.2836,0.55,< 100 km
+Maïs,So-Ava,Zogbodomey,67.4,1,19.2495,15.4943,1,0.0227,1,True,0.4924,0.9784,< 100 km
+Maïs,So-Ava,Zè,24.6,1,28.6382,15.4943,1,0.0,1,True,0.3218,0.6114,< 100 km
+Maïs,Sèdjè-Dénou,Sékou,20.3,1,19.1706,15.4943,1,0.1158,0,False,,,< 100 km
+Maïs,Sèdjè-Dénou,Tanguiéta,450.5,1,18.7607,15.4943,1,0.388,0,False,,,>= 400 km
+Maïs,Sèdjè-Dénou,Yoko,25.4,1,16.1973,15.4943,1,0.3983,0,False,,,< 100 km
+Maïs,Sèdjè-Dénou,Zinvié,12.4,1,16.2882,15.4943,1,0.232,0,False,,,< 100 km
+Maïs,Sèdjè-Dénou,Zogbodomey,40.4,1,13.31,15.4943,0,0.7211,0,False,,,< 100 km
+Maïs,Sèdjè-Dénou,Zè,8.0,1,20.4214,15.4943,1,0.2862,0,False,,,< 100 km
+Maïs,Sékou,Tanguiéta,455.8,1,32.1005,15.4943,1,0.0005,1,True,0.4697,0.9174,>= 400 km
+Maïs,Sékou,Yoko,44.0,1,23.1369,15.4943,1,0.0002,1,True,0.4758,0.9332,< 100 km
+Maïs,Sékou,Zinvié,15.6,1,38.5914,15.4943,1,0.0237,1,True,0.3067,0.5865,< 100 km
+Maïs,Sékou,Zogbodomey,47.9,1,31.4845,15.4943,1,0.0746,0,False,,,< 100 km
+Maïs,Sékou,Zè,12.4,1,28.5216,15.4943,1,0.0006,1,True,0.4638,0.9021,< 100 km
+Maïs,Tanguiéta,Yoko,459.0,1,19.2569,15.4943,1,0.0062,1,True,0.5986,1.3509,>= 400 km
+Maïs,Tanguiéta,Zinvié,461.7,1,23.881,15.4943,1,0.0024,1,True,0.5372,1.1154,>= 400 km
+Maïs,Tanguiéta,Zogbodomey,410.2,1,25.6348,15.4943,1,0.0003,1,True,0.5716,1.2392,>= 400 km
+Maïs,Tanguiéta,Zè,453.1,1,20.6273,15.4943,1,0.0119,1,True,0.6144,1.423,>= 400 km
+Maïs,Yoko,Zinvié,29.8,1,27.377,15.4943,1,0.0001,1,True,0.3804,0.7171,< 100 km
+Maïs,Yoko,Zogbodomey,55.6,1,20.1658,15.4943,1,0.0043,1,True,0.4853,0.9589,< 100 km
+Maïs,Yoko,Zè,32.2,1,17.8773,15.4943,1,0.1818,0,False,,,< 100 km
+Maïs,Zinvié,Zogbodomey,51.5,1,31.8401,15.4943,1,0.0018,1,True,0.4097,0.7767,< 100 km
+Maïs,Zinvié,Zè,9.0,1,29.814,15.4943,1,0.0,1,True,0.313,0.5968,< 100 km
+Maïs,Zogbodomey,Zè,43.0,1,17.5611,15.4943,1,0.0004,1,True,0.6299,1.4998,< 100 km
+Riz,Abomey,Affamè,60.9,1,17.4932,15.4943,1,0.7255,0,False,,,< 100 km
+Riz,Abomey,Azovè,41.0,1,8.9626,15.4943,0,0.5825,0,False,,,< 100 km
+Riz,Abomey,Azowlissè,79.1,1,8.271,15.4943,0,0.859,0,False,,,< 100 km
+Riz,Abomey,Banikoara,459.7,1,15.135,15.4943,0,0.3574,0,False,,,>= 400 km
+Riz,Abomey,Bohicon,8.8,1,21.1951,15.4943,1,0.0002,1,True,0.5276,1.0842,< 100 km
+Riz,Abomey,Comé,87.6,1,16.2703,15.4943,1,0.3182,0,False,,,< 100 km
+Riz,Abomey,Covè,38.9,1,12.4457,15.4943,0,0.0924,0,False,,,< 100 km
+Riz,Abomey,Dantokpa,102.3,1,7.9235,15.4943,0,0.8128,0,False,,,100-250 km
+Riz,Abomey,Dassa-Zoumè,70.6,1,13.642,15.4943,0,0.1509,0,False,,,< 100 km
+Riz,Abomey,Djougou,283.5,1,14.8971,15.4943,0,0.0073,1,False,,,250-400 km
+Riz,Abomey,Dogbo,47.7,1,7.1243,15.4943,0,0.8922,0,False,,,< 100 km
+Riz,Abomey,Hozin,89.3,1,8.0873,15.4943,0,0.2682,0,False,,,< 100 km
+Riz,Abomey,Karimama,559.2,1,15.3065,15.4943,0,0.0287,1,False,,,>= 400 km
+Riz,Abomey,Klouékanmè,17.2,1,7.3284,15.4943,0,0.8228,0,False,,,< 100 km
+Riz,Abomey,Kpedekpo,56.5,1,12.1275,15.4943,0,0.031,1,False,,,< 100 km
+Riz,Abomey,Kérou,406.1,1,13.8635,15.4943,0,0.2915,0,False,,,>= 400 km
+Riz,Abomey,Malanville (CBM),542.2,1,15.1704,15.4943,0,0.039,1,False,,,>= 400 km
+Riz,Abomey,Natitingou,353.3,1,10.5787,15.4943,0,0.7924,0,False,,,250-400 km
+Riz,Abomey,Nikki,334.9,1,17.8785,15.4943,1,0.0546,0,False,,,250-400 km
+Riz,Abomey,Ouando,100.5,1,11.9831,15.4943,0,0.1673,0,False,,,100-250 km
+Riz,Abomey,Ouesse,153.2,1,6.9611,15.4943,0,0.6936,0,False,,,100-250 km
+Riz,Abomey,Ouègbo,46.7,1,12.3754,15.4943,0,0.3684,0,False,,,< 100 km
+Riz,Abomey,Parakou,250.8,1,12.4465,15.4943,0,0.0526,0,False,,,250-400 km
+Riz,Abomey,Savalou,83.4,1,8.5068,15.4943,0,0.9487,0,False,,,< 100 km
+Riz,Abomey,Sèdjè-Dénou,66.9,1,17.3621,15.4943,1,0.7308,0,False,,,< 100 km
+Riz,Abomey,Sékou,66.2,1,17.9655,15.4943,1,0.0172,1,True,0.6254,1.4766,< 100 km
+Riz,Abomey,Tanguiéta,390.6,1,9.4898,15.4943,0,0.8011,0,False,,,250-400 km
+Riz,Abomey,Tatonnoukon,68.1,1,18.52,15.4943,1,0.0004,1,True,0.5165,1.0493,< 100 km
+Riz,Abomey,Tchaourou,201.7,1,6.9485,15.4943,0,0.9847,0,False,,,100-250 km
+Riz,Abomey,Yoko,86.1,1,10.5369,15.4943,0,0.4461,0,False,,,< 100 km
+Riz,Abomey,Zogbodomey,31.6,1,11.9929,15.4943,0,0.0939,0,False,,,< 100 km
+Riz,Abomey,Zè,66.5,1,11.4732,15.4943,0,0.0699,0,False,,,< 100 km
+Riz,Affamè,Azovè,85.1,1,14.3196,15.4943,0,0.7004,0,False,,,< 100 km
+Riz,Affamè,Azowlissè,26.8,1,13.0014,15.4943,0,0.8732,0,False,,,< 100 km
+Riz,Affamè,Banikoara,487.0,1,17.977,15.4943,1,0.6705,0,False,,,>= 400 km
+Riz,Affamè,Bohicon,53.4,1,17.9446,15.4943,1,0.6439,0,False,,,< 100 km
+Riz,Affamè,Comé,86.4,1,17.5629,15.4943,1,0.0816,0,False,,,< 100 km
+Riz,Affamè,Covè,37.3,1,13.9822,15.4943,0,0.161,0,False,,,< 100 km
+Riz,Affamè,Dantokpa,60.2,1,9.3823,15.4943,0,0.7604,0,False,,,< 100 km
+Riz,Affamè,Dassa-Zoumè,101.2,1,15.5211,15.4943,1,0.095,0,False,,,100-250 km
+Riz,Affamè,Djougou,323.5,1,13.5088,15.4943,0,0.2205,0,False,,,250-400 km
+Riz,Affamè,Dogbo,76.1,1,9.4631,15.4943,0,0.7331,0,False,,,< 100 km
+Riz,Affamè,Hozin,35.6,1,13.7646,15.4943,0,0.2943,0,False,,,< 100 km
+Riz,Affamè,Karimama,579.0,1,19.8201,15.4943,1,0.0001,1,True,0.521,1.0631,>= 400 km
+Riz,Affamè,Klouékanmè,67.5,1,16.3451,15.4943,1,0.734,0,False,,,< 100 km
+Riz,Affamè,Kpedekpo,35.7,1,17.5528,15.4943,1,0.0703,0,False,,,< 100 km
+Riz,Affamè,Kérou,437.7,1,14.0669,15.4943,0,0.2766,0,False,,,>= 400 km
+Riz,Affamè,Malanville (CBM),559.4,1,16.1004,15.4943,1,0.3485,0,False,,,>= 400 km
+Riz,Affamè,Natitingou,395.5,1,11.6889,15.4943,0,0.9527,0,False,,,250-400 km
+Riz,Affamè,Nikki,346.6,1,22.0146,15.4943,1,0.1571,0,False,,,250-400 km
+Riz,Affamè,Ouando,47.5,1,13.6846,15.4943,0,0.3892,0,False,,,< 100 km
+Riz,Affamè,Ouesse,175.8,1,10.9408,15.4943,0,0.8567,0,False,,,100-250 km
+Riz,Affamè,Ouègbo,35.3,1,12.3328,15.4943,0,0.4009,0,False,,,< 100 km
+Riz,Affamè,Parakou,271.8,1,16.9827,15.4943,1,0.003,1,True,0.5746,1.2508,250-400 km
+Riz,Affamè,Savalou,126.1,1,9.9701,15.4943,0,0.8516,0,False,,,100-250 km
+Riz,Affamè,Sèdjè-Dénou,23.3,1,13.4658,15.4943,0,0.7343,0,False,,,< 100 km
+Riz,Affamè,Sékou,41.6,1,17.6254,15.4943,1,0.5786,0,False,,,< 100 km
+Riz,Affamè,Tanguiéta,433.1,1,13.4412,15.4943,0,0.4797,0,False,,,>= 400 km
+Riz,Affamè,Tatonnoukon,12.9,1,18.8139,15.4943,1,0.0005,1,True,0.5508,1.1623,< 100 km
+Riz,Affamè,Tchaourou,220.6,1,8.0611,15.4943,0,0.9012,0,False,,,100-250 km
+Riz,Affamè,Yoko,27.1,1,14.8277,15.4943,0,0.2385,0,False,,,< 100 km
+Riz,Affamè,Zogbodomey,29.5,1,15.2918,15.4943,0,0.6746,0,False,,,< 100 km
+Riz,Affamè,Zè,30.5,1,11.2726,15.4943,0,0.7979,0,False,,,< 100 km
+Riz,Azovè,Azowlissè,92.6,1,13.865,15.4943,0,0.6968,0,False,,,< 100 km
+Riz,Azovè,Banikoara,489.4,1,16.8268,15.4943,1,0.0624,0,False,,,>= 400 km
+Riz,Azovè,Bohicon,48.2,1,10.8612,15.4943,0,0.2614,0,False,,,< 100 km
+Riz,Azovè,Comé,64.3,1,12.3483,15.4943,0,0.1641,0,False,,,< 100 km
+Riz,Azovè,Covè,76.7,1,19.1785,15.4943,1,0.0161,1,True,0.6262,1.481,< 100 km
+Riz,Azovè,Dantokpa,103.2,1,8.5189,15.4943,0,0.9371,0,False,,,100-250 km
+Riz,Azovè,Dassa-Zoumè,107.5,1,27.4166,15.4943,1,0.2055,0,False,,,100-250 km
+Riz,Azovè,Djougou,306.9,1,9.3419,15.4943,0,0.9835,0,False,,,250-400 km
+Riz,Azovè,Dogbo,19.4,1,16.2365,15.4943,1,0.8218,0,False,,,< 100 km
+Riz,Azovè,Hozin,101.6,1,23.9356,15.4943,1,0.0551,0,False,,,100-250 km
+Riz,Azovè,Karimama,592.0,1,8.8704,15.4943,0,0.9207,0,False,,,>= 400 km
+Riz,Azovè,Klouékanmè,23.9,1,15.1351,15.4943,0,0.5259,0,False,,,< 100 km
+Riz,Azovè,Kpedekpo,93.6,1,7.9819,15.4943,0,0.7102,0,False,,,< 100 km
+Riz,Azovè,Kérou,433.8,1,9.9839,15.4943,0,0.9749,0,False,,,>= 400 km
+Riz,Azovè,Malanville (CBM),576.2,1,11.7562,15.4943,0,0.1777,0,False,,,>= 400 km
+Riz,Azovè,Natitingou,374.2,1,10.7551,15.4943,0,0.97,0,False,,,250-400 km
+Riz,Azovè,Nikki,371.6,1,17.2486,15.4943,1,0.215,0,False,,,250-400 km
+Riz,Azovè,Ouando,110.3,1,20.401,15.4943,1,0.0287,1,True,0.6642,1.6943,100-250 km
+Riz,Azovè,Ouesse,188.7,1,12.7083,15.4943,0,0.4879,0,False,,,100-250 km
+Riz,Azovè,Ouègbo,54.5,1,7.9422,15.4943,0,0.8641,0,False,,,< 100 km
+Riz,Azovè,Parakou,285.0,1,9.714,15.4943,0,0.6237,0,False,,,250-400 km
+Riz,Azovè,Savalou,113.0,1,6.1547,15.4943,0,0.9474,0,False,,,100-250 km
+Riz,Azovè,Sèdjè-Dénou,79.3,1,11.7259,15.4943,0,0.2436,0,False,,,< 100 km
+Riz,Azovè,Sékou,67.5,1,17.8153,15.4943,1,0.0275,1,True,0.6448,1.5794,< 100 km
+Riz,Azovè,Tanguiéta,410.8,1,13.8456,15.4943,0,0.8494,0,False,,,>= 400 km
+Riz,Azovè,Tatonnoukon,96.1,1,11.7594,15.4943,0,0.4927,0,False,,,< 100 km
+Riz,Azovè,Tchaourou,237.4,1,5.9846,15.4943,0,0.9895,0,False,,,100-250 km
+Riz,Azovè,Yoko,104.0,1,10.5316,15.4943,0,0.8014,0,False,,,100-250 km
+Riz,Azovè,Zogbodomey,61.9,1,21.0107,15.4943,1,0.6475,0,False,,,< 100 km
+Riz,Azovè,Zè,74.7,1,12.0625,15.4943,0,0.1293,0,False,,,< 100 km
+Riz,Azowlissè,Banikoara,513.8,1,18.5757,15.4943,1,0.3388,0,False,,,>= 400 km
+Riz,Azowlissè,Bohicon,73.2,1,20.4988,15.4943,1,0.8615,0,False,,,< 100 km
+Riz,Azowlissè,Comé,73.8,1,8.0807,15.4943,0,0.9019,0,False,,,< 100 km
+Riz,Azowlissè,Covè,63.4,1,12.4493,15.4943,0,0.8517,0,False,,,< 100 km
+Riz,Azowlissè,Dantokpa,34.0,1,7.6281,15.4943,0,0.877,0,False,,,< 100 km
+Riz,Azowlissè,Dassa-Zoumè,127.5,1,14.309,15.4943,0,0.7989,0,False,,,100-250 km
+Riz,Azowlissè,Djougou,349.9,1,7.9251,15.4943,0,0.9074,0,False,,,250-400 km
+Riz,Azowlissè,Dogbo,78.6,1,28.2953,15.4943,1,0.2862,0,False,,,< 100 km
+Riz,Azowlissè,Hozin,10.2,1,10.7432,15.4943,0,0.7742,0,False,,,< 100 km
+Riz,Azowlissè,Karimama,605.2,1,7.877,15.4943,0,0.8992,0,False,,,>= 400 km
+Riz,Azowlissè,Klouékanmè,80.7,1,12.1585,15.4943,0,0.7294,0,False,,,< 100 km
+Riz,Azowlissè,Kpedekpo,62.3,1,9.1482,15.4943,0,0.8877,0,False,,,< 100 km
+Riz,Azowlissè,Kérou,464.5,1,13.8734,15.4943,0,0.9214,0,False,,,>= 400 km
+Riz,Azowlissè,Malanville (CBM),585.3,1,5.5812,15.4943,0,0.8933,0,False,,,>= 400 km
+Riz,Azowlissè,Natitingou,421.7,1,6.3919,15.4943,0,0.8819,0,False,,,>= 400 km
+Riz,Azowlissè,Nikki,372.1,1,19.1448,15.4943,1,0.7361,0,False,,,250-400 km
+Riz,Azowlissè,Ouando,21.9,1,8.2064,15.4943,0,0.6741,0,False,,,< 100 km
+Riz,Azowlissè,Ouesse,202.5,1,27.8373,15.4943,1,0.0008,1,True,0.4661,0.9081,100-250 km
+Riz,Azowlissè,Ouègbo,38.2,1,9.0888,15.4943,0,0.8846,0,False,,,< 100 km
+Riz,Azowlissè,Parakou,298.3,1,16.7489,15.4943,1,0.8904,0,False,,,250-400 km
+Riz,Azowlissè,Savalou,151.4,1,5.7242,15.4943,0,0.863,0,False,,,100-250 km
+Riz,Azowlissè,Sèdjè-Dénou,13.4,1,9.9939,15.4943,0,0.7562,0,False,,,< 100 km
+Riz,Azowlissè,Sékou,30.2,1,14.4042,15.4943,0,0.7708,0,False,,,< 100 km
+Riz,Azowlissè,Tanguiéta,459.2,1,17.2397,15.4943,1,0.5921,0,False,,,>= 400 km
+Riz,Azowlissè,Tatonnoukon,34.5,1,15.27,15.4943,0,0.8846,0,False,,,< 100 km
+Riz,Azowlissè,Tchaourou,247.2,1,6.7648,15.4943,0,0.9071,0,False,,,100-250 km
+Riz,Azowlissè,Yoko,14.0,1,7.6849,15.4943,0,0.781,0,False,,,< 100 km
+Riz,Azowlissè,Zogbodomey,50.8,1,7.7943,15.4943,0,0.849,0,False,,,< 100 km
+Riz,Azowlissè,Zè,18.8,1,14.8231,15.4943,0,0.7187,0,False,,,< 100 km
+Riz,Banikoara,Bohicon,458.8,1,19.4197,15.4943,1,0.2033,0,False,,,>= 400 km
+Riz,Banikoara,Comé,547.2,1,15.9144,15.4943,1,0.1573,0,False,,,>= 400 km
+Riz,Banikoara,Covè,452.7,1,15.3207,15.4943,0,0.2315,0,False,,,>= 400 km
+Riz,Banikoara,Dantokpa,547.1,1,7.3507,15.4943,0,0.9334,0,False,,,>= 400 km
+Riz,Banikoara,Dassa-Zoumè,391.2,1,17.0092,15.4943,1,0.0962,0,False,,,250-400 km
+Riz,Banikoara,Djougou,194.8,1,10.1308,15.4943,0,0.5632,0,False,,,100-250 km
+Riz,Banikoara,Dogbo,504.3,1,17.4803,15.4943,1,0.398,0,False,,,>= 400 km
+Riz,Banikoara,Hozin,521.6,1,13.9517,15.4943,0,0.2292,0,False,,,>= 400 km
+Riz,Banikoara,Karimama,118.4,1,11.1772,15.4943,0,0.3977,0,False,,,100-250 km
+Riz,Banikoara,Klouékanmè,473.3,1,15.4243,15.4943,0,0.6029,0,False,,,>= 400 km
+Riz,Banikoara,Kpedekpo,451.5,1,9.6994,15.4943,0,0.5995,0,False,,,>= 400 km
+Riz,Banikoara,Kérou,62.6,1,10.9755,15.4943,0,0.8866,0,False,,,< 100 km
+Riz,Banikoara,Malanville (CBM),120.4,1,16.1523,15.4943,1,0.1872,0,False,,,100-250 km
+Riz,Banikoara,Natitingou,159.8,1,7.6019,15.4943,0,0.9288,0,False,,,100-250 km
+Riz,Banikoara,Nikki,172.1,1,27.4745,15.4943,1,0.002,1,True,0.4638,0.9022,100-250 km
+Riz,Banikoara,Ouando,532.9,1,15.0843,15.4943,0,0.3009,0,False,,,>= 400 km
+Riz,Banikoara,Ouesse,311.4,1,23.0166,15.4943,1,0.5671,0,False,,,250-400 km
+Riz,Banikoara,Ouègbo,500.1,1,9.6114,15.4943,0,0.6821,0,False,,,>= 400 km
+Riz,Banikoara,Parakou,216.5,1,12.0426,15.4943,0,0.3985,0,False,,,100-250 km
+Riz,Banikoara,Savalou,377.2,1,14.46,15.4943,0,0.9343,0,False,,,250-400 km
+Riz,Banikoara,Sèdjè-Dénou,508.2,1,23.5424,15.4943,1,0.0123,1,True,0.5273,1.083,>= 400 km
+Riz,Banikoara,Sékou,518.7,1,19.0049,15.4943,1,0.2148,0,False,,,>= 400 km
+Riz,Banikoara,Tanguiéta,147.9,1,17.8795,15.4943,1,0.8582,0,False,,,100-250 km
+Riz,Banikoara,Tatonnoukon,480.6,1,19.2521,15.4943,1,0.0392,1,True,0.6794,1.7933,>= 400 km
+Riz,Banikoara,Tchaourou,267.4,1,9.086,15.4943,0,0.9912,0,False,,,250-400 km
+Riz,Banikoara,Yoko,509.6,1,14.6753,15.4943,0,0.2459,0,False,,,>= 400 km
+Riz,Banikoara,Zogbodomey,470.8,1,10.9761,15.4943,0,0.3825,0,False,,,>= 400 km
+Riz,Banikoara,Zè,512.8,1,16.6965,15.4943,1,0.0216,1,True,0.652,1.6209,>= 400 km
+Riz,Bohicon,Comé,89.2,1,20.0948,15.4943,1,0.0218,1,True,0.726,2.1649,< 100 km
+Riz,Bohicon,Covè,30.1,1,13.37,15.4943,0,0.1437,0,False,,,< 100 km
+Riz,Bohicon,Dantokpa,98.4,1,10.5733,15.4943,0,0.8537,0,False,,,< 100 km
+Riz,Bohicon,Dassa-Zoumè,68.2,1,13.2636,15.4943,0,0.0832,0,False,,,< 100 km
+Riz,Bohicon,Djougou,284.7,1,12.133,15.4943,0,0.1091,0,False,,,250-400 km
+Riz,Bohicon,Dogbo,52.3,1,10.6353,15.4943,0,0.9513,0,False,,,< 100 km
+Riz,Bohicon,Hozin,83.5,1,11.6544,15.4943,0,0.2562,0,False,,,< 100 km
+Riz,Bohicon,Karimama,557.2,1,11.303,15.4943,0,0.1893,0,False,,,>= 400 km
+Riz,Bohicon,Klouékanmè,24.3,1,10.7384,15.4943,0,0.7373,0,False,,,< 100 km
+Riz,Bohicon,Kpedekpo,47.8,1,10.7611,15.4943,0,0.0701,0,False,,,< 100 km
+Riz,Bohicon,Kérou,405.9,1,9.6507,15.4943,0,0.6261,0,False,,,>= 400 km
+Riz,Bohicon,Malanville (CBM),539.8,1,19.9749,15.4943,1,0.1792,0,False,,,>= 400 km
+Riz,Bohicon,Natitingou,355.1,1,8.5418,15.4943,0,0.9459,0,False,,,250-400 km
+Riz,Bohicon,Nikki,331.5,1,32.3949,15.4943,1,0.5532,0,False,,,250-400 km
+Riz,Bohicon,Ouando,94.9,1,16.5564,15.4943,1,0.3173,0,False,,,< 100 km
+Riz,Bohicon,Ouesse,150.7,1,13.4405,15.4943,0,0.837,0,False,,,100-250 km
+Riz,Bohicon,Ouègbo,43.7,1,7.6682,15.4943,0,0.3433,0,False,,,< 100 km
+Riz,Bohicon,Parakou,248.5,1,13.0099,15.4943,0,0.0108,1,False,,,100-250 km
+Riz,Bohicon,Savalou,84.1,1,11.0471,15.4943,0,0.5632,0,False,,,< 100 km
+Riz,Bohicon,Sèdjè-Dénou,61.5,1,23.1339,15.4943,1,0.7294,0,False,,,< 100 km
+Riz,Bohicon,Sékou,63.4,1,29.093,15.4943,1,0.0277,1,True,0.5856,1.2952,< 100 km
+Riz,Bohicon,Tanguiéta,392.5,1,17.9616,15.4943,1,0.7416,0,False,,,250-400 km
+Riz,Bohicon,Tatonnoukon,59.9,1,21.617,15.4943,1,0.0004,1,True,0.4617,0.8968,< 100 km
+Riz,Bohicon,Tchaourou,198.9,1,7.2437,15.4943,0,0.9802,0,False,,,100-250 km
+Riz,Bohicon,Yoko,79.3,1,18.8661,15.4943,1,0.3318,0,False,,,< 100 km
+Riz,Bohicon,Zogbodomey,23.9,1,13.6007,15.4943,0,0.1472,0,False,,,< 100 km
+Riz,Bohicon,Zè,62.1,1,18.8364,15.4943,1,0.7985,0,False,,,< 100 km
+Riz,Comé,Covè,104.4,1,19.596,15.4943,1,0.0122,1,True,0.6166,1.4335,100-250 km
+Riz,Comé,Dantokpa,60.9,1,6.4861,15.4943,0,0.8913,0,False,,,< 100 km
+Riz,Comé,Dassa-Zoumè,157.5,1,15.4267,15.4943,0,0.2522,0,False,,,100-250 km
+Riz,Comé,Djougou,368.8,1,16.5697,15.4943,1,0.0672,0,False,,,250-400 km
+Riz,Comé,Dogbo,45.6,1,5.4334,15.4943,0,0.9572,0,False,,,< 100 km
+Riz,Comé,Hozin,77.3,1,10.2927,15.4943,0,0.0544,0,False,,,< 100 km
+Riz,Comé,Karimama,646.4,1,11.581,15.4943,0,0.4121,0,False,,,>= 400 km
+Riz,Comé,Klouékanmè,74.5,1,7.3499,15.4943,0,0.8408,0,False,,,< 100 km
+Riz,Comé,Kpedekpo,114.9,1,14.6467,15.4943,0,0.1021,0,False,,,100-250 km
+Riz,Comé,Kérou,493.2,1,15.1307,15.4943,0,0.6854,0,False,,,>= 400 km
+Riz,Comé,Malanville (CBM),629.0,1,13.5627,15.4943,0,0.2691,0,False,,,>= 400 km
+Riz,Comé,Natitingou,437.1,1,8.3937,15.4943,0,0.6777,0,False,,,>= 400 km
+Riz,Comé,Nikki,420.0,1,21.0496,15.4943,1,0.6814,0,False,,,>= 400 km
+Riz,Comé,Ouando,79.2,1,15.4971,15.4943,1,0.1779,0,False,,,< 100 km
+Riz,Comé,Ouesse,239.9,1,6.8231,15.4943,0,0.8196,0,False,,,100-250 km
+Riz,Comé,Ouègbo,54.8,1,7.3771,15.4943,0,0.7916,0,False,,,< 100 km
+Riz,Comé,Parakou,337.7,1,13.958,15.4943,0,0.1305,0,False,,,250-400 km
+Riz,Comé,Savalou,170.4,1,7.8033,15.4943,0,0.8242,0,False,,,100-250 km
+Riz,Comé,Sèdjè-Dénou,65.7,1,13.2124,15.4943,0,0.7354,0,False,,,< 100 km
+Riz,Comé,Sékou,45.4,1,26.7512,15.4943,1,0.0017,1,True,0.4442,0.8542,< 100 km
+Riz,Comé,Tanguiéta,474.0,1,14.6444,15.4943,0,0.8025,0,False,,,>= 400 km
+Riz,Comé,Tatonnoukon,99.1,1,15.7668,15.4943,1,0.0293,1,True,0.6445,1.5781,< 100 km
+Riz,Comé,Tchaourou,288.0,1,6.6262,15.4943,0,0.9842,0,False,,,250-400 km
+Riz,Comé,Yoko,87.7,1,15.0208,15.4943,0,0.2444,0,False,,,< 100 km
+Riz,Comé,Zogbodomey,84.0,1,23.3962,15.4943,1,0.0049,1,True,0.7335,2.2364,< 100 km
+Riz,Comé,Zè,57.7,1,12.1927,15.4943,0,0.1651,0,False,,,< 100 km
+Riz,Covè,Dantokpa,95.0,1,6.0525,15.4943,0,0.83,0,False,,,< 100 km
+Riz,Covè,Dassa-Zoumè,64.2,1,14.2604,15.4943,0,0.1467,0,False,,,< 100 km
+Riz,Covè,Djougou,286.5,1,11.4332,15.4943,0,0.0798,0,False,,,250-400 km
+Riz,Covè,Dogbo,76.6,1,6.5722,15.4943,0,0.8516,0,False,,,< 100 km
+Riz,Covè,Hozin,72.7,1,18.7775,15.4943,1,0.0005,1,True,0.5669,1.2213,< 100 km
+Riz,Covè,Karimama,547.1,1,10.452,15.4943,0,0.2623,0,False,,,>= 400 km
+Riz,Covè,Klouékanmè,53.4,1,11.1484,15.4943,0,0.7038,0,False,,,< 100 km
+Riz,Covè,Kpedekpo,17.7,1,9.6703,15.4943,0,0.3604,0,False,,,< 100 km
+Riz,Covè,Kérou,402.2,1,12.7208,15.4943,0,0.5323,0,False,,,>= 400 km
+Riz,Covè,Malanville (CBM),528.4,1,14.6463,15.4943,0,0.2617,0,False,,,>= 400 km
+Riz,Covè,Natitingou,358.4,1,6.0538,15.4943,0,0.8168,0,False,,,250-400 km
+Riz,Covè,Nikki,317.2,1,21.5726,15.4943,1,0.4577,0,False,,,250-400 km
+Riz,Covè,Ouando,84.7,1,27.0795,15.4943,1,0.3267,0,False,,,< 100 km
+Riz,Covè,Ouesse,141.5,1,3.9061,15.4943,0,0.9141,0,False,,,100-250 km
+Riz,Covè,Ouègbo,50.3,1,5.5373,15.4943,0,0.6924,0,False,,,< 100 km
+Riz,Covè,Parakou,238.7,1,10.2978,15.4943,0,0.1027,0,False,,,100-250 km
+Riz,Covè,Savalou,88.9,1,6.4576,15.4943,0,0.892,0,False,,,< 100 km
+Riz,Covè,Sèdjè-Dénou,55.8,1,10.8991,15.4943,0,0.6277,0,False,,,< 100 km
+Riz,Covè,Sékou,66.9,1,21.5202,15.4943,1,0.0018,1,True,0.5322,1.0989,< 100 km
+Riz,Covè,Tanguiéta,395.9,1,14.3072,15.4943,0,0.7915,0,False,,,250-400 km
+Riz,Covè,Tatonnoukon,37.6,1,14.9772,15.4943,0,0.0448,1,False,,,< 100 km
+Riz,Covè,Tchaourou,187.9,1,4.6499,15.4943,0,0.9841,0,False,,,100-250 km
+Riz,Covè,Yoko,64.1,1,11.3769,15.4943,0,0.3475,0,False,,,< 100 km
+Riz,Covè,Zogbodomey,20.4,1,24.1339,15.4943,1,0.0014,1,True,0.6065,1.3859,< 100 km
+Riz,Covè,Zè,60.1,1,10.0536,15.4943,0,0.5101,0,False,,,< 100 km
+Riz,Dantokpa,Dassa-Zoumè,158.8,1,7.4753,15.4943,0,0.8671,0,False,,,100-250 km
+Riz,Dantokpa,Djougou,380.7,1,8.534,15.4943,0,0.6716,0,False,,,250-400 km
+Riz,Dantokpa,Dogbo,85.3,1,6.6687,15.4943,0,0.9124,0,False,,,< 100 km
+Riz,Dantokpa,Hozin,28.8,1,5.3957,15.4943,0,0.9677,0,False,,,< 100 km
+Riz,Dantokpa,Karimama,639.1,1,11.1462,15.4943,0,0.3096,0,False,,,>= 400 km
+Riz,Dantokpa,Klouékanmè,98.7,1,8.2453,15.4943,0,0.9714,0,False,,,< 100 km
+Riz,Dantokpa,Kpedekpo,95.9,1,7.4152,15.4943,0,0.7361,0,False,,,< 100 km
+Riz,Dantokpa,Kérou,497.2,1,9.0758,15.4943,0,0.7611,0,False,,,>= 400 km
+Riz,Dantokpa,Malanville (CBM),619.3,1,7.1561,15.4943,0,0.948,0,False,,,>= 400 km
+Riz,Dantokpa,Natitingou,452.0,1,73.486,15.4943,1,0.0009,1,True,0.3072,0.5873,>= 400 km
+Riz,Dantokpa,Nikki,406.1,1,9.7043,15.4943,0,0.9891,0,False,,,>= 400 km
+Riz,Dantokpa,Ouando,22.8,1,9.4925,15.4943,0,0.9775,0,False,,,< 100 km
+Riz,Dantokpa,Ouesse,235.7,1,5.7049,15.4943,0,0.8958,0,False,,,100-250 km
+Riz,Dantokpa,Ouègbo,55.8,1,4.8226,15.4943,0,0.5728,0,False,,,< 100 km
+Riz,Dantokpa,Parakou,332.0,1,6.8446,15.4943,0,0.9805,0,False,,,250-400 km
+Riz,Dantokpa,Savalou,180.7,1,8.2793,15.4943,0,0.0953,0,False,,,100-250 km
+Riz,Dantokpa,Sèdjè-Dénou,39.3,1,7.8369,15.4943,0,0.8997,0,False,,,< 100 km
+Riz,Dantokpa,Sékou,37.1,1,7.7002,15.4943,0,0.9561,0,False,,,< 100 km
+Riz,Dantokpa,Tanguiéta,489.5,1,8.1492,15.4943,0,0.3398,0,False,,,>= 400 km
+Riz,Dantokpa,Tatonnoukon,68.5,1,9.1814,15.4943,0,0.8885,0,False,,,< 100 km
+Riz,Dantokpa,Tchaourou,280.8,1,9.0227,15.4943,0,0.0951,0,False,,,250-400 km
+Riz,Dantokpa,Yoko,42.7,1,6.5568,15.4943,0,0.9317,0,False,,,< 100 km
+Riz,Dantokpa,Zogbodomey,79.3,1,11.3289,15.4943,0,0.8789,0,False,,,< 100 km
+Riz,Dantokpa,Zè,36.5,1,9.4419,15.4943,0,0.9516,0,False,,,< 100 km
+Riz,Dassa-Zoumè,Djougou,222.4,1,10.3232,15.4943,0,0.7706,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Dogbo,118.0,1,13.9364,15.4943,0,0.8977,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Hozin,136.8,1,17.0011,15.4943,1,0.1129,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Karimama,488.9,1,13.2633,15.4943,0,0.2623,0,False,,,>= 400 km
+Riz,Dassa-Zoumè,Klouékanmè,86.5,1,11.5799,15.4943,0,0.0266,1,False,,,< 100 km
+Riz,Dassa-Zoumè,Kpedekpo,69.5,1,10.7514,15.4943,0,0.4315,0,False,,,< 100 km
+Riz,Dassa-Zoumè,Kérou,339.3,1,8.2222,15.4943,0,0.6211,0,False,,,250-400 km
+Riz,Dassa-Zoumè,Malanville (CBM),471.7,1,15.8337,15.4943,1,0.214,0,False,,,>= 400 km
+Riz,Dassa-Zoumè,Natitingou,294.3,1,7.5157,15.4943,0,0.923,0,False,,,250-400 km
+Riz,Dassa-Zoumè,Nikki,264.6,1,18.9817,15.4943,1,0.0393,1,True,0.6135,1.4189,250-400 km
+Riz,Dassa-Zoumè,Ouando,148.7,1,18.1735,15.4943,1,0.2352,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Ouesse,82.6,1,11.0118,15.4943,0,0.7271,0,False,,,< 100 km
+Riz,Dassa-Zoumè,Ouègbo,109.0,1,11.0869,15.4943,0,0.6819,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Parakou,180.3,1,11.6248,15.4943,0,0.2904,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Savalou,30.3,1,7.7744,15.4943,0,0.9454,0,False,,,< 100 km
+Riz,Dassa-Zoumè,Sèdjè-Dénou,119.5,1,10.6801,15.4943,0,0.6569,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Sékou,127.9,1,19.1757,15.4943,1,0.0079,1,True,0.6074,1.3902,100-250 km
+Riz,Dassa-Zoumè,Tanguiéta,331.9,1,11.1686,15.4943,0,0.6748,0,False,,,250-400 km
+Riz,Dassa-Zoumè,Tatonnoukon,98.9,1,15.6866,15.4943,1,0.0633,0,False,,,< 100 km
+Riz,Dassa-Zoumè,Tchaourou,131.0,1,6.6772,15.4943,0,0.9823,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Yoko,127.3,1,10.253,15.4943,0,0.3712,0,False,,,100-250 km
+Riz,Dassa-Zoumè,Zogbodomey,80.3,1,27.6735,15.4943,1,0.1155,0,False,,,< 100 km
+Riz,Dassa-Zoumè,Zè,123.0,1,11.1252,15.4943,0,0.262,0,False,,,100-250 km
+Riz,Djougou,Dogbo,323.8,1,2.5169,15.4943,0,0.9839,0,False,,,250-400 km
+Riz,Djougou,Hozin,359.1,1,6.2018,15.4943,0,0.6216,0,False,,,250-400 km
+Riz,Djougou,Karimama,309.9,1,15.9615,15.4943,1,0.0333,1,True,0.6771,1.7776,250-400 km
+Riz,Djougou,Klouékanmè,294.5,1,3.8227,15.4943,0,0.9152,0,False,,,250-400 km
+Riz,Djougou,Kpedekpo,290.5,1,11.7421,15.4943,0,0.0426,1,False,,,250-400 km
+Riz,Djougou,Kérou,133.5,1,10.8056,15.4943,0,0.0564,0,False,,,100-250 km
+Riz,Djougou,Malanville (CBM),303.4,1,17.9178,15.4943,1,0.101,0,False,,,250-400 km
+Riz,Djougou,Natitingou,72.9,1,12.1125,15.4943,0,0.4012,0,False,,,< 100 km
+Riz,Djougou,Nikki,170.7,1,14.3458,15.4943,0,0.4775,0,False,,,100-250 km
+Riz,Djougou,Ouando,371.0,1,10.0659,15.4943,0,0.5092,0,False,,,250-400 km
+Riz,Djougou,Ouesse,158.7,1,3.5251,15.4943,0,0.8876,0,False,,,100-250 km
+Riz,Djougou,Ouègbo,328.2,1,8.42,15.4943,0,0.1966,0,False,,,250-400 km
+Riz,Djougou,Parakou,110.6,1,11.0215,15.4943,0,0.1136,0,False,,,100-250 km
+Riz,Djougou,Savalou,200.7,1,8.1772,15.4943,0,0.3896,0,False,,,100-250 km
+Riz,Djougou,Sèdjè-Dénou,341.5,1,10.6639,15.4943,0,0.6974,0,False,,,250-400 km
+Riz,Djougou,Sékou,347.8,1,13.3251,15.4943,0,0.0625,0,False,,,250-400 km
+Riz,Djougou,Tanguiéta,110.3,1,10.9843,15.4943,0,0.7188,0,False,,,100-250 km
+Riz,Djougou,Tatonnoukon,320.4,1,18.9042,15.4943,1,0.0105,1,True,0.5472,1.1497,250-400 km
+Riz,Djougou,Tchaourou,136.9,1,5.0371,15.4943,0,0.9458,0,False,,,100-250 km
+Riz,Djougou,Yoko,349.3,1,9.6354,15.4943,0,0.6005,0,False,,,250-400 km
+Riz,Djougou,Zogbodomey,301.5,1,12.6273,15.4943,0,0.0538,0,False,,,250-400 km
+Riz,Djougou,Zè,344.4,1,6.9798,15.4943,0,0.9687,0,False,,,250-400 km
+Riz,Dogbo,Hozin,86.8,1,8.1018,15.4943,0,0.9819,0,False,,,< 100 km
+Riz,Dogbo,Karimama,605.5,1,6.7124,15.4943,0,0.9405,0,False,,,>= 400 km
+Riz,Dogbo,Klouékanmè,31.6,1,12.4106,15.4943,0,0.7968,0,False,,,< 100 km
+Riz,Dogbo,Kpedekpo,91.8,1,4.7482,15.4943,0,0.9328,0,False,,,< 100 km
+Riz,Dogbo,Kérou,449.5,1,8.6824,15.4943,0,0.9392,0,False,,,>= 400 km
+Riz,Dogbo,Malanville (CBM),589.1,1,3.8664,15.4943,0,0.9398,0,False,,,>= 400 km
+Riz,Dogbo,Natitingou,391.8,1,4.1458,15.4943,0,0.9443,0,False,,,250-400 km
+Riz,Dogbo,Nikki,382.5,1,16.3359,15.4943,1,0.6819,0,False,,,250-400 km
+Riz,Dogbo,Ouando,94.4,1,7.4293,15.4943,0,0.6083,0,False,,,< 100 km
+Riz,Dogbo,Ouesse,200.3,1,12.1646,15.4943,0,0.0141,1,False,,,100-250 km
+Riz,Dogbo,Ouègbo,42.0,1,4.2713,15.4943,0,0.9365,0,False,,,< 100 km
+Riz,Dogbo,Parakou,297.6,1,7.2742,15.4943,0,0.9568,0,False,,,250-400 km
+Riz,Dogbo,Savalou,127.2,1,4.5657,15.4943,0,0.9195,0,False,,,100-250 km
+Riz,Dogbo,Sèdjè-Dénou,65.8,1,7.5012,15.4943,0,0.8117,0,False,,,< 100 km
+Riz,Dogbo,Sékou,51.1,1,9.7806,15.4943,0,0.5421,0,False,,,< 100 km
+Riz,Dogbo,Tanguiéta,428.6,1,22.077,15.4943,1,0.9491,0,False,,,>= 400 km
+Riz,Dogbo,Tatonnoukon,88.2,1,10.0874,15.4943,0,0.913,0,False,,,< 100 km
+Riz,Dogbo,Tchaourou,248.9,1,5.1522,15.4943,0,0.9458,0,False,,,100-250 km
+Riz,Dogbo,Yoko,91.1,1,5.2234,15.4943,0,0.9302,0,False,,,< 100 km
+Riz,Dogbo,Zogbodomey,58.4,1,5.4066,15.4943,0,0.8815,0,False,,,< 100 km
+Riz,Dogbo,Zè,60.0,1,5.8665,15.4943,0,0.8291,0,False,,,< 100 km
+Riz,Hozin,Karimama,612.1,1,7.9489,15.4943,0,0.5027,0,False,,,>= 400 km
+Riz,Hozin,Klouékanmè,90.6,1,14.5387,15.4943,0,0.524,0,False,,,< 100 km
+Riz,Hozin,Kpedekpo,70.3,1,7.008,15.4943,0,0.5378,0,False,,,< 100 km
+Riz,Hozin,Kérou,472.8,1,9.0266,15.4943,0,0.711,0,False,,,>= 400 km
+Riz,Hozin,Malanville (CBM),591.9,1,10.0746,15.4943,0,0.466,0,False,,,>= 400 km
+Riz,Hozin,Natitingou,431.1,1,6.7506,15.4943,0,0.921,0,False,,,>= 400 km
+Riz,Hozin,Nikki,378.4,1,18.3813,15.4943,1,0.0458,1,True,0.5865,1.2989,250-400 km
+Riz,Hozin,Ouando,12.0,1,22.1562,15.4943,1,0.0006,1,True,0.5376,1.117,< 100 km
+Riz,Hozin,Ouesse,210.6,1,7.9281,15.4943,0,0.4301,0,False,,,100-250 km
+Riz,Hozin,Ouègbo,47.5,1,4.7374,15.4943,0,0.7984,0,False,,,< 100 km
+Riz,Hozin,Parakou,305.9,1,7.7154,15.4943,0,0.4441,0,False,,,250-400 km
+Riz,Hozin,Savalou,161.1,1,3.9188,15.4943,0,0.8979,0,False,,,100-250 km
+Riz,Hozin,Sèdjè-Dénou,23.0,1,9.6922,15.4943,0,0.6057,0,False,,,< 100 km
+Riz,Hozin,Sékou,36.6,1,16.1672,15.4943,1,0.0062,1,True,0.6386,1.5453,< 100 km
+Riz,Hozin,Tanguiéta,468.6,1,14.0355,15.4943,0,0.8283,0,False,,,>= 400 km
+Riz,Hozin,Tatonnoukon,41.2,1,12.0083,15.4943,0,0.1622,0,False,,,< 100 km
+Riz,Hozin,Tchaourou,254.7,1,4.9019,15.4943,0,0.9845,0,False,,,250-400 km
+Riz,Hozin,Yoko,13.9,1,8.0412,15.4943,0,0.3929,0,False,,,< 100 km
+Riz,Hozin,Zogbodomey,60.9,1,15.8094,15.4943,1,0.0039,1,True,0.6103,1.4039,< 100 km
+Riz,Hozin,Zè,26.9,1,9.3289,15.4943,0,0.1315,0,False,,,< 100 km
+Riz,Karimama,Klouékanmè,573.9,1,8.1626,15.4943,0,0.9436,0,False,,,>= 400 km
+Riz,Karimama,Kpedekpo,543.3,1,18.5407,15.4943,1,0.0308,1,True,0.637,1.537,>= 400 km
+Riz,Karimama,Kérou,180.6,1,13.0715,15.4943,0,0.1723,0,False,,,100-250 km
+Riz,Karimama,Malanville (CBM),31.9,1,12.2407,15.4943,0,0.4594,0,False,,,< 100 km
+Riz,Karimama,Natitingou,278.0,1,12.9965,15.4943,0,0.3531,0,False,,,250-400 km
+Riz,Karimama,Nikki,236.9,1,14.0298,15.4943,0,0.161,0,False,,,100-250 km
+Riz,Karimama,Ouando,622.7,1,10.5843,15.4943,0,0.5345,0,False,,,>= 400 km
+Riz,Karimama,Ouesse,406.7,1,6.571,15.4943,0,0.6176,0,False,,,>= 400 km
+Riz,Karimama,Ouègbo,596.4,1,16.7319,15.4943,1,0.2026,0,False,,,>= 400 km
+Riz,Karimama,Parakou,308.8,1,14.2385,15.4943,0,0.1019,0,False,,,250-400 km
+Riz,Karimama,Savalou,479.0,1,12.3641,15.4943,0,0.5803,0,False,,,>= 400 km
+Riz,Karimama,Sèdjè-Dénou,601.3,1,14.6176,15.4943,0,0.845,0,False,,,>= 400 km
+Riz,Karimama,Sékou,614.0,1,14.9047,15.4943,0,0.109,0,False,,,>= 400 km
+Riz,Karimama,Tanguiéta,263.4,1,10.3613,15.4943,0,0.5815,0,False,,,250-400 km
+Riz,Karimama,Tatonnoukon,571.0,1,14.6262,15.4943,0,0.096,0,False,,,>= 400 km
+Riz,Karimama,Tchaourou,359.2,1,12.7746,15.4943,0,0.8446,0,False,,,250-400 km
+Riz,Karimama,Yoko,599.3,1,15.1489,15.4943,0,0.9291,0,False,,,>= 400 km
+Riz,Karimama,Zogbodomey,566.3,1,10.2807,15.4943,0,0.3821,0,False,,,>= 400 km
+Riz,Karimama,Zè,606.7,1,8.2849,15.4943,0,0.6355,0,False,,,>= 400 km
+Riz,Klouékanmè,Kpedekpo,70.7,1,9.3723,15.4943,0,0.8338,0,False,,,< 100 km
+Riz,Klouékanmè,Kérou,418.9,1,8.0309,15.4943,0,0.9736,0,False,,,>= 400 km
+Riz,Klouékanmè,Malanville (CBM),557.4,1,6.2475,15.4943,0,0.8215,0,False,,,>= 400 km
+Riz,Klouékanmè,Natitingou,363.3,1,5.2976,15.4943,0,0.9543,0,False,,,250-400 km
+Riz,Klouékanmè,Nikki,351.0,1,18.4953,15.4943,1,0.4541,0,False,,,250-400 km
+Riz,Klouékanmè,Ouando,100.8,1,15.6122,15.4943,1,0.0009,1,True,0.5803,1.2738,100-250 km
+Riz,Klouékanmè,Ouesse,168.7,1,8.4939,15.4943,0,0.4285,0,False,,,100-250 km
+Riz,Klouékanmè,Ouègbo,43.9,1,7.2641,15.4943,0,0.889,0,False,,,< 100 km
+Riz,Klouékanmè,Parakou,265.9,1,12.1775,15.4943,0,0.8756,0,False,,,250-400 km
+Riz,Klouékanmè,Savalou,96.1,1,3.3201,15.4943,0,0.9651,0,False,,,< 100 km
+Riz,Klouékanmè,Sèdjè-Dénou,67.5,1,8.6897,15.4943,0,0.6759,0,False,,,< 100 km
+Riz,Klouékanmè,Sékou,61.7,1,16.2965,15.4943,1,0.702,0,False,,,< 100 km
+Riz,Klouékanmè,Tanguiéta,400.4,1,11.6142,15.4943,0,0.8111,0,False,,,>= 400 km
+Riz,Klouékanmè,Tatonnoukon,77.0,1,11.2671,15.4943,0,0.6297,0,False,,,< 100 km
+Riz,Klouékanmè,Tchaourou,217.4,1,5.2594,15.4943,0,0.9772,0,False,,,100-250 km
+Riz,Klouékanmè,Yoko,90.0,1,8.9386,15.4943,0,0.5199,0,False,,,< 100 km
+Riz,Klouékanmè,Zogbodomey,40.8,1,11.5823,15.4943,0,0.7564,0,False,,,< 100 km
+Riz,Klouékanmè,Zè,65.1,1,7.7398,15.4943,0,0.7204,0,False,,,< 100 km
+Riz,Kpedekpo,Kérou,402.6,1,8.8018,15.4943,0,0.5156,0,False,,,>= 400 km
+Riz,Kpedekpo,Malanville (CBM),523.8,1,15.4738,15.4943,0,0.2681,0,False,,,>= 400 km
+Riz,Kpedekpo,Natitingou,362.9,1,5.5396,15.4943,0,0.7966,0,False,,,250-400 km
+Riz,Kpedekpo,Nikki,311.3,1,14.617,15.4943,0,0.5182,0,False,,,250-400 km
+Riz,Kpedekpo,Ouando,81.8,1,12.1905,15.4943,0,0.519,0,False,,,< 100 km
+Riz,Kpedekpo,Ouesse,140.4,1,5.9251,15.4943,0,0.7436,0,False,,,100-250 km
+Riz,Kpedekpo,Ouègbo,60.1,1,16.7439,15.4943,1,0.123,0,False,,,< 100 km
+Riz,Kpedekpo,Parakou,236.0,1,15.6147,15.4943,1,0.0244,1,True,0.7264,2.1689,100-250 km
+Riz,Kpedekpo,Savalou,97.3,1,10.4751,15.4943,0,0.5631,0,False,,,< 100 km
+Riz,Kpedekpo,Sèdjè-Dénou,58.2,1,14.0644,15.4943,0,0.8149,0,False,,,< 100 km
+Riz,Kpedekpo,Sékou,73.5,1,14.5094,15.4943,0,0.099,0,False,,,< 100 km
+Riz,Kpedekpo,Tanguiéta,400.4,1,9.9481,15.4943,0,0.7339,0,False,,,>= 400 km
+Riz,Kpedekpo,Tatonnoukon,29.9,1,18.367,15.4943,1,0.0049,1,True,0.5438,1.138,< 100 km
+Riz,Kpedekpo,Tchaourou,184.9,1,8.3531,15.4943,0,0.9362,0,False,,,100-250 km
+Riz,Kpedekpo,Yoko,59.1,1,17.9813,15.4943,1,0.1894,0,False,,,< 100 km
+Riz,Kpedekpo,Zogbodomey,33.4,1,7.6981,15.4943,0,0.7699,0,False,,,< 100 km
+Riz,Kpedekpo,Zè,64.3,1,6.3355,15.4943,0,0.7292,0,False,,,< 100 km
+Riz,Kérou,Malanville (CBM),179.7,1,14.5057,15.4943,0,0.8609,0,False,,,100-250 km
+Riz,Kérou,Natitingou,99.2,1,13.5684,15.4943,0,0.065,0,False,,,< 100 km
+Riz,Kérou,Nikki,155.8,1,12.2514,15.4943,0,0.7609,0,False,,,100-250 km
+Riz,Kérou,Ouando,484.4,1,10.2465,15.4943,0,0.8781,0,False,,,>= 400 km
+Riz,Kérou,Ouesse,262.4,1,8.5899,15.4943,0,0.8963,0,False,,,250-400 km
+Riz,Kérou,Ouègbo,448.2,1,5.0782,15.4943,0,0.7081,0,False,,,>= 400 km
+Riz,Kérou,Parakou,173.4,1,9.5242,15.4943,0,0.5995,0,False,,,100-250 km
+Riz,Kérou,Savalou,322.8,1,8.7756,15.4943,0,0.1004,0,False,,,250-400 km
+Riz,Kérou,Sèdjè-Dénou,458.0,1,11.9596,15.4943,0,0.8566,0,False,,,>= 400 km
+Riz,Kérou,Sékou,467.2,1,13.3719,15.4943,0,0.475,0,False,,,>= 400 km
+Riz,Kérou,Tanguiéta,94.7,1,13.9538,15.4943,0,0.6855,0,False,,,< 100 km
+Riz,Kérou,Tatonnoukon,432.2,1,9.6008,15.4943,0,0.5285,0,False,,,>= 400 km
+Riz,Kérou,Tchaourou,222.3,1,7.0372,15.4943,0,0.9225,0,False,,,100-250 km
+Riz,Kérou,Yoko,461.4,1,8.0237,15.4943,0,0.8818,0,False,,,>= 400 km
+Riz,Kérou,Zogbodomey,419.5,1,14.1036,15.4943,0,0.663,0,False,,,>= 400 km
+Riz,Kérou,Zè,462.0,1,10.3803,15.4943,0,0.9448,0,False,,,>= 400 km
+Riz,Malanville (CBM),Natitingou,278.8,1,10.2157,15.4943,0,0.8892,0,False,,,250-400 km
+Riz,Malanville (CBM),Nikki,214.3,1,20.7366,15.4943,1,0.0869,0,False,,,100-250 km
+Riz,Malanville (CBM),Ouando,602.3,1,14.8706,15.4943,0,0.283,0,False,,,>= 400 km
+Riz,Malanville (CBM),Ouesse,389.2,1,4.5525,15.4943,0,0.6677,0,False,,,250-400 km
+Riz,Malanville (CBM),Ouègbo,578.1,1,8.5409,15.4943,0,0.5037,0,False,,,>= 400 km
+Riz,Malanville (CBM),Parakou,291.5,1,18.2525,15.4943,1,0.5505,0,False,,,250-400 km
+Riz,Malanville (CBM),Savalou,463.5,1,5.7459,15.4943,0,0.827,0,False,,,>= 400 km
+Riz,Malanville (CBM),Sèdjè-Dénou,582.0,1,13.8196,15.4943,0,0.0282,1,False,,,>= 400 km
+Riz,Malanville (CBM),Sékou,595.3,1,22.5907,15.4943,1,0.0259,1,True,0.5963,1.3408,>= 400 km
+Riz,Malanville (CBM),Tanguiéta,268.3,1,11.7894,15.4943,0,0.823,0,False,,,250-400 km
+Riz,Malanville (CBM),Tatonnoukon,551.0,1,18.5584,15.4943,1,0.3758,0,False,,,>= 400 km
+Riz,Malanville (CBM),Tchaourou,341.1,1,6.7289,15.4943,0,0.9861,0,False,,,250-400 km
+Riz,Malanville (CBM),Yoko,578.9,1,13.6674,15.4943,0,0.1278,0,False,,,>= 400 km
+Riz,Malanville (CBM),Zogbodomey,547.9,1,15.303,15.4943,0,0.0393,1,False,,,>= 400 km
+Riz,Malanville (CBM),Zè,587.6,1,10.9316,15.4943,0,0.1259,0,False,,,>= 400 km
+Riz,Natitingou,Nikki,204.3,1,9.5211,15.4943,0,0.9032,0,False,,,100-250 km
+Riz,Natitingou,Ouando,443.0,1,13.9427,15.4943,0,0.8471,0,False,,,>= 400 km
+Riz,Natitingou,Ouesse,231.3,1,3.5089,15.4943,0,0.8746,0,False,,,100-250 km
+Riz,Natitingou,Ouègbo,398.8,1,5.977,15.4943,0,0.6007,0,False,,,250-400 km
+Riz,Natitingou,Parakou,171.2,1,5.0236,15.4943,0,0.8822,0,False,,,100-250 km
+Riz,Natitingou,Savalou,271.4,1,9.78,15.4943,0,0.1689,0,False,,,250-400 km
+Riz,Natitingou,Sèdjè-Dénou,413.0,1,7.2477,15.4943,0,0.9413,0,False,,,>= 400 km
+Riz,Natitingou,Sékou,418.4,1,8.4828,15.4943,0,0.8064,0,False,,,>= 400 km
+Riz,Natitingou,Tanguiéta,37.6,1,7.9877,15.4943,0,0.4525,0,False,,,< 100 km
+Riz,Natitingou,Tatonnoukon,392.7,1,8.3572,15.4943,0,0.5431,0,False,,,250-400 km
+Riz,Natitingou,Tchaourou,206.1,1,8.0964,15.4943,0,0.4501,0,False,,,100-250 km
+Riz,Natitingou,Yoko,421.5,1,6.2815,15.4943,0,0.8885,0,False,,,>= 400 km
+Riz,Natitingou,Zogbodomey,372.7,1,8.3006,15.4943,0,0.9372,0,False,,,250-400 km
+Riz,Natitingou,Zè,415.6,1,5.292,15.4943,0,0.9457,0,False,,,>= 400 km
+Riz,Nikki,Ouando,388.5,1,19.4497,15.4943,1,0.4949,0,False,,,250-400 km
+Riz,Nikki,Ouesse,183.1,1,19.3648,15.4943,1,0.7601,0,False,,,100-250 km
+Riz,Nikki,Ouègbo,367.4,1,15.0231,15.4943,0,0.8435,0,False,,,250-400 km
+Riz,Nikki,Parakou,92.9,1,19.1056,15.4943,1,0.6965,0,False,,,< 100 km
+Riz,Nikki,Savalou,261.7,1,11.3896,15.4943,0,0.9168,0,False,,,250-400 km
+Riz,Nikki,Sèdjè-Dénou,369.5,1,23.3618,15.4943,1,0.6437,0,False,,,250-400 km
+Riz,Nikki,Sékou,383.8,1,24.3816,15.4943,1,0.0003,1,True,0.4317,0.8251,250-400 km
+Riz,Nikki,Tanguiéta,225.3,1,14.632,15.4943,0,0.8442,0,False,,,100-250 km
+Riz,Nikki,Tatonnoukon,337.7,1,21.7147,15.4943,1,0.0019,1,True,0.5094,1.0278,250-400 km
+Riz,Nikki,Tchaourou,134.6,1,9.7227,15.4943,0,0.9869,0,False,,,100-250 km
+Riz,Nikki,Yoko,365.2,1,19.1445,15.4943,1,0.4261,0,False,,,250-400 km
+Riz,Nikki,Zogbodomey,337.2,1,20.624,15.4943,1,0.2481,0,False,,,250-400 km
+Riz,Nikki,Zè,375.5,1,20.2009,15.4943,1,0.5156,0,False,,,250-400 km
+Riz,Ouando,Ouesse,222.1,1,6.8008,15.4943,0,0.5533,0,False,,,100-250 km
+Riz,Ouando,Ouègbo,57.1,1,6.3697,15.4943,0,0.7745,0,False,,,< 100 km
+Riz,Ouando,Parakou,316.9,1,14.8323,15.4943,0,0.5837,0,False,,,250-400 km
+Riz,Ouando,Savalou,173.1,1,5.7808,15.4943,0,0.9089,0,False,,,100-250 km
+Riz,Ouando,Sèdjè-Dénou,33.7,1,12.8731,15.4943,0,0.2382,0,False,,,< 100 km
+Riz,Ouando,Sékou,43.4,1,19.6381,15.4943,1,0.0176,1,True,0.6127,1.415,< 100 km
+Riz,Ouando,Tanguiéta,480.6,1,9.5681,15.4943,0,0.8259,0,False,,,>= 400 km
+Riz,Ouando,Tatonnoukon,52.3,1,14.0241,15.4943,0,0.1818,0,False,,,< 100 km
+Riz,Ouando,Tchaourou,265.8,1,5.2437,15.4943,0,0.9832,0,False,,,250-400 km
+Riz,Ouando,Yoko,23.5,1,10.4582,15.4943,0,0.2855,0,False,,,< 100 km
+Riz,Ouando,Zogbodomey,72.7,1,23.5618,15.4943,1,0.0084,1,True,0.5601,1.196,< 100 km
+Riz,Ouando,Zè,35.9,1,11.7035,15.4943,0,0.2414,0,False,,,< 100 km
+Riz,Ouesse,Ouègbo,189.9,1,5.1708,15.4943,0,0.8142,0,False,,,100-250 km
+Riz,Ouesse,Parakou,97.9,1,12.3884,15.4943,0,0.862,0,False,,,< 100 km
+Riz,Ouesse,Savalou,79.6,1,5.1771,15.4943,0,0.8359,0,False,,,< 100 km
+Riz,Ouesse,Sèdjè-Dénou,196.9,1,8.1178,15.4943,0,0.7665,0,False,,,100-250 km
+Riz,Ouesse,Sékou,208.0,1,12.7366,15.4943,0,0.4243,0,False,,,100-250 km
+Riz,Ouesse,Tanguiéta,268.3,1,14.2585,15.4943,0,0.718,0,False,,,250-400 km
+Riz,Ouesse,Tatonnoukon,169.8,1,9.9892,15.4943,0,0.8592,0,False,,,100-250 km
+Riz,Ouesse,Tchaourou,48.7,1,5.2825,15.4943,0,0.8973,0,False,,,< 100 km
+Riz,Ouesse,Yoko,199.0,1,5.8617,15.4943,0,0.8163,0,False,,,100-250 km
+Riz,Ouesse,Zogbodomey,160.1,1,5.574,15.4943,0,0.8463,0,False,,,100-250 km
+Riz,Ouesse,Zè,201.6,1,10.8221,15.4943,0,0.6662,0,False,,,100-250 km
+Riz,Ouègbo,Parakou,287.7,1,11.3934,15.4943,0,0.2836,0,False,,,250-400 km
+Riz,Ouègbo,Savalou,127.6,1,6.924,15.4943,0,0.5392,0,False,,,100-250 km
+Riz,Ouègbo,Sèdjè-Dénou,24.8,1,11.2814,15.4943,0,0.5678,0,False,,,< 100 km
+Riz,Ouègbo,Sékou,19.7,1,12.2134,15.4943,0,0.5125,0,False,,,< 100 km
+Riz,Ouègbo,Tanguiéta,436.1,1,9.6459,15.4943,0,0.6476,0,False,,,>= 400 km
+Riz,Ouègbo,Tatonnoukon,48.0,1,12.9526,15.4943,0,0.0335,1,False,,,< 100 km
+Riz,Ouègbo,Tchaourou,237.2,1,9.1097,15.4943,0,0.8191,0,False,,,100-250 km
+Riz,Ouègbo,Yoko,49.6,1,20.2352,15.4943,1,0.6802,0,False,,,< 100 km
+Riz,Ouègbo,Zogbodomey,30.2,1,7.1335,15.4943,0,0.6663,0,False,,,< 100 km
+Riz,Ouègbo,Zè,21.3,1,4.6742,15.4943,0,0.7934,0,False,,,< 100 km
+Riz,Parakou,Savalou,172.9,1,11.798,15.4943,0,0.7595,0,False,,,100-250 km
+Riz,Parakou,Sèdjè-Dénou,293.5,1,13.7698,15.4943,0,0.8678,0,False,,,250-400 km
+Riz,Parakou,Sékou,305.5,1,18.2647,15.4943,1,0.025,1,True,0.5996,1.3551,250-400 km
+Riz,Parakou,Tanguiéta,203.7,1,19.5689,15.4943,1,0.7467,0,False,,,100-250 km
+Riz,Parakou,Tatonnoukon,264.7,1,17.7231,15.4943,1,0.0021,1,True,0.5211,1.0633,250-400 km
+Riz,Parakou,Tchaourou,51.2,1,10.1709,15.4943,0,0.9772,0,False,,,< 100 km
+Riz,Parakou,Yoko,293.6,1,16.0527,15.4943,1,0.5441,0,False,,,250-400 km
+Riz,Parakou,Zogbodomey,257.7,1,16.8362,15.4943,1,0.4191,0,False,,,250-400 km
+Riz,Parakou,Zè,298.6,1,7.4772,15.4943,0,0.411,0,False,,,250-400 km
+Riz,Savalou,Sèdjè-Dénou,141.9,1,9.3077,15.4943,0,0.9433,0,False,,,100-250 km
+Riz,Savalou,Sékou,147.2,1,9.1064,15.4943,0,0.7184,0,False,,,100-250 km
+Riz,Savalou,Tanguiéta,308.8,1,6.5361,15.4943,0,0.4604,0,False,,,250-400 km
+Riz,Savalou,Tatonnoukon,125.6,1,12.2168,15.4943,0,0.8824,0,False,,,100-250 km
+Riz,Savalou,Tchaourou,127.3,1,13.5312,15.4943,0,0.455,0,False,,,100-250 km
+Riz,Savalou,Yoko,152.9,1,5.303,15.4943,0,0.8806,0,False,,,100-250 km
+Riz,Savalou,Zogbodomey,101.5,1,7.2291,15.4943,0,0.8287,0,False,,,100-250 km
+Riz,Savalou,Zè,144.3,1,7.3037,15.4943,0,0.9559,0,False,,,100-250 km
+Riz,Sèdjè-Dénou,Sékou,20.3,1,21.9416,15.4943,1,0.0016,1,True,0.544,1.1385,< 100 km
+Riz,Sèdjè-Dénou,Tanguiéta,450.5,1,7.9102,15.4943,0,0.8254,0,False,,,>= 400 km
+Riz,Sèdjè-Dénou,Tatonnoukon,34.8,1,18.3258,15.4943,1,0.0087,1,True,0.6408,1.5577,< 100 km
+Riz,Sèdjè-Dénou,Tchaourou,242.5,1,6.5297,15.4943,0,0.9834,0,False,,,100-250 km
+Riz,Sèdjè-Dénou,Yoko,25.4,1,18.0131,15.4943,1,0.421,0,False,,,< 100 km
+Riz,Sèdjè-Dénou,Zogbodomey,40.4,1,12.0962,15.4943,0,0.1586,0,False,,,< 100 km
+Riz,Sèdjè-Dénou,Zè,8.0,1,32.7601,15.4943,1,0.1666,0,False,,,< 100 km
+Riz,Sékou,Tanguiéta,455.8,1,15.6584,15.4943,1,0.8398,0,False,,,>= 400 km
+Riz,Sékou,Tatonnoukon,54.1,1,18.9647,15.4943,1,0.0015,1,True,0.5905,1.3157,< 100 km
+Riz,Sékou,Tchaourou,254.8,1,9.4403,15.4943,0,0.9761,0,False,,,250-400 km
+Riz,Sékou,Yoko,44.0,1,13.1695,15.4943,0,0.2001,0,False,,,< 100 km
+Riz,Sékou,Zogbodomey,47.9,1,24.9125,15.4943,1,0.0046,1,True,0.4981,0.9944,< 100 km
+Riz,Sékou,Zè,12.4,1,18.3131,15.4943,1,0.012,1,True,0.6033,1.3719,< 100 km
+Riz,Tanguiéta,Tatonnoukon,430.3,1,10.3686,15.4943,0,0.69,0,False,,,>= 400 km
+Riz,Tanguiéta,Tchaourou,241.3,1,9.0747,15.4943,0,0.7318,0,False,,,100-250 km
+Riz,Tanguiéta,Yoko,459.0,1,8.847,15.4943,0,0.8274,0,False,,,>= 400 km
+Riz,Tanguiéta,Zogbodomey,410.2,1,11.8733,15.4943,0,0.8322,0,False,,,>= 400 km
+Riz,Tanguiéta,Zè,453.1,1,10.6472,15.4943,0,0.8333,0,False,,,>= 400 km
+Riz,Tatonnoukon,Tchaourou,213.5,1,6.8123,15.4943,0,0.9769,0,False,,,100-250 km
+Riz,Tatonnoukon,Yoko,29.2,1,16.9867,15.4943,1,0.241,0,False,,,< 100 km
+Riz,Tatonnoukon,Zogbodomey,36.7,1,18.7931,15.4943,1,0.176,0,False,,,< 100 km
+Riz,Tatonnoukon,Zè,42.4,1,16.6099,15.4943,1,0.0635,0,False,,,< 100 km
+Riz,Tchaourou,Yoko,242.4,1,7.4847,15.4943,0,0.9749,0,False,,,100-250 km
+Riz,Tchaourou,Zogbodomey,207.1,1,4.1914,15.4943,0,0.9842,0,False,,,100-250 km
+Riz,Tchaourou,Zè,247.7,1,3.966,15.4943,0,0.9881,0,False,,,100-250 km
+Riz,Yoko,Zogbodomey,55.6,1,10.4721,15.4943,0,0.2798,0,False,,,< 100 km
+Riz,Yoko,Zè,32.2,1,11.338,15.4943,0,0.4335,0,False,,,< 100 km
+Riz,Zogbodomey,Zè,43.0,1,11.7457,15.4943,0,0.1837,0,False,,,< 100 km

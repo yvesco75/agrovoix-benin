@@ -1,0 +1,30 @@
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+VECM : 2 différences retardées, constante dans la relation ; paires retenues : Johansen seul
+Demi-vie approchée, valable seulement parmi les paires retenues.
+
+PAR PRODUIT
+ produit  paires  retenues  part_retenue_pct  rho<=0  rho>=1  avec_demi_vie demi_vie_mediane_mois
+    Gari     190        85              44.7       0       0             85                   2.1
+Haricots     120        68              56.7       0       0             68                   1.3
+    Maïs     780       581              74.5       5       0            576                   1.0
+     Riz     528        99              18.8       0       0             99                   1.5
+
+PAR PRODUIT ET DISTANCE
+ produit  classe_km  paires  retenues  part_retenue_pct  rho<=0  rho>=1  avec_demi_vie demi_vie_mediane_mois
+    Gari   < 100 km      43        20              46.5       0       0             20                   1.5
+    Gari 100-250 km      73        34              46.6       0       0             34                   2.2
+    Gari 250-400 km      57        30              52.6       0       0             30                   2.4
+    Gari  >= 400 km      17         1               5.9       0       0              1           < 10 paires
+Haricots   < 100 km      43        29              67.4       0       0             29                   1.0
+Haricots 100-250 km      50        21              42.0       0       0             21                   2.1
+Haricots 250-400 km      27        18              66.7       0       0             18                   1.0
+    Maïs   < 100 km     260       223              85.8       3       0            220                   1.0
+    Maïs 100-250 km     172        90              52.3       1       0             89                   1.2
+    Maïs 250-400 km     182       126              69.2       0       0            126                   1.0
+    Maïs  >= 400 km     166       142              85.5       1       0            141                   1.0
+     Riz   < 100 km     206        36              17.5       0       0             36                   1.3
+     Riz 100-250 km     110        16              14.5       0       0             16                   1.5
+     Riz 250-400 km      99        26              26.3       0       0             26                   1.5
+     Riz  >= 400 km     113        21              18.6       0       0             21                   1.7
+
+Estimations impossibles : 0
