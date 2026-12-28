@@ -1,0 +1,54 @@
+Règle de filtrage : principale ; valeurs observées écartées : 9 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : A, 55 mois, 2022-04 à 2026-10 ; prix observés seuls
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 36/47, Haricots 38/43, Maïs 39/47, Riz 36/46
+Spécification : Johansen (trace, constante, 2 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 2704 (dont 1108 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari          91          15.4    14.3
+Haricots     105          30.5    21.0
+Maïs         561          38.7    47.1
+Riz          351          10.5     9.7
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         630          21.7    15.7
+Haricots     703          50.2    28.0
+Maïs         741          42.1    42.9
+Riz          630          11.1     7.1
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    12.5      40.5  52.7  11.1
+100-250 km  10.0      19.6  26.8  14.1
+250-400 km  28.0      35.3  23.4   5.6
+>= 400 km    8.3       NaN  41.4   9.8
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      24        42   207  144
+100-250 km    30        46   127   71
+250-400 km    25        17   111   54
+>= 400 km     12         0   116   82
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    20.8      35.7  56.5  13.2
+100-250 km  13.3       4.3  29.1  11.3
+250-400 km  16.0      29.4  36.9   5.6
+>= 400 km    0.0       NaN  59.5   4.9
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      24        42   207  144
+100-250 km    30        46   127   71
+250-400 km    25        17   111   54
+>= 400 km     12         0   116   82
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 55 mois, le test rejette à tort dans 13.2 % des cas (Johansen) et 2.2 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0

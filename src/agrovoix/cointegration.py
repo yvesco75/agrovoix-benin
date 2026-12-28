@@ -3,10 +3,13 @@
 Usage (depuis la racine du projet) :
     python src/agrovoix/cointegration.py --regle principale
     python src/agrovoix/cointegration.py --regle toutes       # les 3 règles (quelques minutes)
+    python src/agrovoix/cointegration.py --echantillon A      # avril 2022 - octobre 2026
+    python src/agrovoix/cointegration.py --observes           # variante A, prix observés seuls
 Entrées : data/processed/panel_prix_4produits.csv (panel v3)
           reports/stationnarite_<regle>/resultats_par_serie.csv (classement I(1))
           data/processed/distances_marches.csv
-Sorties : reports/cointegration_<regle>/ (resultats_paires.csv, rapport_cointegration.txt)
+Sorties : reports/cointegration[_k<k>][_A][_obs]_<regle>/
+          (resultats_paires.csv, rapport_cointegration.txt)
 
 SPÉCIFICATION (fixée dans le journal AVANT de voir les résultats) :
   - série = log du prix, série complète de la règle (regles.py), 81 mois ;
@@ -19,10 +22,13 @@ SPÉCIFICATION (fixée dans le journal AVANT de voir les résultats) :
     DEUX sens ; la p-valeur retenue est la plus grande des deux (choix prudent) ;
   - classes de distance fixées d'avance : < 100 km, 100-250, 250-400, >= 400 ;
   - calibration : taux de faux positifs de chaque test sur des paires de marches
-    aléatoires INDÉPENDANTES de même longueur (graine fixe).
+    aléatoires INDÉPENDANTES de même longueur (graine fixe) ;
+  - variante A : avril 2022 à octobre 2026 (55 mois), mêmes paires ;
+  - observés seuls : variante A, seules les séries sans aucun mois manquant sont
+    gardées. Le classement I(1) reste celui de l'échantillon complet.
 Limites : un même marché figure dans beaucoup de paires et les marchés sont corrélés,
 donc les pourcentages sont descriptifs, pas des tests indépendants ; la distance est à
-vol d'oiseau ; avec 81 mois, les deux tests ont peu de puissance.
+vol d'oiseau ; avec 81 mois (55 en variante A), les deux tests ont peu de puissance.
 """
 import argparse
 import warnings
@@ -39,6 +45,7 @@ ALPHA = 0.05
 MAXLAG_EG = 6
 BINS_KM = [0, 100, 250, 400, np.inf]
 ETIQ_KM = ["< 100 km", "100-250 km", "250-400 km", ">= 400 km"]
+DEBUT_A = "2022-04-01"
 
 
 def johansen(y1, y2, k):
@@ -77,7 +84,8 @@ def calibrer(n, reps, k, seed=2026):
     return 100 * rj / reps, 100 * re / reps
 
 
-def main(racine=None, regle="principale", k=2, reps=500):
+def main(racine=None, regle="principale", k=2, reps=500,
+         echantillon="complet", observes=False):
     racine = Path(racine) if racine else Path(__file__).resolve().parents[2]
     panel = racine / "data" / "processed" / "panel_prix_4produits.csv"
     fichier_stat = racine / "reports" / f"stationnarite_{regle}" / "resultats_par_serie.csv"
@@ -85,18 +93,31 @@ def main(racine=None, regle="principale", k=2, reps=500):
     for f in (fichier_stat, fichier_dist):
         if not f.exists():
             raise SystemExit(f"Fichier introuvable : {f} (lancer d'abord les étapes précédentes).")
+    if observes:
+        echantillon = "A"                      # mars 2022 n'a aucune observation
     nom = "cointegration" if k == 2 else f"cointegration_k{k}"
+    if echantillon == "A":
+        nom += "_A"
+    if observes:
+        nom += "_obs"
     sortie = regles.dossier_sortie(racine, nom, regle)
 
     P = regles.charger(panel, regle)
+    if echantillon == "A":
+        P = P[P["date"] >= DEBUT_A]
+    colonne = "prix_oo" if observes else "prix"
+    n_mois = P["date"].nunique()
     S = pd.read_csv(fichier_stat)
     D = pd.read_csv(fichier_dist, index_col=0)
-    lignes = []
+    lignes, gardees = [], []
     for prod, Sp in S.groupby("produit"):
         classe = dict(zip(Sp["marche"], Sp["classe"]))
         large = sorted(m for m, c in classe.items() if c not in ("stationnaire", "constante"))
-        lp = (np.log(P[P["produit"] == prod].pivot(index="date", columns="marche", values="prix"))
+        lp = (np.log(P[P["produit"] == prod].pivot(index="date", columns="marche", values=colonne))
               .sort_index())
+        total = len(large)
+        large = [m for m in large if lp[m].notna().all()]
+        gardees.append(f"{prod} {len(large)}/{total}")
         for m1, m2 in combinations(large, 2):
             y1, y2 = lp[m1].to_numpy(float), lp[m2].to_numpy(float)
             trace, cv = johansen(y1, y2, k)
@@ -105,12 +126,18 @@ def main(racine=None, regle="principale", k=2, reps=500):
                 principale=int(classe[m1] == "racine_unitaire" and classe[m2] == "racine_unitaire"),
                 trace=trace, cv95=cv, johansen_rejette=int(trace > cv),
                 eg_pmax=engle_granger_pmax(y1, y2)))
+    if not lignes:
+        raise SystemExit("Aucune paire à tester. Séries gardées : " + ", ".join(gardees))
     R = pd.DataFrame(lignes)
     R["eg_rejette"] = (R["eg_pmax"] < ALPHA).astype(int)
     R["classe_km"] = pd.cut(R["distance_km"], bins=BINS_KM, labels=ETIQ_KM, right=False)
     R.drop(columns="classe_km").round(4).to_csv(sortie / "resultats_paires.csv", index=False)
 
     rap = [regles.decrire(P, regle),
+           f"Échantillon : {echantillon}, {n_mois} mois, "
+           f"{P['date'].min():%Y-%m} à {P['date'].max():%Y-%m} ; "
+           f"{'prix observés seuls' if observes else 'série complète'}",
+           "Séries gardées (sans mois manquant) / séries du jeu large : " + ", ".join(gardees),
            f"Spécification : Johansen (trace, constante, {k} différences retardées) en principal, "
            f"Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil {ALPHA:.0%}",
            f"Paires testées : {len(R)} (dont {int(R['principale'].sum())} dans le jeu principal)", ""]
@@ -127,14 +154,16 @@ def main(racine=None, regle="principale", k=2, reps=500):
             resume(R).to_string(), ""]
     Pp = R[R["principale"] == 1]
     for test, col in (("Johansen", "johansen_rejette"), ("Engle-Granger", "eg_rejette")):
+        if Pp.empty:
+            break
         t = (Pp.pivot_table(index="classe_km", columns="produit", values=col,
                             aggfunc="mean", observed=False) * 100).round(1)
         n = Pp.pivot_table(index="classe_km", columns="produit", values=col,
                            aggfunc="size", observed=False)
         rap += [f"Jeu principal, {test} : part cointégrée (%) selon la distance", t.to_string(),
                 "nombre de paires :", n.to_string(), ""]
-    fj, fe = calibrer(81, reps, k)
-    rap += [f"CALIBRATION : sur {reps} paires de marches aléatoires indépendantes de 81 mois, "
+    fj, fe = calibrer(n_mois, reps, k)
+    rap += [f"CALIBRATION : sur {reps} paires de marches aléatoires indépendantes de {n_mois} mois, "
             f"le test rejette à tort dans {fj:.1f} % des cas (Johansen) et {fe:.1f} % (Engle-Granger) ; "
             f"valeur attendue : {ALPHA:.0%}",
             f"Tests impossibles à calculer (Johansen) : {int(R['trace'].isna().sum())} ; "
@@ -150,7 +179,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--regle", default="principale", choices=regles.REGLES + ("toutes",))
     ap.add_argument("--retards", type=int, default=2, help="différences retardées de Johansen")
+    ap.add_argument("--echantillon", default="complet", choices=("complet", "A"))
+    ap.add_argument("--observes", action="store_true", help="prix observés seuls (impose A)")
     ap.add_argument("--racine", default=None, help="racine du projet (par défaut : auto)")
     a = ap.parse_args()
     for r in (regles.REGLES if a.regle == "toutes" else (a.regle,)):
-        main(a.racine, r, a.retards)
+        main(a.racine, r, a.retards, echantillon=a.echantillon, observes=a.observes)
