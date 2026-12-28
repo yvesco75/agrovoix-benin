@@ -1,0 +1,28 @@
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Spécification : log du prix (série complète), ADF et KPSS avec constante seule, retards ADF par AIC (max 6), seuil 5%
+Séries testées : 200 (4 produits), 81 à 81 mois
+
+Classement des séries en niveau, par produit :
+classe    contradictoire  indetermine  racine_unitaire  stationnaire
+produit                                                             
+Gari                   2           31               10             7
+Haricots               3           19                5            23
+Maïs                   0           33               10             7
+Riz                    2           12               34             2
+
+Part des séries où chaque test rejette son hypothèse nulle (%) :
+          ADF rejette (racine unitaire)  KPSS rejette (stationnarité)
+produit                                                              
+Gari                               18.0                          24.0
+Haricots                           52.0                          16.0
+Maïs                               14.0                          20.0
+Riz                                 8.0                          72.0
+
+Séries classées racine_unitaire : 59 ; parmi elles, différence première stationnaire (ADF p < 0.05) : 58
+
+p-valeur ADF médiane par produit :
+produit
+Gari        0.158
+Haricots    0.040
+Maïs        0.183
+Riz         0.425
