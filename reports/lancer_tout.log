@@ -1,0 +1,1374 @@
+Python 3.13.3 ; numpy 2.2.6 ; pandas 2.3.1 ; statsmodels 0.14.5 ; matplotlib 3.10.5
+
+===== [1/23] audit_donnees =====
+== 1. STRUCTURE ==
+Lignes : 12428 | colonnes : 172
+Marchés (hors 'Market Average') : 51
+Dates : 2007-01-01 -> 2026-11-01 (239 mois)
+Doublons (marché, date) : 0
+geo_id uniques (hors moyenne) : 51
+Lignes sans coordonnées : 239
+
+== 2. PART OBSERVÉE PAR PRODUIT (hors Market Average) ==
+                  observe_pct  officiel_pct  ecart_pts
+beans                   40.46         41.41      -0.95
+cassava_meal            41.06         39.57       1.49
+coconut                 28.48         28.95      -0.47
+fish_silvi              33.06         32.54       0.52
+groundnuts              33.34         33.22       0.12
+leafy_vegetables        28.18         27.77       0.41
+lemons                  31.87         31.98      -0.11
+maize                   40.35         40.71      -0.36
+millet                  29.31         29.90      -0.59
+oil                     34.97         34.82       0.15
+okra                    32.41         32.57      -0.16
+onions                  35.21         34.66       0.55
+oranges                 32.55         32.42       0.13
+peppers                 33.60         32.87       0.73
+potatoes                21.98         21.60       0.38
+rice                    41.43         42.00      -0.57
+sorghum                 34.43         34.02       0.41
+soybeans                34.91         34.74       0.17
+tomatoes                34.34         34.25       0.09
+wheat_flour             30.44         29.70       0.74
+yam                     23.36         24.85      -1.49
+
+== 3. COUVERTURE ==
+Couples marché-produit jamais observés : 21 sur 1071
+
+== 4. VALEURS SUSPECTES (observé / clôture estimée > 2 ou < 0,5) ==
+648 sur 84806 observations comparables
+count    84806.000
+mean         1.003
+std          0.142
+min          0.045
+25%          1.000
+50%          1.000
+75%          1.000
+max         10.735
+
+== 5. QUALITÉ ==
+spatially_interpolated (part des lignes) : 0.0 %
+trust_* (moyenne tous produits) : 6.77 | part < 6 : 47.2 %
+index_confidence_score : [0.89]
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\audit
+
+===== [2/23] explore_prix =====
+Période : 2020-01 -> 2026-10 (82 mois), 51 marchés
+
+[Maïs] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 202 FCFA/kg
+  5 marchés les moins observés : N'Dali (0%), Sehoue (90%), Sinendé (91%), Klouékanmè (91%), Azovè (95%)
+  |complet - observé| : max 387.51, part > 1 FCFA : 8.0%
+
+[Riz (importé)] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 532 FCFA/kg
+  5 marchés les moins observés : N'Dali (0%), Sehoue (90%), Sinendé (91%), Klouékanmè (91%), Tatonnoukon (93%)
+  |complet - observé| : max 1077.13, part > 1 FCFA : 6.8%
+
+[Gari] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 357 FCFA/kg
+  5 marchés les moins observés : N'Dali (0%), Sehoue (88%), Sinendé (91%), Klouékanmè (91%), Tchaourou (94%)
+  |complet - observé| : max 574.05, part > 1 FCFA : 7.9%
+
+[Haricots] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 611 FCFA/kg
+  5 marchés les moins observés : N'Dali (0%), Sehoue (90%), Sinendé (91%), Klouékanmè (91%), Azovè (95%)
+  |complet - observé| : max 608.65, part > 1 FCFA : 9.3%
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\exploration
+
+===== [3/23] choix_seuil =====
+Observations comparables : 15842
+Part de rapports exactement égaux à 1 : 91.7%
+Quantiles du rapport (0,1 % ; 1 % ; 5 % ; 50 % ; 95 % ; 99 % ; 99,9 %) :
+  0.605 | 0.797 | 1.0 | 1.0 | 1.0 | 1.175 | 1.559
+
+             seuil  n_hors  part_%  trop_haut_%  isolees_%  repetees_%
+serré [0,67 ; 1,5]      52    0.33         38.5      100.0        36.5
+   moyen [0,5 ; 2]      10    0.06         50.0      100.0        30.0
+  large [0,33 ; 3]       5    0.03         40.0      100.0        60.0
+
+Seuil moyen : nombre hors intervalle par produit
+produit
+Gari        2
+Haricots    2
+Maïs        5
+Riz         1
+
+Seuil moyen : nombre hors intervalle par année
+price_date
+2020    5
+2021    1
+2022    2
+2023    0
+2024    1
+2025    0
+2026    1
+
+Seuil moyen : 10 marchés les plus touchés
+mkt_name
+Sinendé        3
+Azovè          1
+Dangbo         1
+Bembèrèkè      1
+Ouesse         1
+Ouègbo         1
+Sèdjè-Dénou    1
+Tchaourou      1
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\seuil
+
+===== [4/23] construire_panel =====
+RAPPORT DU PANEL (v3)
+============================================================
+Lignes : 16200  (attendu 16200)
+Marchés : 50   Produits : 4   Mois : 81  (2020-02 à 2026-10)
+Doublons produit-marché-date : 0
+prix_c manquants : 0
+Marchés exclus présents par erreur : 0
+
+REVUE MANUELLE (reports/revue_manuelle/corrections_manuelles.csv) :
+  lignes lues : 55 | garder : 26 | mettre_a_vide : 20 | incertain : 9
+  dans le panel : exclu_manuel = 1 sur 20 ligne(s), incertain_manuel = 1 sur 9 ligne(s)
+  parmi elles, lignes qui ne sont plus hors_serre : 0
+  exclu_manuel par produit : Gari 8, Haricots 1, Maïs 4, Riz 7
+
+PART OBSERVEE par produit (%) :
+produit
+Gari        97.8
+Haricots    97.9
+Maïs        97.9
+Riz         97.7
+
+MOIS SANS AUCUNE OBSERVATION :
+  Gari : 2022-03
+  Haricots : 2022-03
+  Maïs : 2022-03
+  Riz : 2022-03
+
+REGLE V1 (rapport observé / c_) vs REGLE V2 (avec voisins) :
+          hors_moyen  aberrant_moyen  hors_serre  aberrant_serre
+produit                                                         
+Gari               2               0          12               6
+Haricots           2               0          20               1
+Maïs               5               1          16               1
+Riz                1               1           7               4
+TOTAL             10               2          55              12
+
+PRIX FIGES (observations dans une séquence identique), % des prix observés :
+          fige3  fige6  seq_max
+produit                        
+Gari       28.3   12.4       37
+Haricots   18.0    5.8       16
+Maïs       18.8    6.5       13
+Riz        53.0   38.1       32
+
+PRIX FIGES PAR ANNEE (>= 6 mois, % des prix observés) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020      4.7       7.9   3.4  49.2
+2021      5.2       3.0   7.0  53.0
+2022     16.7       2.8   4.0  40.7
+2023     20.4       7.0   8.0  40.5
+2024     14.2       3.5   0.8  33.0
+2025     10.4       9.7  12.0  23.1
+2026     15.6       6.7   9.9  26.8
+
+OBSERVATIONS hors seuil moyen CONFIRMEES par un voisin (non aberrantes en v2) : 8
+ produit      marche    date  prix_obs  prix_c  ratio_prec  ratio_suiv
+    Gari       Azovè 2021-03   1079.65  505.60         NaN        1.00
+    Gari Sèdjè-Dénou 2026-08    482.00  233.04        1.93        2.08
+Haricots      Ouesse 2024-09   1206.50  597.85        1.36        1.55
+Haricots   Tchaourou 2022-12    192.93  404.13        0.53        0.95
+    Maïs   Bembèrèkè 2022-09    132.50  333.88        0.30        1.12
+    Maïs     Sinendé 2020-02     25.64  118.94        0.20        0.91
+    Maïs     Sinendé 2020-03     28.21  119.06        1.10        0.79
+    Maïs     Sinendé 2020-06     35.90  123.13        1.27         NaN
+
+OBSERVATIONS aberrantes v2 (seuil moyen) : 2 dont sans aucun voisin : 0
+produit marche    date  prix_obs  prix_c  ratio_prec  ratio_suiv
+   Maïs Dangbo 2020-03    575.76  188.25        3.17        3.17
+    Riz Ouègbo 2020-08   1555.85  478.72        3.25        3.25
+
+Paires consécutives hors seuil moyen dans le même marché (risque de validation mutuelle) :
+  2 observation(s) concernée(s)
+produit  marche    date  prix_obs  prix_c
+   Maïs Sinendé 2020-02     25.64  118.94
+   Maïs Sinendé 2020-03     28.21  119.06
+
+Paires consécutives hors seuil serré dans le même marché (risque de validation mutuelle) :
+  18 observation(s) concernée(s)
+ produit    marche    date  prix_obs  prix_c
+    Gari     Azovè 2021-03   1079.65  505.60
+    Gari     Azovè 2021-04   1084.07  570.89
+    Gari     Azovè 2021-05   1106.19  687.09
+    Gari     Azovè 2021-06    276.55  547.17
+Haricots Banikoara 2021-10    224.72  369.24
+Haricots Banikoara 2021-11    651.69  430.18
+Haricots Tchaourou 2022-11    361.74  569.02
+Haricots Tchaourou 2022-12    192.93  404.13
+Haricots Tchaourou 2023-01    203.64  316.60
+    Maïs Bembèrèkè 2022-09    132.50  333.88
+    Maïs Bembèrèkè 2022-10    118.55  225.74
+    Maïs Bembèrèkè 2022-11    104.60  160.70
+    Maïs  Kpedekpo 2022-08    170.45  261.84
+    Maïs  Kpedekpo 2022-09    164.14  250.30
+    Maïs   Sinendé 2020-02     25.64  118.94
+    Maïs   Sinendé 2020-03     28.21  119.06
+     Riz Tanguiéta 2026-05    300.00  562.05
+     Riz Tanguiéta 2026-06    300.00  552.63
+
+
+Panel écrit : data/processed/panel_prix_4produits.csv
+Rapport : reports/panel/rapport_panel.txt
+
+===== [5/23] revue_manuelle =====
+== ÉTAPE 1 : panel contre reports/seuil ==
+Valeurs hors_serre == 1 dans le panel : 55
+Valeurs dans reports/seuil/observations_hors_seuil_serre.csv : 52
+
+Dans le panel mais pas dans la liste du seuil : 3
+ produit  marche       date  ratio_panel
+    Gari Bassila 2024-02-01     0.668396
+Haricots   Azovè 2022-12-01     0.667035
+Haricots  Zinvié 2020-04-01     0.669658
+
+Hypothèse testée : l'écart vient de la borne basse (0.67 dans construire_panel.py, 1/1,5 = 0.6667 dans choix_seuil.py).
+Valeurs en écart dont le ratio est dans [0.6667 ; 0.67[ : 3 sur 3
+
+Dans la liste du seuil mais pas dans le panel : 0
+
+== ÉTAPE 2 : 44 groupe(s) de mois consécutifs ==
+ num  produit      marche   debut     fin  n
+   1     Maïs     Sinendé 2020-02 2020-03  2
+   2     Maïs     Sinendé 2020-06 2020-06  1
+   3     Gari       Azovè 2021-03 2021-06  4
+   4     Gari Sèdjè-Dénou 2026-08 2026-08  1
+   5     Maïs   Bembèrèkè 2022-09 2022-11  3
+   6     Gari      Affamè 2026-06 2026-06  1
+   7     Gari     Bassila 2024-02 2024-02  1
+   8     Gari       Dogbo 2021-04 2021-04  1
+   9     Gari     Glazoué 2020-12 2020-12  1
+  10     Gari  Klouékanmè 2021-08 2021-08  1
+  11     Gari   Tanguiéta 2025-01 2025-01  1
+  12     Gari        Yoko 2025-11 2025-11  1
+  13 Haricots       Azovè 2022-12 2022-12  1
+  14 Haricots       Azovè 2024-11 2024-11  1
+  15 Haricots   Banikoara 2021-10 2021-11  2
+  16 Haricots   Banikoara 2022-10 2022-10  1
+  17 Haricots     Bassila 2024-09 2024-09  1
+  18 Haricots        Comé 2022-12 2022-12  1
+  19 Haricots       Dogbo 2024-12 2024-12  1
+  20 Haricots  Klouékanmè 2021-11 2021-11  1
+  21 Haricots       Kérou 2022-11 2022-11  1
+  22 Haricots  Natitingou 2021-11 2021-11  1
+  23 Haricots      Ouesse 2024-09 2024-09  1
+  24 Haricots     Péhunco 2021-11 2021-11  1
+  25 Haricots      Sehoue 2021-12 2021-12  1
+  26 Haricots   Tanguiéta 2025-01 2025-01  1
+  27 Haricots   Tchaourou 2022-11 2023-01  3
+  28 Haricots      Zinvié 2020-04 2020-04  1
+  29 Haricots  Zogbodomey 2021-11 2021-11  1
+  30     Maïs       Azovè 2026-09 2026-09  1
+  31     Maïs      Dangbo 2020-03 2020-03  1
+  32     Maïs       Dogbo 2022-08 2022-08  1
+  33     Maïs       Dogbo 2024-08 2024-08  1
+  34     Maïs      Kalalé 2020-10 2020-10  1
+  35     Maïs    Kpedekpo 2022-08 2022-09  2
+  36     Maïs       Kétou 2024-08 2024-08  1
+  37     Maïs      Ouesse 2020-08 2020-08  1
+  38     Maïs        Yoko 2021-03 2021-03  1
+  39      Riz   Bembèrèkè 2022-05 2022-05  1
+  40      Riz      Ouègbo 2020-08 2020-08  1
+  41      Riz   Tanguiéta 2026-05 2026-06  2
+  42      Riz Tatonnoukon 2021-09 2021-09  1
+  43      Riz      Zinvié 2023-07 2023-07  1
+  44      Riz  Zogbodomey 2021-08 2021-08  1
+
+Valeurs hors seuil serré (détail) :
+ num  produit      marche       date  prix_obs  prix_c  ratio  ratio_prec  ratio_suiv  hors_moyen  aberrant_moyen  aberrant_serre  seq_len  trust
+   1     Maïs     Sinendé 2020-02-01     25.64  118.94   0.22        0.20        0.91           1               0               0      1.0   10.0
+   1     Maïs     Sinendé 2020-03-01     28.21  119.06   0.24        1.10        0.79           1               0               0      1.0   10.0
+   2     Maïs     Sinendé 2020-06-01     35.90  123.13   0.29        1.27         NaN           1               0               0      1.0   10.0
+   3     Gari       Azovè 2021-03-01   1079.65  505.60   2.14         NaN        1.00           1               0               0      1.0   10.0
+   3     Gari       Azovè 2021-04-01   1084.07  570.89   1.90        1.00        0.98           0               0               0      1.0   10.0
+   3     Gari       Azovè 2021-05-01   1106.19  687.09   1.61        1.02        4.00           0               0               0      1.0   10.0
+   3     Gari       Azovè 2021-06-01    276.55  547.17   0.51        0.25        0.81           0               0               0      1.0   10.0
+   4     Gari Sèdjè-Dénou 2026-08-01    482.00  233.04   2.07        1.93        2.08           1               0               1      1.0   10.0
+   5     Maïs   Bembèrèkè 2022-09-01    132.50  333.88   0.40        0.30        1.12           1               0               0      1.0   10.0
+   5     Maïs   Bembèrèkè 2022-10-01    118.55  225.74   0.53        0.89        1.13           0               0               0      1.0   10.0
+   5     Maïs   Bembèrèkè 2022-11-01    104.60  160.70   0.65        0.88        0.71           0               0               0      1.0   10.0
+   6     Gari      Affamè 2026-06-01    399.00  203.11   1.96        1.83        2.23           0               0               1      1.0    9.8
+   7     Gari     Bassila 2024-02-01    250.00  374.03   0.67        0.59        0.91           0               0               0      1.0    9.8
+   8     Gari       Dogbo 2021-04-01    506.08  266.80   1.90        2.16        1.63           0               0               1      1.0    9.8
+   9     Gari     Glazoué 2020-12-01    307.69  182.71   1.68        1.52        1.55           0               0               1      1.0    9.8
+  10     Gari  Klouékanmè 2021-08-01    765.31  468.46   1.63        1.46        1.67           0               0               0      1.0    9.8
+  11     Gari   Tanguiéta 2025-01-01    643.25  392.33   1.64        1.65        1.50           0               0               1      1.0    9.8
+  12     Gari        Yoko 2025-11-01    271.00  174.03   1.56        1.56        1.53           0               0               1      1.0   10.0
+  13 Haricots       Azovè 2022-12-01    465.37  697.67   0.67        0.69        1.02           0               0               0      1.0   10.0
+  14 Haricots       Azovè 2024-11-01    535.50  914.64   0.59        0.49        0.94           0               0               0      1.0    9.9
+  15 Haricots   Banikoara 2021-10-01    224.72  369.24   0.61        0.96        0.34           0               0               0      1.0   10.0
+  15 Haricots   Banikoara 2021-11-01    651.69  430.18   1.51        2.90        1.13           0               0               0      1.0   10.0
+  16 Haricots   Banikoara 2022-10-01    299.63  483.77   0.62        0.49        1.00           0               0               0      4.0   10.0
+  17 Haricots     Bassila 2024-09-01   1145.00  730.13   1.57        1.87        0.97           0               0               0      1.0   10.0
+  18 Haricots        Comé 2022-12-01    454.88  687.79   0.66        0.53        0.72           0               0               0      1.0   10.0
+  19 Haricots       Dogbo 2024-12-01    367.50  596.11   0.62        0.64        1.06           0               0               0      1.0    9.9
+  20 Haricots  Klouékanmè 2021-11-01    298.91  448.39   0.67        0.61        0.88           0               0               0      1.0    9.9
+  21 Haricots       Kérou 2022-11-01    666.67 1009.26   0.66        0.79        0.70           0               0               0      1.0   10.0
+  22 Haricots  Natitingou 2021-11-01    427.02  750.02   0.57        0.65        0.77           0               0               0      1.0   10.0
+  23 Haricots      Ouesse 2024-09-01   1206.50  597.85   2.02        1.36        1.55           1               0               0      1.0   10.0
+  24 Haricots     Péhunco 2021-11-01    394.02  678.76   0.58        0.69        0.69           0               0               0      1.0   10.0
+  25 Haricots      Sehoue 2021-12-01    434.78  760.87   0.57        0.62        0.67           0               0               1      1.0   10.0
+  26 Haricots   Tanguiéta 2025-01-01   1141.50  652.60   1.75        1.77        1.50           0               0               0      1.0   10.0
+  27 Haricots   Tchaourou 2022-11-01    361.74  569.02   0.64        0.69        1.87           0               0               0      1.0   10.0
+  27 Haricots   Tchaourou 2022-12-01    192.93  404.13   0.48        0.53        0.95           1               0               0      1.0   10.0
+  27 Haricots   Tchaourou 2023-01-01    203.64  316.60   0.64        1.06        0.97           0               0               0      1.0   10.0
+  28 Haricots      Zinvié 2020-04-01    394.02  588.39   0.67        0.72        0.60           0               0               0      1.0    9.7
+  29 Haricots  Zogbodomey 2021-11-01    353.26  575.92   0.61        0.68        0.80           0               0               0      1.0   10.0
+  30     Maïs       Azovè 2026-09-01     67.00  120.31   0.56        0.75        0.71           0               0               0      1.0    9.8
+  31     Maïs      Dangbo 2020-03-01    575.76  188.25   3.06        3.17        3.17           1               1               1      1.0   10.0
+  32     Maïs       Dogbo 2022-08-01    124.19  195.56   0.64        0.53        0.89           0               0               0      1.0   10.0
+  33     Maïs       Dogbo 2024-08-01    150.00  230.12   0.65        0.60        0.97           0               0               0      1.0    9.8
+  34     Maïs      Kalalé 2020-10-01    128.25  198.22   0.65        0.43        0.81           0               0               0      1.0    9.9
+  35     Maïs    Kpedekpo 2022-08-01    170.45  261.84   0.65        0.78        1.04           0               0               0      1.0   10.0
+  35     Maïs    Kpedekpo 2022-09-01    164.14  250.30   0.66        0.96        0.70           0               0               0      1.0   10.0
+  36     Maïs       Kétou 2024-08-01    155.00  244.66   0.63        0.66        1.02           0               0               0      1.0    9.8
+  37     Maïs      Ouesse 2020-08-01    263.16  173.49   1.52        1.39        1.60           0               0               0      1.0    9.8
+  38     Maïs        Yoko 2021-03-01    299.44  199.04   1.50        1.52        1.38           0               0               0      1.0    9.8
+  39      Riz   Bembèrèkè 2022-05-01    292.55  533.20   0.55        0.55        0.55           0               0               1      1.0   10.0
+  40      Riz      Ouègbo 2020-08-01   1555.85  478.72   3.25        3.25        3.25           1               1               1      1.0   10.0
+  41      Riz   Tanguiéta 2026-05-01    300.00  562.05   0.53        0.50        1.00           0               0               0      2.0   10.0
+  41      Riz   Tanguiéta 2026-06-01    300.00  552.63   0.54        1.00        0.50           0               0               0      2.0   10.0
+  42      Riz Tatonnoukon 2021-09-01    214.89  407.01   0.53        0.50        0.50           0               0               1      1.0    9.8
+  43      Riz      Zinvié 2023-07-01    797.87  405.69   1.97        1.88        1.43           0               0               0      1.0    9.8
+  44      Riz  Zogbodomey 2021-08-01    691.49  430.61   1.61        1.63        1.59           0               0               1      1.0    9.8
+
+== ÉTAPE 3 : corrections_manuelles.csv ==
+55 ligne(s) au total, 0 ajoutée(s) à ce lancement, 55 décision(s) déjà saisie(s).
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\revue_manuelle
+
+===== [6/23] distribution_trust =====
+Panel : 16200 lignes, trust renseigné sur 16200
+
+Résumé de trust (toutes lignes) :
+count    16200.00
+mean         9.87
+std          0.23
+min          4.60
+25%          9.80
+50%          9.80
+75%         10.00
+max         10.00
+
+Part des lignes sous chaque seuil (%) :
+  trust < 6 : 0.0 %
+  trust < 8 : 0.4 %
+  trust < 9 : 0.8 %
+  trust < 10 : 58.3 %
+  trust = 10 : 41.7 %
+
+trust moyen par année et produit :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020     9.75      9.70  9.83  9.86
+2021     9.86      9.95  9.82  9.82
+2022     9.97      9.99  9.97  9.97
+2023     9.87      9.94  9.84  9.84
+2024     9.85      9.93  9.80  9.80
+2025     9.87      9.94  9.81  9.81
+2026     9.87      9.93  9.82  9.82
+
+Part des lignes avec trust < 9, par année et produit (%) :
+produit  Gari  Haricots  Maïs  Riz
+annee                             
+2020      7.3       8.5   4.4  3.8
+2021      0.0       0.0   0.0  0.0
+2022      0.0       0.0   0.0  0.0
+2023      0.0       0.0   0.0  0.0
+2024      0.0       0.0   0.0  0.0
+2025      0.0       0.0   0.0  0.0
+2026      0.0       0.0   0.0  0.0
+
+Selon que le prix du mois est observé (1) ou non (0) :
+         count  mean  part_<8_%
+observe                        
+0          358  9.84        3.4
+1        15842  9.87        0.3
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\trust
+
+===== [7/23] distances_marches =====
+Marchés avec coordonnées : 51 ; paires : 1275
+Marchés sans coordonnées : aucun
+
+Distances entre paires (km) :
+count    1275.0
+mean      225.9
+std       166.8
+min         1.1
+25%        70.8
+50%       197.9
+75%       369.2
+max       646.4
+
+Paires à moins de 5 km : 2
+10 paires les plus proches :
+              marche_1    marche_2   km
+                Dangbo       Hozin  1.1
+Ahidahomè (Porto-Novo)      Ouando  3.3
+                Ouègbo      Sehoue  8.0
+           Sèdjè-Dénou          Zè  8.0
+                Abomey     Bohicon  8.8
+                Zinvié          Zè  9.0
+                  Pobè Tatonnoukon 10.0
+             Azowlissè       Hozin 10.2
+               Ikpenlè Tatonnoukon 10.5
+               Ikpenlè        Pobè 10.9
+
+Paire la plus éloignée :
+marche_1 marche_2    km
+    Comé Karimama 646.4
+
+Marchés du panel sans coordonnées : aucun
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\data\processed et D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\distances
+
+===== [8/23] analyse_dispersion_saison --regle principale =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Panel : 50 marchés, 81 mois, 2020-02 -> 2026-10
+
+== 1. DISPERSION entre marchés (écart-type du log-prix) ==
+ produit  mesure  moy_2020-21  moy_2025-26  pente_par_an  pente_obs_seuls   max mois_du_max
+    Gari   brute       0.2675       0.3213        0.0086           0.0085 0.381     2026-07
+    Gari centree       0.1951       0.1659       -0.0048          -0.0043 0.247     2021-05
+Haricots   brute       0.2195       0.2163        0.0007           0.0004 0.293     2022-12
+Haricots centree       0.1338       0.1436        0.0030           0.0025 0.202     2022-12
+    Maïs   brute       0.1995       0.2530        0.0116           0.0117 0.331     2025-10
+    Maïs centree       0.1597       0.1662        0.0020           0.0017 0.267     2020-09
+     Riz   brute       0.1426       0.1511        0.0023           0.0021 0.173     2020-07
+     Riz centree       0.1103       0.1177        0.0015           0.0010 0.144     2020-07
+
+== 2. SAISONNALITÉ (écart en % à la moyenne mobile 12 mois, prix médian national) ==
+Gari: plus haut en Juil (+6.6 %), plus bas en Mar (-3.7 %) ; amplitude 10.3 pts ; écart-type typique entre années 3.8 pts ; 5-6 années par mois
+Haricots: plus haut en Août (+7.4 %), plus bas en Déc (-10.1 %) ; amplitude 17.5 pts ; écart-type typique entre années 4.5 pts ; 5-6 années par mois
+Maïs: plus haut en Mai (+10.8 %), plus bas en Nov (-13.8 %) ; amplitude 24.6 pts ; écart-type typique entre années 5.7 pts ; 5-6 années par mois
+Riz: plus haut en Mai (+1.5 %), plus bas en Déc (-1.7 %) ; amplitude 3.3 pts ; écart-type typique entre années 1.7 pts ; 5-6 années par mois
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\analyse1_principale
+
+===== [9/23] analyse_dispersion_saison --regle stricte =====
+Règle de filtrage : stricte ; valeurs observées écartées : 29 (remplacées par c_ en série complète, vides en observés seuls)
+Panel : 50 marchés, 81 mois, 2020-02 -> 2026-10
+
+== 1. DISPERSION entre marchés (écart-type du log-prix) ==
+ produit  mesure  moy_2020-21  moy_2025-26  pente_par_an  pente_obs_seuls   max mois_du_max
+    Gari   brute       0.2677       0.3213        0.0086           0.0086 0.381     2026-07
+    Gari centree       0.1941       0.1662       -0.0047          -0.0041 0.247     2021-05
+Haricots   brute       0.2195       0.2163        0.0008           0.0005 0.288     2023-02
+Haricots centree       0.1332       0.1436        0.0033           0.0028 0.198     2023-02
+    Maïs   brute       0.1990       0.2530        0.0117           0.0118 0.331     2025-10
+    Maïs centree       0.1584       0.1660        0.0022           0.0019 0.268     2020-09
+     Riz   brute       0.1426       0.1511        0.0023           0.0021 0.173     2020-07
+     Riz centree       0.1103       0.1177        0.0015           0.0010 0.144     2020-07
+
+== 2. SAISONNALITÉ (écart en % à la moyenne mobile 12 mois, prix médian national) ==
+Gari: plus haut en Juil (+6.6 %), plus bas en Mar (-3.7 %) ; amplitude 10.3 pts ; écart-type typique entre années 3.8 pts ; 5-6 années par mois
+Haricots: plus haut en Août (+7.4 %), plus bas en Déc (-9.9 %) ; amplitude 17.3 pts ; écart-type typique entre années 4.5 pts ; 5-6 années par mois
+Maïs: plus haut en Mai (+10.8 %), plus bas en Nov (-13.7 %) ; amplitude 24.5 pts ; écart-type typique entre années 5.7 pts ; 5-6 années par mois
+Riz: plus haut en Mai (+1.5 %), plus bas en Déc (-1.7 %) ; amplitude 3.3 pts ; écart-type typique entre années 1.7 pts ; 5-6 années par mois
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\analyse1_stricte
+
+===== [10/23] analyse_dispersion_saison --regle sans_filtre =====
+Règle de filtrage : sans_filtre ; valeurs observées écartées : 0 (remplacées par c_ en série complète, vides en observés seuls)
+Panel : 50 marchés, 81 mois, 2020-02 -> 2026-10
+
+== 1. DISPERSION entre marchés (écart-type du log-prix) ==
+ produit  mesure  moy_2020-21  moy_2025-26  pente_par_an  pente_obs_seuls   max mois_du_max
+    Gari   brute       0.2718       0.3218        0.0080           0.0078 0.381     2026-07
+    Gari centree       0.2028       0.1681       -0.0057          -0.0061 0.306     2021-04
+Haricots   brute       0.2195       0.2170        0.0007           0.0004 0.293     2022-12
+Haricots centree       0.1339       0.1445        0.0031           0.0025 0.202     2022-12
+    Maïs   brute       0.2167       0.2530        0.0075           0.0073 0.355     2020-03
+    Maïs centree       0.1785       0.1643       -0.0028          -0.0035 0.305     2020-03
+     Riz   brute       0.1479       0.1529        0.0016           0.0013 0.233     2020-08
+     Riz centree       0.1163       0.1193        0.0006           0.0002 0.191     2020-08
+
+== 2. SAISONNALITÉ (écart en % à la moyenne mobile 12 mois, prix médian national) ==
+Gari: plus haut en Juil (+6.6 %), plus bas en Mar (-3.9 %) ; amplitude 10.5 pts ; écart-type typique entre années 3.8 pts ; 5-6 années par mois
+Haricots: plus haut en Août (+7.4 %), plus bas en Déc (-10.1 %) ; amplitude 17.5 pts ; écart-type typique entre années 4.5 pts ; 5-6 années par mois
+Maïs: plus haut en Mai (+10.8 %), plus bas en Nov (-13.8 %) ; amplitude 24.6 pts ; écart-type typique entre années 5.7 pts ; 5-6 années par mois
+Riz: plus haut en Mai (+1.5 %), plus bas en Déc (-1.8 %) ; amplitude 3.3 pts ; écart-type typique entre années 1.7 pts ; 5-6 années par mois
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\analyse1_sans_filtre
+
+===== [11/23] mesurer_prix_figes --regle principale =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+
+== PART DES PRIX OBSERVÉS FIGÉS (séquence >= K mois identiques) ==
+
+K = 3 (en %) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020     24.8      27.2  16.5  61.8
+2021     18.9      13.5  19.7  65.0
+2022     36.7      15.4  24.4  54.2
+2023     40.6      19.9  17.9  58.7
+2024     28.3      13.0   6.4  52.9
+2025     24.5      16.9  21.7  37.1
+2026     24.1      21.8  27.1  40.6
+
+K = 6 (en %) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020      4.7       7.9   3.4  49.3
+2021      5.2       3.0   7.0  53.2
+2022     16.7       2.8   4.0  40.8
+2023     20.4       7.0   8.0  40.6
+2024     14.2       3.5   0.8  33.0
+2025     10.4       9.7  12.0  23.1
+2026     15.6       6.7   9.9  26.9
+
+Séquence la plus longue par produit (mois) : Gari 37, Haricots 16, Maïs 13, Riz 32
+
+15 couples les plus figés en 2025-2026 (% des mois, K = 6) :
+produit   marche                
+Gari      Bembèrèkè                 100.0
+Riz       Dantokpa                  100.0
+          Kétou                     100.0
+          Karimama                  100.0
+Gari      Zè                         95.0
+Riz       Tanguiéta                  88.0
+Maïs      Djougou                    82.0
+Riz       Ouando                     77.0
+Maïs      Dantokpa                   73.0
+Riz       Natitingou                 73.0
+Gari      Kétou                      73.0
+Haricots  Dantokpa                   73.0
+          Ahidahomè (Porto-Novo)     68.0
+Riz       Malanville (CBM)           68.0
+          Ahidahomè (Porto-Novo)     64.0
+
+== TEST : dispersion centrée, tous prix observés vs sans prix figés (K=6) ==
+produit           Gari                 Haricots                     Maïs                      Riz           
+variante tous_observes sans_figes tous_observes sans_figes tous_observes sans_figes tous_observes sans_figes
+date                                                                                                        
+2020             0.197      0.195         0.128      0.131         0.157      0.152         0.135      0.179
+2021             0.184      0.183         0.141      0.140         0.163      0.156         0.091      0.107
+2022             0.171      0.176         0.136      0.135         0.159      0.159         0.079      0.095
+2023             0.145      0.141         0.142      0.144         0.151      0.159         0.075      0.095
+2024             0.154      0.149         0.137      0.135         0.135      0.140         0.099      0.097
+2025             0.128      0.132         0.138      0.139         0.144      0.144         0.113      0.113
+2026             0.211      0.207         0.148      0.151         0.193      0.196         0.123      0.122
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\figes_principale
+
+===== [12/23] mesurer_prix_figes --regle stricte =====
+Règle de filtrage : stricte ; valeurs observées écartées : 29 (remplacées par c_ en série complète, vides en observés seuls)
+
+== PART DES PRIX OBSERVÉS FIGÉS (séquence >= K mois identiques) ==
+
+K = 3 (en %) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020     24.8      27.2  16.6  61.8
+2021     18.9      13.6  19.8  65.0
+2022     36.7      15.5  24.4  54.2
+2023     40.6      19.9  17.9  58.7
+2024     28.3      13.0   6.4  52.9
+2025     24.5      16.9  21.7  37.1
+2026     24.1      21.8  27.1  40.6
+
+K = 6 (en %) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020      4.7       7.9   3.4  49.3
+2021      5.2       3.0   7.0  53.2
+2022     16.7       2.8   4.0  40.8
+2023     20.4       7.0   8.0  40.6
+2024     14.2       3.5   0.8  33.0
+2025     10.4       9.7  12.0  23.1
+2026     15.6       6.7   9.9  26.9
+
+Séquence la plus longue par produit (mois) : Gari 37, Haricots 16, Maïs 13, Riz 32
+
+15 couples les plus figés en 2025-2026 (% des mois, K = 6) :
+produit   marche                
+Gari      Bembèrèkè                 100.0
+Riz       Dantokpa                  100.0
+          Kétou                     100.0
+          Karimama                  100.0
+Gari      Zè                         95.0
+Riz       Tanguiéta                  88.0
+Maïs      Djougou                    82.0
+Riz       Ouando                     77.0
+Maïs      Dantokpa                   73.0
+Riz       Natitingou                 73.0
+Gari      Kétou                      73.0
+Haricots  Dantokpa                   73.0
+          Ahidahomè (Porto-Novo)     68.0
+Riz       Malanville (CBM)           68.0
+          Ahidahomè (Porto-Novo)     64.0
+
+== TEST : dispersion centrée, tous prix observés vs sans prix figés (K=6) ==
+produit           Gari                 Haricots                     Maïs                      Riz           
+variante tous_observes sans_figes tous_observes sans_figes tous_observes sans_figes tous_observes sans_figes
+date                                                                                                        
+2020             0.197      0.194         0.127      0.130         0.156      0.151         0.135      0.179
+2021             0.183      0.181         0.140      0.139         0.162      0.154         0.091      0.107
+2022             0.171      0.176         0.132      0.131         0.159      0.159         0.079      0.095
+2023             0.145      0.141         0.138      0.140         0.151      0.159         0.075      0.095
+2024             0.154      0.149         0.138      0.135         0.135      0.140         0.099      0.097
+2025             0.128      0.133         0.138      0.139         0.144      0.143         0.113      0.113
+2026             0.211      0.208         0.148      0.151         0.193      0.196         0.123      0.122
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\figes_stricte
+
+===== [13/23] mesurer_prix_figes --regle sans_filtre =====
+Règle de filtrage : sans_filtre ; valeurs observées écartées : 0 (remplacées par c_ en série complète, vides en observés seuls)
+
+== PART DES PRIX OBSERVÉS FIGÉS (séquence >= K mois identiques) ==
+
+K = 3 (en %) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020     24.8      27.2  16.4  61.7
+2021     18.7      13.5  19.7  64.8
+2022     36.7      15.4  24.4  54.1
+2023     40.6      19.9  17.9  58.6
+2024     28.3      13.0   6.4  52.9
+2025     24.5      16.9  21.7  37.1
+2026     24.0      21.8  27.1  40.4
+
+K = 6 (en %) :
+produit  Gari  Haricots  Maïs   Riz
+annee                              
+2020      4.7       7.9   3.4  49.2
+2021      5.2       3.0   7.0  53.0
+2022     16.7       2.8   4.0  40.7
+2023     20.4       7.0   8.0  40.5
+2024     14.2       3.5   0.8  33.0
+2025     10.4       9.7  12.0  23.1
+2026     15.6       6.7   9.9  26.8
+
+Séquence la plus longue par produit (mois) : Gari 37, Haricots 16, Maïs 13, Riz 32
+
+15 couples les plus figés en 2025-2026 (% des mois, K = 6) :
+produit   marche                
+Gari      Bembèrèkè                 100.0
+Riz       Dantokpa                  100.0
+          Kétou                     100.0
+          Karimama                  100.0
+Gari      Zè                         95.0
+Maïs      Djougou                    82.0
+Riz       Tanguiéta                  78.0
+          Ouando                     77.0
+Maïs      Dantokpa                   73.0
+Riz       Natitingou                 73.0
+Gari      Kétou                      73.0
+Haricots  Dantokpa                   73.0
+          Ahidahomè (Porto-Novo)     68.0
+Riz       Malanville (CBM)           68.0
+          Ahidahomè (Porto-Novo)     64.0
+
+== TEST : dispersion centrée, tous prix observés vs sans prix figés (K=6) ==
+produit           Gari                 Haricots                     Maïs                      Riz           
+variante tous_observes sans_figes tous_observes sans_figes tous_observes sans_figes tous_observes sans_figes
+date                                                                                                        
+2020             0.197      0.195         0.128      0.131         0.196      0.193         0.141      0.187
+2021             0.208      0.206         0.141      0.140         0.166      0.159         0.097      0.116
+2022             0.173      0.176         0.136      0.136         0.161      0.161         0.082      0.099
+2023             0.146      0.142         0.142      0.144         0.152      0.160         0.078      0.100
+2024             0.154      0.150         0.137      0.135         0.135      0.141         0.099      0.098
+2025             0.130      0.136         0.139      0.140         0.141      0.139         0.113      0.113
+2026             0.213      0.210         0.148      0.151         0.191      0.194         0.127      0.126
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\figes_sans_filtre
+
+===== [14/23] inspecter_marches --regle principale =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Couples tracés : 9 sur 9
+Dans ces couples : valeurs écartées par la règle : 0 ; valeurs incertaines conservées : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\inspection_principale
+
+===== [15/23] stationnarite --regle toutes =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Spécification : log du prix (série complète), ADF et KPSS avec constante et tendance, retards ADF par AIC (max 6), seuil 5%
+Séries testées : 200 (4 produits), 81 à 81 mois
+
+Classement des séries en niveau, par produit :
+classe    contradictoire  indetermine  racine_unitaire  stationnaire
+produit                                                             
+Gari                   2           25               20             3
+Haricots               9           18               16             7
+Maïs                   3            4               40             3
+Riz                    2           11               33             4
+
+Part des séries où chaque test rejette son hypothèse nulle (%) :
+          ADF rejette (racine unitaire)  KPSS rejette (stationnarité)
+produit                                                              
+Gari                               10.0                          44.0
+Haricots                           32.0                          50.0
+Maïs                               12.0                          86.0
+Riz                                12.0                          70.0
+
+Séries classées racine_unitaire : 109 ; parmi elles, différence première stationnaire (ADF p < 0.05) : 106
+
+p-valeur ADF médiane par produit :
+produit
+Gari        0.278
+Haricots    0.120
+Maïs        0.298
+Riz         0.642
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\stationnarite_principale
+Règle de filtrage : stricte ; valeurs observées écartées : 29 (remplacées par c_ en série complète, vides en observés seuls)
+Spécification : log du prix (série complète), ADF et KPSS avec constante et tendance, retards ADF par AIC (max 6), seuil 5%
+Séries testées : 200 (4 produits), 81 à 81 mois
+
+Classement des séries en niveau, par produit :
+classe    contradictoire  indetermine  racine_unitaire  stationnaire
+produit                                                             
+Gari                   2           25               20             3
+Haricots               9           19               16             6
+Maïs                   3            4               40             3
+Riz                    2           11               33             4
+
+Part des séries où chaque test rejette son hypothèse nulle (%) :
+          ADF rejette (racine unitaire)  KPSS rejette (stationnarité)
+produit                                                              
+Gari                               10.0                          44.0
+Haricots                           30.0                          50.0
+Maïs                               12.0                          86.0
+Riz                                12.0                          70.0
+
+Séries classées racine_unitaire : 109 ; parmi elles, différence première stationnaire (ADF p < 0.05) : 106
+
+p-valeur ADF médiane par produit :
+produit
+Gari        0.283
+Haricots    0.120
+Maïs        0.298
+Riz         0.642
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\stationnarite_stricte
+Règle de filtrage : sans_filtre ; valeurs observées écartées : 0 (remplacées par c_ en série complète, vides en observés seuls)
+Spécification : log du prix (série complète), ADF et KPSS avec constante et tendance, retards ADF par AIC (max 6), seuil 5%
+Séries testées : 200 (4 produits), 81 à 81 mois
+
+Classement des séries en niveau, par produit :
+classe    contradictoire  indetermine  racine_unitaire  stationnaire
+produit                                                             
+Gari                   2           24               20             4
+Haricots               9           18               16             7
+Maïs                   4            4               39             3
+Riz                    3           11               32             4
+
+Part des séries où chaque test rejette son hypothèse nulle (%) :
+          ADF rejette (racine unitaire)  KPSS rejette (stationnarité)
+produit                                                              
+Gari                               12.0                          44.0
+Haricots                           32.0                          50.0
+Maïs                               14.0                          86.0
+Riz                                14.0                          70.0
+
+Séries classées racine_unitaire : 107 ; parmi elles, différence première stationnaire (ADF p < 0.05) : 104
+
+p-valeur ADF médiane par produit :
+produit
+Gari        0.259
+Haricots    0.120
+Maïs        0.298
+Riz         0.582
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\stationnarite_sans_filtre
+
+===== [16/23] stationnarite --regle principale --deterministe c =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Spécification : log du prix (série complète), ADF et KPSS avec constante seule, retards ADF par AIC (max 6), seuil 5%
+Séries testées : 200 (4 produits), 81 à 81 mois
+
+Classement des séries en niveau, par produit :
+classe    contradictoire  indetermine  racine_unitaire  stationnaire
+produit                                                             
+Gari                   2           31               10             7
+Haricots               3           19                5            23
+Maïs                   0           33               10             7
+Riz                    2           12               34             2
+
+Part des séries où chaque test rejette son hypothèse nulle (%) :
+          ADF rejette (racine unitaire)  KPSS rejette (stationnarité)
+produit                                                              
+Gari                               18.0                          24.0
+Haricots                           52.0                          16.0
+Maïs                               14.0                          20.0
+Riz                                 8.0                          72.0
+
+Séries classées racine_unitaire : 59 ; parmi elles, différence première stationnaire (ADF p < 0.05) : 58
+
+p-valeur ADF médiane par produit :
+produit
+Gari        0.158
+Haricots    0.040
+Maïs        0.183
+Riz         0.425
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\stationnarite_c_principale
+
+===== [17/23] cointegration --regle toutes =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 43/43, Maïs 47/47, Riz 46/46
+Spécification : Johansen (trace, constante, 2 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 4100 (dont 1618 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         190          44.7    16.8
+Haricots     120          56.7    27.5
+Maïs         780          74.5    64.1
+Riz          528          18.8    11.6
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari        1081          50.3    19.0
+Haricots     903          76.6    49.4
+Maïs        1081          71.2    56.4
+Riz         1035          21.5    10.4
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    46.5      67.4  85.8  17.5
+100-250 km  46.6      42.0  52.3  14.5
+250-400 km  52.6      66.7  69.2  26.3
+>= 400 km    5.9       NaN  85.5  18.6
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    25.6      34.9  68.8  14.6
+100-250 km  16.4      14.0  51.7   8.2
+250-400 km  14.0      40.7  59.3  11.1
+>= 400 km    5.9       NaN  74.7   9.7
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 81 mois, le test rejette à tort dans 15.4 % des cas (Johansen) et 0.6 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_principale
+Règle de filtrage : stricte ; valeurs observées écartées : 29 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 44/44, Maïs 47/47, Riz 46/46
+Spécification : Johansen (trace, constante, 2 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 4143 (dont 1618 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         190          44.2    15.3
+Haricots     120          56.7    27.5
+Maïs         780          74.7    64.6
+Riz          528          18.8    11.6
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari        1081          49.9    18.5
+Haricots     946          76.4    49.2
+Maïs        1081          71.3    56.5
+Riz         1035          21.5    10.4
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    44.2      67.4  85.4  17.5
+100-250 km  46.6      42.0  54.1  14.5
+250-400 km  52.6      66.7  69.2  26.3
+>= 400 km    5.9       NaN  85.5  18.6
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    25.6      34.9  68.8  14.6
+100-250 km  16.4      14.0  54.1   8.2
+250-400 km   8.8      40.7  58.8  11.1
+>= 400 km    5.9       NaN  75.3   9.7
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 81 mois, le test rejette à tort dans 15.4 % des cas (Johansen) et 0.6 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_stricte
+Règle de filtrage : sans_filtre ; valeurs observées écartées : 0 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 46/46, Haricots 43/43, Maïs 47/47, Riz 46/46
+Spécification : Johansen (trace, constante, 2 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 4054 (dont 1547 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         190          45.3    17.4
+Haricots     120          56.7    27.5
+Maïs         741          74.5    65.0
+Riz          496          20.0    11.7
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari        1035          51.6    19.7
+Haricots     903          76.4    49.7
+Maïs        1081          69.8    56.4
+Riz         1035          28.7    11.3
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    48.8      67.4  86.0  19.1
+100-250 km  46.6      42.0  51.2  15.7
+250-400 km  52.6      66.7  68.6  25.2
+>= 400 km    5.9       NaN  85.7  20.6
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   258  188
+100-250 km    73        50   160  108
+250-400 km    57        27   169  103
+>= 400 km     17         0   154   97
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    27.9      34.9  69.8  14.4
+100-250 km  16.4      14.0  51.9   9.3
+250-400 km  14.0      40.7  60.9   9.7
+>= 400 km    5.9       NaN  75.3  11.3
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   258  188
+100-250 km    73        50   160  108
+250-400 km    57        27   169  103
+>= 400 km     17         0   154   97
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 81 mois, le test rejette à tort dans 15.4 % des cas (Johansen) et 0.6 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_sans_filtre
+
+===== [18/23] cointegration --regle toutes --retards 1 =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 43/43, Maïs 47/47, Riz 46/46
+Spécification : Johansen (trace, constante, 1 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 4100 (dont 1618 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         190          61.1    16.8
+Haricots     120          84.2    27.5
+Maïs         780          85.0    64.1
+Riz          528          24.1    11.6
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari        1081          64.1    19.0
+Haricots     903          92.5    49.4
+Maïs        1081          83.5    56.4
+Riz         1035          27.1    10.4
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    72.1      90.7  93.5  27.2
+100-250 km  58.9      78.0  72.1  15.5
+250-400 km  66.7      85.2  78.0  31.3
+>= 400 km   23.5       NaN  92.8  20.4
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    25.6      34.9  68.8  14.6
+100-250 km  16.4      14.0  51.7   8.2
+250-400 km  14.0      40.7  59.3  11.1
+>= 400 km    5.9       NaN  74.7   9.7
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 81 mois, le test rejette à tort dans 11.8 % des cas (Johansen) et 0.6 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_k1_principale
+Règle de filtrage : stricte ; valeurs observées écartées : 29 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 44/44, Maïs 47/47, Riz 46/46
+Spécification : Johansen (trace, constante, 1 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 4143 (dont 1618 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         190          58.9    15.3
+Haricots     120          84.2    27.5
+Maïs         780          84.7    64.6
+Riz          528          24.1    11.6
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari        1081          63.5    18.5
+Haricots     946          90.9    49.2
+Maïs        1081          83.3    56.5
+Riz         1035          27.1    10.4
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    67.4      90.7  93.1  27.2
+100-250 km  57.5      78.0  71.5  15.5
+250-400 km  66.7      85.2  78.0  31.3
+>= 400 km   17.6       NaN  92.8  20.4
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    25.6      34.9  68.8  14.6
+100-250 km  16.4      14.0  54.1   8.2
+250-400 km   8.8      40.7  58.8  11.1
+>= 400 km    5.9       NaN  75.3   9.7
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 81 mois, le test rejette à tort dans 11.8 % des cas (Johansen) et 0.6 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_k1_stricte
+Règle de filtrage : sans_filtre ; valeurs observées écartées : 0 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 46/46, Haricots 43/43, Maïs 47/47, Riz 46/46
+Spécification : Johansen (trace, constante, 1 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 4054 (dont 1547 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         190          60.5    17.4
+Haricots     120          84.2    27.5
+Maïs         741          86.2    65.0
+Riz          496          29.8    11.7
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari        1035          64.0    19.7
+Haricots     903          92.6    49.7
+Maïs        1081          85.0    56.4
+Riz         1035          37.7    11.3
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    72.1      90.7  94.2  33.5
+100-250 km  58.9      78.0  72.5  16.7
+250-400 km  64.9      85.2  79.3  38.8
+>= 400 km   23.5       NaN  94.8  27.8
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   258  188
+100-250 km    73        50   160  108
+250-400 km    57        27   169  103
+>= 400 km     17         0   154   97
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    27.9      34.9  69.8  14.4
+100-250 km  16.4      14.0  51.9   9.3
+250-400 km  14.0      40.7  60.9   9.7
+>= 400 km    5.9       NaN  75.3  11.3
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   258  188
+100-250 km    73        50   160  108
+250-400 km    57        27   169  103
+>= 400 km     17         0   154   97
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 81 mois, le test rejette à tort dans 11.8 % des cas (Johansen) et 0.6 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_k1_sans_filtre
+
+===== [19/23] cointegration --regle principale --echantillon A =====
+Règle de filtrage : principale ; valeurs observées écartées : 9 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : A, 55 mois, 2022-04 à 2026-10 ; série complète
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 43/43, Maïs 47/47, Riz 46/46
+Spécification : Johansen (trace, constante, 2 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 4100 (dont 1618 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         190          32.6    14.2
+Haricots     120          31.7    21.7
+Maïs         780          36.9    48.1
+Riz          528          14.6     8.9
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari        1081          27.1    16.2
+Haricots     903          50.3    29.0
+Maïs        1081          38.8    42.5
+Riz         1035          13.9     7.1
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    27.9      39.5  50.8  16.5
+100-250 km  37.0      22.0  28.5  12.7
+250-400 km  38.6      37.0  23.6  18.2
+>= 400 km    5.9       NaN  38.6   9.7
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    30.2      34.9  59.2  12.6
+100-250 km   6.8       8.0  35.5   8.2
+250-400 km  15.8      25.9  39.6   5.1
+>= 400 km    0.0       NaN  53.0   6.2
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      43        43   260  206
+100-250 km    73        50   172  110
+250-400 km    57        27   182   99
+>= 400 km     17         0   166  113
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 55 mois, le test rejette à tort dans 13.2 % des cas (Johansen) et 2.2 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_A_principale
+
+===== [20/23] cointegration --regle principale --observes =====
+Règle de filtrage : principale ; valeurs observées écartées : 9 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : A, 55 mois, 2022-04 à 2026-10 ; prix observés seuls
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 36/47, Haricots 38/43, Maïs 39/47, Riz 36/46
+Spécification : Johansen (trace, constante, 2 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
+Paires testées : 2704 (dont 1108 dans le jeu principal)
+
+JEU PRINCIPAL (deux séries racine_unitaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari          91          15.4    14.3
+Haricots     105          30.5    21.0
+Maïs         561          38.7    47.1
+Riz          351          10.5     9.7
+
+JEU LARGE (aucune série stationnaire) : part de paires cointégrées (%)
+          paires  johansen_pct  eg_pct
+produit                               
+Gari         630          21.7    15.7
+Haricots     703          50.2    28.0
+Maïs         741          42.1    42.9
+Riz          630          11.1     7.1
+
+Jeu principal, Johansen : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    12.5      40.5  52.7  11.1
+100-250 km  10.0      19.6  26.8  14.1
+250-400 km  28.0      35.3  23.4   5.6
+>= 400 km    8.3       NaN  41.4   9.8
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      24        42   207  144
+100-250 km    30        46   127   71
+250-400 km    25        17   111   54
+>= 400 km     12         0   116   82
+
+Jeu principal, Engle-Granger : part cointégrée (%) selon la distance
+produit     Gari  Haricots  Maïs   Riz
+classe_km                             
+< 100 km    20.8      35.7  56.5  13.2
+100-250 km  13.3       4.3  29.1  11.3
+250-400 km  16.0      29.4  36.9   5.6
+>= 400 km    0.0       NaN  59.5   4.9
+nombre de paires :
+produit     Gari  Haricots  Maïs  Riz
+classe_km                            
+< 100 km      24        42   207  144
+100-250 km    30        46   127   71
+250-400 km    25        17   111   54
+>= 400 km     12         0   116   82
+
+CALIBRATION : sur 500 paires de marches aléatoires indépendantes de 55 mois, le test rejette à tort dans 13.2 % des cas (Johansen) et 2.2 % (Engle-Granger) ; valeur attendue : 5%
+Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_A_obs_principale
+
+===== [21/23] vecm =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+VECM : 2 différences retardées, constante dans la relation ; paires retenues : Johansen ET Engle-Granger
+Demi-vie approchée, valable seulement parmi les paires retenues.
+
+PAR PRODUIT
+ produit  paires  retenues  part_retenue_pct  rho<=0  rho>=1  avec_demi_vie demi_vie_mediane_mois
+    Gari     190        29              15.3       0       0             29                   1.2
+Haricots     120        32              26.7       0       0             32                   0.9
+    Maïs     780       457              58.6       5       0            452                   0.9
+     Riz     528        43               8.1       0       0             43                   1.2
+
+PAR PRODUIT ET DISTANCE
+ produit  classe_km  paires  retenues  part_retenue_pct  rho<=0  rho>=1  avec_demi_vie demi_vie_mediane_mois
+    Gari   < 100 km      43         9              20.9       0       0              9           < 10 paires
+    Gari 100-250 km      73        11              15.1       0       0             11                   1.3
+    Gari 250-400 km      57         8              14.0       0       0              8           < 10 paires
+    Gari  >= 400 km      17         1               5.9       0       0              1           < 10 paires
+Haricots   < 100 km      43        15              34.9       0       0             15                   0.8
+Haricots 100-250 km      50         6              12.0       0       0              6           < 10 paires
+Haricots 250-400 km      27        11              40.7       0       0             11                   1.0
+    Maïs   < 100 km     260       173              66.5       3       0            170                   0.9
+    Maïs 100-250 km     172        67              39.0       1       0             66                   1.0
+    Maïs 250-400 km     182       101              55.5       0       0            101                   1.0
+    Maïs  >= 400 km     166       116              69.9       1       0            115                   0.9
+     Riz   < 100 km     206        18               8.7       0       0             18                   1.0
+     Riz 100-250 km     110         7               6.4       0       0              7           < 10 paires
+     Riz 250-400 km      99         9               9.1       0       0              9           < 10 paires
+     Riz  >= 400 km     113         9               8.0       0       0              9           < 10 paires
+
+Estimations impossibles : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\vecm_principale
+
+===== [22/23] vecm --retards 1 =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+VECM : 1 différences retardées, constante dans la relation ; paires retenues : Johansen ET Engle-Granger
+Demi-vie approchée, valable seulement parmi les paires retenues.
+
+PAR PRODUIT
+ produit  paires  retenues  part_retenue_pct  rho<=0  rho>=1  avec_demi_vie demi_vie_mediane_mois
+    Gari     190        32              16.8       0       0             32                   1.3
+Haricots     120        33              27.5       0       0             33                   0.9
+    Maïs     780       496              63.6       0       0            496                   1.0
+     Riz     528        49               9.3       0       0             49                   1.3
+
+PAR PRODUIT ET DISTANCE
+ produit  classe_km  paires  retenues  part_retenue_pct  rho<=0  rho>=1  avec_demi_vie demi_vie_mediane_mois
+    Gari   < 100 km      43        11              25.6       0       0             11                   1.0
+    Gari 100-250 km      73        12              16.4       0       0             12                   1.5
+    Gari 250-400 km      57         8              14.0       0       0              8           < 10 paires
+    Gari  >= 400 km      17         1               5.9       0       0              1           < 10 paires
+Haricots   < 100 km      43        15              34.9       0       0             15                   0.8
+Haricots 100-250 km      50         7              14.0       0       0              7           < 10 paires
+Haricots 250-400 km      27        11              40.7       0       0             11                   0.8
+    Maïs   < 100 km     260       179              68.8       0       0            179                   0.9
+    Maïs 100-250 km     172        87              50.6       0       0             87                   1.2
+    Maïs 250-400 km     182       107              58.8       0       0            107                   1.0
+    Maïs  >= 400 km     166       123              74.1       0       0            123                   1.0
+     Riz   < 100 km     206        26              12.6       0       0             26                   1.3
+     Riz 100-250 km     110         7               6.4       0       0              7           < 10 paires
+     Riz 250-400 km      99         9               9.1       0       0              9           < 10 paires
+     Riz  >= 400 km     113         7               6.2       0       0              7           < 10 paires
+
+Estimations impossibles : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\vecm_k1_principale
+
+===== [23/23] vecm --selection johansen =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+VECM : 2 différences retardées, constante dans la relation ; paires retenues : Johansen seul
+Demi-vie approchée, valable seulement parmi les paires retenues.
+
+PAR PRODUIT
+ produit  paires  retenues  part_retenue_pct  rho<=0  rho>=1  avec_demi_vie demi_vie_mediane_mois
+    Gari     190        85              44.7       0       0             85                   2.1
+Haricots     120        68              56.7       0       0             68                   1.3
+    Maïs     780       581              74.5       5       0            576                   1.0
+     Riz     528        99              18.8       0       0             99                   1.5
+
+PAR PRODUIT ET DISTANCE
+ produit  classe_km  paires  retenues  part_retenue_pct  rho<=0  rho>=1  avec_demi_vie demi_vie_mediane_mois
+    Gari   < 100 km      43        20              46.5       0       0             20                   1.5
+    Gari 100-250 km      73        34              46.6       0       0             34                   2.2
+    Gari 250-400 km      57        30              52.6       0       0             30                   2.4
+    Gari  >= 400 km      17         1               5.9       0       0              1           < 10 paires
+Haricots   < 100 km      43        29              67.4       0       0             29                   1.0
+Haricots 100-250 km      50        21              42.0       0       0             21                   2.1
+Haricots 250-400 km      27        18              66.7       0       0             18                   1.0
+    Maïs   < 100 km     260       223              85.8       3       0            220                   1.0
+    Maïs 100-250 km     172        90              52.3       1       0             89                   1.2
+    Maïs 250-400 km     182       126              69.2       0       0            126                   1.0
+    Maïs  >= 400 km     166       142              85.5       1       0            141                   1.0
+     Riz   < 100 km     206        36              17.5       0       0             36                   1.3
+     Riz 100-250 km     110        16              14.5       0       0             16                   1.5
+     Riz 250-400 km      99        26              26.3       0       0             26                   1.5
+     Riz  >= 400 km     113        21              18.6       0       0             21                   1.7
+
+Estimations impossibles : 0
+
+Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\vecm_johansen_principale

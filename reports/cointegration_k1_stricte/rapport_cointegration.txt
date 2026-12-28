@@ -1,4 +1,6 @@
 Règle de filtrage : stricte ; valeurs observées écartées : 29 (remplacées par c_ en série complète, vides en observés seuls)
+Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
+Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 44/44, Maïs 47/47, Riz 46/46
 Spécification : Johansen (trace, constante, 1 différences retardées) en principal, Engle-Granger (deux sens, p-valeur la plus grande) en robustesse, seuil 5%
 Paires testées : 4143 (dont 1618 dans le jeu principal)
 
