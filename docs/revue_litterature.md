@@ -37,3 +37,22 @@ https://doi.org/10.1093/jae/ejk008
 **Limites.** [À COMPLÉTER avec le texte complet].
 
 **Lien avec AgroVoix.** Nos demi-vies d'environ 1 mois (paires cointégrées seulement) ne sont pas directement comparables : la mesure de la vitesse, les données et la période de cette étude restent à vérifier.
+
+## Fiche 3 : Kpenavoun Chogou, Adégbidi et Lebailly (2013)
+
+*L'impact d'un Système Public d'Information sur l'intégration et l'efficacité des marchés : une application du modèle « Parity Bounds » au cas du maïs au Bénin.* BASE, 17(2), 332-343.
+https://popups.uliege.be/1780-4507/index.php?id=9914
+
+Fiche rédigée avec l'assistant IA à partir du texte en ligne (tableaux en images non lus). À relire par le porteur.
+
+**Question.** Le système public d'information sur les marchés (SPIM) a-t-il amélioré l'intégration et l'efficacité du marché du maïs ?
+
+**Données.** Sept marchés (les mêmes que Lutz et al.), prix de détail mensuels de l'ONASA, quatre périodes entre 1988 et 2007. Flux de maïs (2000-2007), coûts de transfert estimés à partir d'une enquête et de l'indice des prix, enquêtes auprès de commerçants et de producteurs.
+
+**Méthode.** Modèle « Parity Bounds » : il classe les écarts de prix comme égaux, inférieurs ou supérieurs au coût de transfert, période par période.
+
+**Résultat.** Le SPIM n'a pas amélioré significativement l'intégration. L'autarcie a reculé (61 % à 16 %), mais le taux d'arbitrage aussi (81 % à 35 %) : les occasions d'échange sont moins bien exploitées. Les auteurs relient les limites du SPIM au manque de formation, aux barrières d'entrée et à la collusion des commerçants.
+
+**Limites signalées par les auteurs.** Les résultats dépendent d'hypothèses de distribution. Le modèle ne décrit pas la dynamique d'ajustement et traite des écarts de court terme comme de l'inefficacité.
+
+**Lien avec AgroVoix.** Nous n'avons ni flux ni coûts de transfert : nous ne pouvons pas appliquer ce modèle ni comparer nos seuils à des coûts mesurés. À noter comme limite.
