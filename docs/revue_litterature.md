@@ -56,3 +56,22 @@ Fiche rédigée avec l'assistant IA à partir du texte en ligne (tableaux en ima
 **Limites signalées par les auteurs.** Les résultats dépendent d'hypothèses de distribution. Le modèle ne décrit pas la dynamique d'ajustement et traite des écarts de court terme comme de l'inefficacité.
 
 **Lien avec AgroVoix.** Nous n'avons ni flux ni coûts de transfert : nous ne pouvons pas appliquer ce modèle ni comparer nos seuils à des coûts mesurés. À noter comme limite.
+
+## Fiche 4 : Ahohounkpanzon (2014)
+
+*Analyse de l'intégration des marchés de niébé dans le Centre et le Sud du Bénin.* Revue d'Économie Théorique et Appliquée, 4(1), 97-112.
+https://doi.org/10.62519/reta.v4n1a6
+
+Fiche rédigée avec l'assistant IA à partir de l'article. À relire par le porteur.
+
+**Question.** Les marchés du niébé rouge sont-ils intégrés à court et à long terme ?
+
+**Données.** Neuf marchés du Centre et du Sud, prix de détail mensuels de l'ONASA, 1994-2003 (120 mois), complétés par des entretiens avec les intermédiaires.
+
+**Méthode.** Modèle à correction d'erreurs de Ravallion, dix paires, avec Dantokpa ou Ouando comme marché de référence, et une tendance. Indice d'intégration adapté de Timmer.
+
+**Résultat.** Intégration partielle : la dynamique propre à chaque marché domine, et les indices d'intégration vont de très faible à moyen.
+
+**Limites (relevées à la lecture).** Le texte donne d'abord 7 coefficients significatifs à long terme et 6 à court terme, puis l'inverse (7 cas à court terme, 6 à long terme). Des seuils de 1 %, 5 % et 10 % sont mélangés. Le Nord n'est pas couvert.
+
+**Lien avec AgroVoix.** Même famille de modèle que la nôtre, mais autre période et autre marché de référence (nous avons écarté Dantokpa pour ses prix figés dans nos données). Vérifier que nos « haricots » désignent bien le niébé, et quelle variété, avant de comparer.
