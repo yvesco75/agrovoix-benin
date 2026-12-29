@@ -1,0 +1,33 @@
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Ravallion : marché central Bohicon, 81 mois, seuil 5%
+
+PAR PRODUIT (% de marchés)
+ produit  marches coupe_pct complet_mois_pct complet_long_pct
+    Gari       49      69.4              0.0             65.3
+Haricots       49      20.4              0.0             77.6
+    Maïs       49      16.3              0.0             79.6
+     Riz       49      79.6              0.0             73.5
+
+PAR PRODUIT ET DISTANCE AU CENTRAL
+ produit  classe_km  marches coupe_pct complet_mois_pct complet_long_pct
+    Gari   < 100 km       31      61.3              0.0             61.3
+    Gari 100-250 km        4      < 10             < 10             < 10
+    Gari 250-400 km       10      70.0              0.0             70.0
+    Gari  >= 400 km        4      < 10             < 10             < 10
+Haricots   < 100 km       31       0.0              0.0             67.7
+Haricots 100-250 km        4      < 10             < 10             < 10
+Haricots 250-400 km       10      30.0              0.0            100.0
+Haricots  >= 400 km        4      < 10             < 10             < 10
+    Maïs   < 100 km       31      12.9              0.0             74.2
+    Maïs 100-250 km        4      < 10             < 10             < 10
+    Maïs 250-400 km       10      30.0              0.0             80.0
+    Maïs  >= 400 km        4      < 10             < 10             < 10
+     Riz   < 100 km       31      77.4              0.0             74.2
+     Riz 100-250 km        4      < 10             < 10             < 10
+     Riz 250-400 km       10      70.0              0.0             60.0
+     Riz  >= 400 km        4      < 10             < 10             < 10
+
+CALIBRATION (1000 paires fictives par cas, % classés dans chaque cas)
+                    coupe  complet_mois  complet_long
+sans lien            88.4           0.0          78.3
+parfaitement liées    0.0          95.1          95.1
