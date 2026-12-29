@@ -31,7 +31,8 @@ ETAPES = (
        ["cointegration", "--regle", "principale", "--echantillon", "A"],
        ["cointegration", "--regle", "principale", "--observes"],
        ["vecm"], ["vecm", "--retards", "1"], ["vecm", "--selection", "johansen"],
-       ["ravallion"], ["ravallion", "--central", "Parakou"]]
+       ["ravallion"], ["ravallion", "--central", "Parakou"],
+       ["tar"], ["tar", "--central", "Parakou"]]
 )
 
 
