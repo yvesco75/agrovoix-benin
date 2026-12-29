@@ -74,4 +74,4 @@ Fiche rédigée avec l'assistant IA à partir de l'article. À relire par le por
 
 **Limites (relevées à la lecture).** Le texte donne d'abord 7 coefficients significatifs à long terme et 6 à court terme, puis l'inverse (7 cas à court terme, 6 à long terme). Des seuils de 1 %, 5 % et 10 % sont mélangés. Le Nord n'est pas couvert.
 
-**Lien avec AgroVoix.** Même famille de modèle que la nôtre, mais autre période et autre marché de référence (nous avons écarté Dantokpa pour ses prix figés dans nos données). Vérifier que nos « haricots » désignent bien le niébé, et quelle variété, avant de comparer.
+**Lien avec AgroVoix.** Même famille de modèle que la nôtre, mais autre période et autre marché de référence (nous avons écarté Dantokpa pour ses prix figés dans nos données). Le catalogue de la Banque mondiale désigne notre produit « Beans (white) » (haricots blancs), alors que l'article étudie le niébé rouge : les résultats ne sont pas directement comparables.
