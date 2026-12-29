@@ -75,3 +75,16 @@ Fiche rédigée avec l'assistant IA à partir de l'article. À relire par le por
 **Limites (relevées à la lecture).** Le texte donne d'abord 7 coefficients significatifs à long terme et 6 à court terme, puis l'inverse (7 cas à court terme, 6 à long terme). Des seuils de 1 %, 5 % et 10 % sont mélangés. Le Nord n'est pas couvert.
 
 **Lien avec AgroVoix.** Même famille de modèle que la nôtre, mais autre période et autre marché de référence (nous avons écarté Dantokpa pour ses prix figés dans nos données). Le catalogue de la Banque mondiale désigne notre produit « Beans (white) » (haricots blancs), alors que l'article étudie le niébé rouge : les résultats ne sont pas directement comparables.
+
+## Synthèse provisoire (29 décembre 2026)
+
+**Ce que disent les quatre études.** Sur le maïs, les marchés paraissent liés à long terme, mais l'ajustement est lent (Lutz et al., résumé seulement). Les preuves de seuils sont mitigées (Pede et McKenzie) et le système public d'information n'a pas significativement amélioré l'intégration (Kpenavoun Chogou et al.). Sur le niébé rouge, l'intégration est partielle (Ahohounkpanzon).
+
+**Ce qui les sépare d'AgroVoix.** Leurs données s'arrêtent au plus tard en 2007 et viennent de l'ONASA. Les nôtres couvrent 2020-2026, quatre produits et une source en partie imputée. Les méthodes, les marchés et les produits diffèrent : les résultats ne se comparent pas directement.
+
+**Apport possible, à confirmer.** Étudier sur une période récente quatre produits et une cinquantaine de marchés, en montrant la sensibilité des résultats aux tests, au filtrage et au marché central.
+
+**Ce qui manque.** La recherche est encore courte et ne permet pas de dire qu'aucune autre étude n'existe. À lire :
+- la transmission des prix sur les marchés vivriers au Bénin, 1990-2005 (Fiamohe et Henry) : https://regionetdeveloppement.univ-tln.fr/wp-content/uploads/11-Fiamohe_Henry.pdf
+- la transmission du prix du riz de Thaïlande vers le Bénin, le Mali et le Sénégal : https://doi.org/10.1080/15228916.2015.1059159
+- des travaux sur le gari, non trouvés à ce stade.
