@@ -1,6 +1,6 @@
 Python 3.13.3 ; numpy 2.2.6 ; pandas 2.3.1 ; statsmodels 0.14.5 ; matplotlib 3.10.5
 
-===== [1/27] audit_donnees =====
+===== [1/28] audit_donnees =====
 == 1. STRUCTURE ==
 Lignes : 12428 | colonnes : 172
 Marchés (hors 'Market Average') : 51
@@ -54,7 +54,7 @@ index_confidence_score : [0.89]
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\audit
 
-===== [2/27] explore_prix =====
+===== [2/28] explore_prix =====
 Période : 2020-01 -> 2026-10 (82 mois), 51 marchés
 
 [Maïs] marchés avec >= 80 % de mois observés : 50/51 | médiane des prix observés : 202 FCFA/kg
@@ -75,7 +75,7 @@ Période : 2020-01 -> 2026-10 (82 mois), 51 marchés
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\exploration
 
-===== [3/27] choix_seuil =====
+===== [3/28] choix_seuil =====
 Observations comparables : 15842
 Part de rapports exactement égaux à 1 : 91.7%
 Quantiles du rapport (0,1 % ; 1 % ; 5 % ; 50 % ; 95 % ; 99 % ; 99,9 %) :
@@ -116,7 +116,7 @@ Tchaourou      1
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\seuil
 
-===== [4/27] construire_panel =====
+===== [4/28] construire_panel =====
 RAPPORT DU PANEL (v3)
 ============================================================
 Lignes : 16200  (attendu 16200)
@@ -220,7 +220,7 @@ Haricots Tchaourou 2023-01    203.64  316.60
 Panel écrit : data/processed/panel_prix_4produits.csv
 Rapport : reports/panel/rapport_panel.txt
 
-===== [5/27] revue_manuelle =====
+===== [5/28] revue_manuelle =====
 == ÉTAPE 1 : panel contre reports/seuil ==
 Valeurs hors_serre == 1 dans le panel : 55
 Valeurs dans reports/seuil/observations_hors_seuil_serre.csv : 52
@@ -346,7 +346,7 @@ Valeurs hors seuil serré (détail) :
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\revue_manuelle
 
-===== [6/27] distribution_trust =====
+===== [6/28] distribution_trust =====
 Panel : 16200 lignes, trust renseigné sur 16200
 
 Résumé de trust (toutes lignes) :
@@ -396,7 +396,7 @@ observe
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\trust
 
-===== [7/27] distances_marches =====
+===== [7/28] distances_marches =====
 Marchés avec coordonnées : 51 ; paires : 1275
 Marchés sans coordonnées : aucun
 
@@ -432,7 +432,7 @@ Marchés du panel sans coordonnées : aucun
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\data\processed et D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\distances
 
-===== [8/27] analyse_dispersion_saison --regle principale =====
+===== [8/28] analyse_dispersion_saison --regle principale =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 Panel : 50 marchés, 81 mois, 2020-02 -> 2026-10
 
@@ -455,7 +455,7 @@ Riz: plus haut en Mai (+1.5 %), plus bas en Déc (-1.7 %) ; amplitude 3.3 pts ; 
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\analyse1_principale
 
-===== [9/27] analyse_dispersion_saison --regle stricte =====
+===== [9/28] analyse_dispersion_saison --regle stricte =====
 Règle de filtrage : stricte ; valeurs observées écartées : 29 (remplacées par c_ en série complète, vides en observés seuls)
 Panel : 50 marchés, 81 mois, 2020-02 -> 2026-10
 
@@ -478,7 +478,7 @@ Riz: plus haut en Mai (+1.5 %), plus bas en Déc (-1.7 %) ; amplitude 3.3 pts ; 
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\analyse1_stricte
 
-===== [10/27] analyse_dispersion_saison --regle sans_filtre =====
+===== [10/28] analyse_dispersion_saison --regle sans_filtre =====
 Règle de filtrage : sans_filtre ; valeurs observées écartées : 0 (remplacées par c_ en série complète, vides en observés seuls)
 Panel : 50 marchés, 81 mois, 2020-02 -> 2026-10
 
@@ -501,7 +501,7 @@ Riz: plus haut en Mai (+1.5 %), plus bas en Déc (-1.8 %) ; amplitude 3.3 pts ; 
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\analyse1_sans_filtre
 
-===== [11/27] mesurer_prix_figes --regle principale =====
+===== [11/28] mesurer_prix_figes --regle principale =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 
 == PART DES PRIX OBSERVÉS FIGÉS (séquence >= K mois identiques) ==
@@ -562,7 +562,7 @@ date
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\figes_principale
 
-===== [12/27] mesurer_prix_figes --regle stricte =====
+===== [12/28] mesurer_prix_figes --regle stricte =====
 Règle de filtrage : stricte ; valeurs observées écartées : 29 (remplacées par c_ en série complète, vides en observés seuls)
 
 == PART DES PRIX OBSERVÉS FIGÉS (séquence >= K mois identiques) ==
@@ -623,7 +623,7 @@ date
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\figes_stricte
 
-===== [13/27] mesurer_prix_figes --regle sans_filtre =====
+===== [13/28] mesurer_prix_figes --regle sans_filtre =====
 Règle de filtrage : sans_filtre ; valeurs observées écartées : 0 (remplacées par c_ en série complète, vides en observés seuls)
 
 == PART DES PRIX OBSERVÉS FIGÉS (séquence >= K mois identiques) ==
@@ -684,14 +684,14 @@ date
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\figes_sans_filtre
 
-===== [14/27] inspecter_marches --regle principale =====
+===== [14/28] inspecter_marches --regle principale =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 Couples tracés : 9 sur 9
 Dans ces couples : valeurs écartées par la règle : 0 ; valeurs incertaines conservées : 0
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\inspection_principale
 
-===== [15/27] stationnarite --regle toutes =====
+===== [15/28] stationnarite --regle toutes =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 Spécification : log du prix (série complète), ADF et KPSS avec constante et tendance, retards ADF par AIC (max 6), seuil 5%
 Séries testées : 200 (4 produits), 81 à 81 mois
@@ -783,7 +783,7 @@ Riz         0.582
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\stationnarite_sans_filtre
 
-===== [16/27] stationnarite --regle principale --deterministe c =====
+===== [16/28] stationnarite --regle principale --deterministe c =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 Spécification : log du prix (série complète), ADF et KPSS avec constante seule, retards ADF par AIC (max 6), seuil 5%
 Séries testées : 200 (4 produits), 81 à 81 mois
@@ -815,7 +815,7 @@ Riz         0.425
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\stationnarite_c_principale
 
-===== [17/27] cointegration --regle toutes =====
+===== [17/28] cointegration --regle toutes =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
 Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 43/43, Maïs 47/47, Riz 46/46
@@ -985,7 +985,7 @@ Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_sans_filtre
 
-===== [18/27] cointegration --regle toutes --retards 1 =====
+===== [18/28] cointegration --regle toutes --retards 1 =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 Échantillon : complet, 81 mois, 2020-02 à 2026-10 ; série complète
 Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 43/43, Maïs 47/47, Riz 46/46
@@ -1155,7 +1155,7 @@ Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_k1_sans_filtre
 
-===== [19/27] cointegration --regle principale --echantillon A =====
+===== [19/28] cointegration --regle principale --echantillon A =====
 Règle de filtrage : principale ; valeurs observées écartées : 9 (remplacées par c_ en série complète, vides en observés seuls)
 Échantillon : A, 55 mois, 2022-04 à 2026-10 ; série complète
 Séries gardées (sans mois manquant) / séries du jeu large : Gari 47/47, Haricots 43/43, Maïs 47/47, Riz 46/46
@@ -1213,7 +1213,7 @@ Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_A_principale
 
-===== [20/27] cointegration --regle principale --observes =====
+===== [20/28] cointegration --regle principale --observes =====
 Règle de filtrage : principale ; valeurs observées écartées : 9 (remplacées par c_ en série complète, vides en observés seuls)
 Échantillon : A, 55 mois, 2022-04 à 2026-10 ; prix observés seuls
 Séries gardées (sans mois manquant) / séries du jeu large : Gari 36/47, Haricots 38/43, Maïs 39/47, Riz 36/46
@@ -1271,7 +1271,7 @@ Tests impossibles à calculer (Johansen) : 0 ; (Engle-Granger) : 0
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\cointegration_A_obs_principale
 
-===== [21/27] vecm =====
+===== [21/28] vecm =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 VECM : 2 différences retardées, constante dans la relation ; paires retenues : Johansen ET Engle-Granger
 Demi-vie approchée, valable seulement parmi les paires retenues.
@@ -1305,7 +1305,7 @@ Estimations impossibles : 0
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\vecm_principale
 
-===== [22/27] vecm --retards 1 =====
+===== [22/28] vecm --retards 1 =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 VECM : 1 différences retardées, constante dans la relation ; paires retenues : Johansen ET Engle-Granger
 Demi-vie approchée, valable seulement parmi les paires retenues.
@@ -1339,7 +1339,7 @@ Estimations impossibles : 0
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\vecm_k1_principale
 
-===== [23/27] vecm --selection johansen =====
+===== [23/28] vecm --selection johansen =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 VECM : 2 différences retardées, constante dans la relation ; paires retenues : Johansen seul
 Demi-vie approchée, valable seulement parmi les paires retenues.
@@ -1373,7 +1373,7 @@ Estimations impossibles : 0
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\vecm_johansen_principale
 
-===== [24/27] ravallion =====
+===== [24/28] ravallion =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 Ravallion : marché central Bohicon, 81 mois, seuil 5%
 
@@ -1410,7 +1410,7 @@ parfaitement liées    0.0          95.1          95.1
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\ravallion_Bohicon_principale
 
-===== [25/27] ravallion --central Parakou =====
+===== [25/28] ravallion --central Parakou =====
 Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
 Ravallion : marché central Parakou, 81 mois, seuil 5%
 
@@ -1443,7 +1443,7 @@ parfaitement liées    0.0          95.1          95.1
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\ravallion_Parakou_principale
 
-===== [26/27] tar =====
+===== [26/28] tar =====
 ... Gari
 ... Haricots
 ... Maïs
@@ -1485,7 +1485,7 @@ avec seuil (vrai)                63.3      63.3
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\tar_Bohicon_principale
 
-===== [27/27] tar --central Parakou =====
+===== [27/28] tar --central Parakou =====
 ... Gari
 ... Haricots
 ... Maïs
@@ -1522,3 +1522,75 @@ sans seuil, marche aléatoire      4.3       3.7
 avec seuil (vrai)                63.3      63.3
 
 Fichiers écrits dans : D:\Projet_Perso\Agro_Voix\agrovoix-benin\reports\tar_Parakou_principale
+
+===== [28/28] chocs =====
+Règle de filtrage : principale ; valeurs observées écartées : 20 (remplacées par c_ en série complète, vides en observés seuls)
+Mars 2022 : aucune observation (estimé en série complète).
+2020 : panel à partir de février, aucune variation sur 12 mois.
+
+=== serie_complete : par produit et année ===
+                mois  mois_avec_variation  variation_moyenne_pct  variation_min_pct  variation_max_pct  dispersion_moyenne
+produit  annee                                                                                                            
+Gari     2020     11                    0                    NaN                NaN                NaN               0.245
+         2021     12                   11                   30.2                0.0               51.4               0.268
+         2022     12                   12                  -12.1              -25.5                6.0               0.319
+         2023     12                   12                   -6.4              -16.1                0.1               0.289
+         2024     12                   12                   19.4                0.1               38.0               0.235
+         2025     12                   12                   -8.1              -24.2               17.0               0.263
+         2026     10                   10                  -28.9              -33.3              -25.1               0.360
+Haricots 2020     11                    0                    NaN                NaN                NaN               0.219
+         2021     12                   11                   27.0                8.2               49.8               0.225
+         2022     12                   12                    7.8               -5.0               25.0               0.207
+         2023     12                   12                  -12.9              -20.9               -0.1               0.219
+         2024     12                   12                   28.8                0.0               60.8               0.203
+         2025     12                   12                  -13.1              -35.6               17.3               0.211
+         2026     10                   10                  -14.6              -24.4                0.0               0.221
+Maïs     2020     11                    0                    NaN                NaN                NaN               0.194
+         2021     12                   11                   27.9               17.2               38.9               0.213
+         2022     12                   12                   -0.7              -15.0               20.0               0.190
+         2023     12                   12                   -0.7              -20.0               23.2               0.182
+         2024     12                   12                   23.7               -3.1               64.8               0.195
+         2025     12                   12                  -23.9              -31.7               -1.3               0.224
+         2026     10                   10                  -30.0              -38.0              -12.2               0.280
+Riz      2020     11                    0                    NaN                NaN                NaN               0.200
+         2021     12                   11                    0.0                0.0                0.0               0.133
+         2022     12                   12                    6.8                0.0               11.1               0.124
+         2023     12                   12                    0.7                0.0                3.1               0.120
+         2024     12                   12                   16.1               10.0               19.9               0.141
+         2025     12                   12                   -0.9              -15.3               14.6               0.145
+         2026     10                   10                  -13.7              -19.6               -5.2               0.161
+
+=== observes_seuls : par produit et année ===
+                mois  mois_avec_variation  variation_moyenne_pct  variation_min_pct  variation_max_pct  dispersion_moyenne
+produit  annee                                                                                                            
+Gari     2020     11                    0                    NaN                NaN                NaN               0.248
+         2021     12                   11                   29.8                0.0               51.4               0.267
+         2022     11                   11                  -12.4              -25.9                8.7               0.322
+         2023     12                   11                   -5.5              -16.1                0.1               0.289
+         2024     12                   12                   19.3                0.1               38.0               0.235
+         2025     12                   12                   -7.8              -24.2               17.0               0.263
+         2026     10                   10                  -29.2              -33.3              -25.1               0.361
+Haricots 2020     11                    0                    NaN                NaN                NaN               0.220
+         2021     12                   11                   27.0                8.1               49.5               0.226
+         2022     11                   11                    6.7               -5.0               25.0               0.208
+         2023     12                   11                  -13.1              -20.9               -0.1               0.219
+         2024     12                   12                   28.8                0.0               60.8               0.203
+         2025     12                   12                  -13.0              -35.6               17.6               0.211
+         2026     10                   10                  -14.6              -24.3                0.0               0.222
+Maïs     2020     11                    0                    NaN                NaN                NaN               0.192
+         2021     12                   11                   27.3               17.2               38.7               0.212
+         2022     11                   11                   -2.0              -15.0               20.0               0.191
+         2023     12                   11                    0.6              -20.0               23.2               0.182
+         2024     12                   12                   23.6               -3.4               64.8               0.196
+         2025     12                   12                  -23.8              -31.7               -0.8               0.224
+         2026     10                   10                  -29.8              -38.0              -12.2               0.279
+Riz      2020     11                    0                    NaN                NaN                NaN               0.203
+         2021     12                   11                    0.0                0.0                0.0               0.133
+         2022     11                   11                    6.9                0.0               11.1               0.125
+         2023     12                   11                    0.7                0.0                3.1               0.119
+         2024     12                   12                   16.0               10.1               19.9               0.141
+         2025     12                   12                   -1.0              -15.3               14.6               0.145
+         2026     10                   10                  -13.7              -19.5               -3.8               0.162
+Fichiers écrits dans : reports\chocs_principale
+Fichiers écrits dans : reports\chocs_stricte
+Fichiers écrits dans : reports\chocs_sans_filtre
