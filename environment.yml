@@ -2,19 +2,7 @@ name: agrovoix
 channels:
   - conda-forge
 dependencies:
-  - python=3.11
-  - pandas
-  - numpy
-  - scipy
-  - statsmodels
-  - scikit-learn
-  - lightgbm
-  - matplotlib
-  - seaborn
-  - jupyterlab
-  - pytest
+  - python=3.13
   - pip
   - pip:
-      - linearmodels
-      - arch
-      - shap
+      - -r requirements.txt
